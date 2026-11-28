@@ -1,0 +1,9 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Cole Caufield,over,2.5,-118,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Cole Caufield,under,2.5,-110,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Nick Suzuki,over,2.5,132,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Nick Suzuki,under,2.5,-174,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Dylan Larkin,over,2.5,-114,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Dylan Larkin,under,2.5,-114,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Juraj Slafkovsky,over,2.5,142,2026-11-28T20:36:05Z,2026-11-28T1536
+6a172659dcbd6344e1b89ea63f20786c,2026-11-28T21:10:00Z,Montréal Canadiens @ Vegas Golden Knights,fanduel,player_shots_on_goal,Juraj Slafkovsky,under,2.5,-188,2026-11-28T20:36:05Z,2026-11-28T1536
