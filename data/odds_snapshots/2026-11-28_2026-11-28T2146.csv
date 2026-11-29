@@ -1,0 +1,11 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Mackie Samoskevich,over,1.5,-160,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Mackie Samoskevich,under,1.5,122,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Jordan Eberle,over,1.5,-130,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Jordan Eberle,under,1.5,100,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Vince Dunn,over,1.5,-144,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Vince Dunn,under,1.5,110,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Bobby McMann,over,2.5,116,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Bobby McMann,under,2.5,-152,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Matty Beniers,over,1.5,-144,2026-11-29T02:46:00Z,2026-11-28T2146
+94344b740781b59e4e387c487269635a,2026-11-29T03:10:00Z,Edmonton Oilers @ Seattle Kraken,fanduel,player_shots_on_goal,Matty Beniers,under,1.5,110,2026-11-29T02:46:00Z,2026-11-28T2146
