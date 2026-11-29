@@ -1,0 +1,9 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Chicago Blackhawks,Minnesota Wild,fanduel,h2h,Chicago Blackhawks,,202,2026-11-29T14:39:11Z,2026-11-29T0939
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Chicago Blackhawks,Minnesota Wild,fanduel,h2h,Minnesota Wild,,-250,2026-11-29T14:39:11Z,2026-11-29T0939
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Chicago Blackhawks,Minnesota Wild,fanduel,totals,Over,5.5,-138,2026-11-29T14:39:11Z,2026-11-29T0939
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Chicago Blackhawks,Minnesota Wild,fanduel,totals,Under,5.5,112,2026-11-29T14:39:11Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Boston Bruins,Vancouver Canucks,fanduel,h2h,Boston Bruins,,-310,2026-11-29T14:39:11Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Boston Bruins,Vancouver Canucks,fanduel,h2h,Vancouver Canucks,,245,2026-11-29T14:39:11Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Boston Bruins,Vancouver Canucks,fanduel,totals,Over,6.5,-108,2026-11-29T14:39:11Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Boston Bruins,Vancouver Canucks,fanduel,totals,Under,6.5,-112,2026-11-29T14:39:11Z,2026-11-29T0939

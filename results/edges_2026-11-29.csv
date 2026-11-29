@@ -1,0 +1,7 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+Vancouver Canucks @ Boston Bruins,8479987.0,Morgan Geekie,BOS,2.5,120,-156,17.02,2.22,0.379,0.427,-0.049,0.064,-0.167,0.02,under,0.02,2026-11-29T22:00:00Z
+Vancouver Canucks @ Boston Bruins,8478444.0,Brock Boeser,VAN,1.5,-160,122,20.15,2.18,0.622,0.577,0.045,0.066,0.011,-0.162,over,0.011,2026-11-29T22:00:00Z
+Vancouver Canucks @ Boston Bruins,8478401.0,Pavel Zacha,BOS,1.5,-205,154,19.47,2.1,0.603,0.631,-0.027,0.066,-0.102,0.007,under,0.007,2026-11-29T22:00:00Z
+Vancouver Canucks @ Boston Bruins,8478498.0,Jake DeBrusk,VAN,2.5,122,-160,16.84,2.25,0.386,0.423,-0.036,0.066,-0.143,-0.003,under,-0.003,2026-11-29T22:00:00Z
+Vancouver Canucks @ Boston Bruins,8477496.0,Elias Lindholm,BOS,2.5,144,-190,18.47,2.18,0.369,0.385,-0.016,0.065,-0.1,-0.036,under,-0.036,2026-11-29T22:00:00Z
+Vancouver Canucks @ Boston Bruins,8482175.0,JJ Peterka,BOS,2.5,110,-144,18.8,2.45,0.435,0.447,-0.011,0.066,-0.086,-0.043,under,-0.043,2026-11-29T22:00:00Z

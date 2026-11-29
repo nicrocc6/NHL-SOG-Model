@@ -1,0 +1,15 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Elias Lindholm,over,2.5,144,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Elias Lindholm,under,2.5,-190,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,James Hagens,over,2.5,126,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,James Hagens,under,2.5,-165,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Brock Boeser,over,1.5,-160,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Brock Boeser,under,1.5,122,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,JJ Peterka,over,2.5,110,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,JJ Peterka,under,2.5,-144,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Morgan Geekie,over,2.5,120,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Morgan Geekie,under,2.5,-156,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Jake DeBrusk,over,2.5,122,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Jake DeBrusk,under,2.5,-160,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Pavel Zacha,over,1.5,-205,2026-11-29T14:39:28Z,2026-11-29T0939
+181ab785c9c2ca31d695c5e51238f74e,2026-11-29T22:00:00Z,Vancouver Canucks @ Boston Bruins,fanduel,player_shots_on_goal,Pavel Zacha,under,1.5,154,2026-11-29T14:39:28Z,2026-11-29T0939
