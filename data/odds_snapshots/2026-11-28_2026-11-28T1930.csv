@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Logan Cooley,over,1.5,-156,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Logan Cooley,under,1.5,120,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Vincent Trocheck,over,1.5,-135,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Vincent Trocheck,under,1.5,104,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Wyatt Johnston,over,2.5,108,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Wyatt Johnston,under,2.5,-140,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Mikko Rantanen,over,1.5,-164,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Mikko Rantanen,under,1.5,125,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Jason Robertson,over,2.5,-178,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Jason Robertson,under,2.5,136,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Dylan Guenther,over,2.5,102,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Dylan Guenther,under,2.5,-132,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Clayton Keller,over,2.5,112,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Clayton Keller,under,2.5,-146,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Mikhail Sergachev,over,1.5,-154,2026-11-29T00:29:53Z,2026-11-28T1930
+c7d8345f0df3b99a79c00eefada5673a,2026-11-29T01:10:00Z,Utah Mammoth @ Dallas Stars,fanduel,player_shots_on_goal,Mikhail Sergachev,under,1.5,118,2026-11-29T00:29:53Z,2026-11-28T1930
