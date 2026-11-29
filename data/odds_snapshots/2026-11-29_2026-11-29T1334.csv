@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Anton Frondell,over,1.5,-148,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Anton Frondell,under,1.5,114,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Sam Rinzel,over,1.5,-148,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Sam Rinzel,under,1.5,114,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Frank Nazar,over,2.5,144,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Frank Nazar,under,2.5,-190,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Ryan Donato,over,1.5,112,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Ryan Donato,under,1.5,-146,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Matt Boldy,over,3.5,-110,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Matt Boldy,under,3.5,-118,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Roman Kantserov,over,1.5,-128,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Roman Kantserov,under,1.5,-102,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Kirill Kaprizov,over,3.5,122,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Kirill Kaprizov,under,3.5,-160,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Joel Eriksson Ek,over,2.5,-170,2026-11-29T18:33:26Z,2026-11-29T1334
+2e9a7d84e410bdc748e3ae873274abe8,2026-11-29T19:10:00Z,Minnesota Wild @ Chicago Blackhawks,fanduel,player_shots_on_goal,Joel Eriksson Ek,under,2.5,130,2026-11-29T18:33:26Z,2026-11-29T1334
