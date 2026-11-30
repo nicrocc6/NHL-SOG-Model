@@ -1,0 +1,19 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Shane Pinto,over,2.5,112,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Shane Pinto,under,2.5,-146,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Dylan Cozens,over,2.5,114,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Dylan Cozens,under,2.5,-148,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Tim Stützle,over,2.5,125,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Tim Stützle,under,2.5,-164,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Roman Josi,over,2.5,146,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Roman Josi,under,2.5,-190,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Filip Forsberg,over,2.5,-138,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Filip Forsberg,under,2.5,106,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Steven Stamkos,over,2.5,134,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Steven Stamkos,under,2.5,-176,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Mavrik Bourque,over,1.5,-130,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Mavrik Bourque,under,1.5,100,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Jonathan Marchessault,over,1.5,-160,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Jonathan Marchessault,under,1.5,122,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Drake Batherson,over,2.5,144,2026-11-30T17:53:05Z,2026-11-30T1254
+ca5adb5a5f74083e71eef04bfd6315bc,2026-11-30T18:10:00Z,Ottawa Senators @ Nashville Predators,fanduel,player_shots_on_goal,Drake Batherson,under,2.5,-190,2026-11-30T17:53:05Z,2026-11-30T1254
