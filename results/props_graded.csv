@@ -202,3 +202,9 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-11-24,Vegas Golden Knights @ Edmonton Oilers,8476881.0,Tomas Hertl,1.5,-188,142,2.21,0.629,0.612,-188,142,0.6124,over,-0.036,False,-188,-188,-0.0404,0.0,1.0,0.0,graded,-1.0
 2026-11-24,Vegas Golden Knights @ Edmonton Oilers,8475913.0,Mark Stone,1.5,-144,110,1.94,0.563,0.553,-154,120,0.5715,over,-0.046,False,-144,-154,-0.0186,1.0,1.0,0.0,graded,-1.0
 2026-11-24,Vegas Golden Knights @ Edmonton Oilers,8478483.0,Mitch Marner,2.5,108,-140,2.5,0.447,0.452,116,-152,0.4342,under,-0.052,False,-140,-152,-0.0176,1.0,4.0,1.0,graded,-1.0
+2026-11-29,Vancouver Canucks @ Boston Bruins,8479987.0,Morgan Geekie,2.5,120,-156,2.22,0.379,0.427,120,-156,0.4272,under,0.02,False,-156,-156,-0.0366,0.0,4.0,1.0,graded,-1.0
+2026-11-29,Vancouver Canucks @ Boston Bruins,8478444.0,Brock Boeser,1.5,-160,122,2.18,0.622,0.577,-152,116,0.5658,over,0.011,False,-160,-152,-0.0496,0.0,1.0,0.0,graded,-1.0
+2026-11-29,Vancouver Canucks @ Boston Bruins,8478401.0,Pavel Zacha,1.5,-205,154,2.1,0.603,0.631,-182,138,0.6057,under,0.007,False,154,138,0.0006,1.0,2.0,1.0,graded,-1.0
+2026-11-29,Vancouver Canucks @ Boston Bruins,8478498.0,Jake DeBrusk,2.5,122,-160,2.25,0.386,0.423,138,-182,0.3943,under,-0.003,False,-160,-182,-0.0097,1.0,1.0,0.0,graded,0.625
+2026-11-29,Vancouver Canucks @ Boston Bruins,8477496.0,Elias Lindholm,2.5,144,-190,2.18,0.369,0.385,144,-190,0.3848,under,-0.036,False,-190,-190,-0.04,0.0,0.0,0.0,graded,0.5263
+2026-11-29,Vancouver Canucks @ Boston Bruins,8482175.0,JJ Peterka,2.5,110,-144,2.45,0.435,0.447,108,-140,0.4518,under,-0.043,False,-144,-140,-0.042,0.0,5.0,1.0,graded,-1.0
