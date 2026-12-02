@@ -1,0 +1,43 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Cole Caufield,over,2.5,-135,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Cole Caufield,under,2.5,104,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Noah Dobson,over,1.5,-128,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Noah Dobson,under,1.5,-102,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Dylan Larkin,over,2.5,-114,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Dylan Larkin,under,2.5,-114,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Nick Suzuki,over,2.5,136,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Nick Suzuki,under,2.5,-178,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Lane Hutson,over,1.5,-146,2026-12-02T16:06:02Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Tampa Bay Lightning @ Montréal Canadiens,fanduel,player_shots_on_goal,Lane Hutson,under,1.5,112,2026-12-02T16:06:02Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Evgeni Malkin,over,2.5,136,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Evgeni Malkin,under,2.5,-178,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Sidney Crosby,over,2.5,142,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Sidney Crosby,under,2.5,-188,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Ben Kindel,over,1.5,-176,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Ben Kindel,under,1.5,134,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Bryan Rust,over,2.5,136,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Bryan Rust,under,2.5,-178,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Dylan Holloway,over,2.5,110,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Dylan Holloway,under,2.5,-144,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Erik Karlsson,over,2.5,125,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Erik Karlsson,under,2.5,-164,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Rickard Rakell,over,2.5,104,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Rickard Rakell,under,2.5,-135,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Mason McTavish,over,2.5,130,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Mason McTavish,under,2.5,-170,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Philip Broberg,over,1.5,-138,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Philip Broberg,under,1.5,106,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,over,2.5,100,2026-12-02T16:06:01Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,Pittsburgh Penguins @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,under,2.5,-130,2026-12-02T16:06:01Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Neal Pionk,over,1.5,104,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Neal Pionk,under,1.5,-135,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Mark Scheifele,over,1.5,-165,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Mark Scheifele,under,1.5,126,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Cole Perfetti,over,1.5,-178,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Cole Perfetti,under,1.5,136,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Gabriel Vilardi,over,1.5,-140,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Gabriel Vilardi,under,1.5,108,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Kyle Connor,over,3.5,104,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Kyle Connor,under,3.5,-135,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Josh Morrissey,over,1.5,-138,2026-12-02T16:06:03Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Winnipeg Jets @ Utah Mammoth,fanduel,player_shots_on_goal,Josh Morrissey,under,1.5,106,2026-12-02T16:06:03Z,2026-12-02T1106

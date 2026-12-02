@@ -1,0 +1,13 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Montréal Canadiens,Tampa Bay Lightning,fanduel,h2h,Montréal Canadiens,,-140,2026-12-02T16:06:34Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Montréal Canadiens,Tampa Bay Lightning,fanduel,h2h,Tampa Bay Lightning,,116,2026-12-02T16:06:34Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Montréal Canadiens,Tampa Bay Lightning,fanduel,totals,Over,5.5,-122,2026-12-02T16:06:34Z,2026-12-02T1106
+81a0c36038e6d89ebe4df0fcce190466,2026-12-03T00:40:00Z,Montréal Canadiens,Tampa Bay Lightning,fanduel,totals,Under,5.5,100,2026-12-02T16:06:34Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,St Louis Blues,Pittsburgh Penguins,fanduel,h2h,Pittsburgh Penguins,,116,2026-12-02T16:06:34Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,St Louis Blues,Pittsburgh Penguins,fanduel,h2h,St Louis Blues,,-140,2026-12-02T16:06:34Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,St Louis Blues,Pittsburgh Penguins,fanduel,totals,Over,6.5,-106,2026-12-02T16:06:34Z,2026-12-02T1106
+8a7c76b3c978cbf6c99ae29602b9aae8,2026-12-03T01:10:00Z,St Louis Blues,Pittsburgh Penguins,fanduel,totals,Under,6.5,-114,2026-12-02T16:06:34Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,fanduel,h2h,Utah Mammoth,,-132,2026-12-02T16:06:34Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,fanduel,h2h,Winnipeg Jets,,110,2026-12-02T16:06:34Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,fanduel,totals,Over,6.5,104,2026-12-02T16:06:34Z,2026-12-02T1106
+acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,fanduel,totals,Under,6.5,-128,2026-12-02T16:06:34Z,2026-12-02T1106
