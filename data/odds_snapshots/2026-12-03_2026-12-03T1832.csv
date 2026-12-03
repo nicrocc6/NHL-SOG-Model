@@ -1,0 +1,61 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+74a492badcfb5a143c15071563f351b9,2026-12-04T00:10:00Z,Columbus Blue Jackets @ Carolina Hurricanes,fanduel,player_shots_on_goal,Adam Fantilli,over,2.5,118,2026-12-03T23:31:37Z,2026-12-03T1832
+74a492badcfb5a143c15071563f351b9,2026-12-04T00:10:00Z,Columbus Blue Jackets @ Carolina Hurricanes,fanduel,player_shots_on_goal,Adam Fantilli,under,2.5,-154,2026-12-03T23:31:37Z,2026-12-03T1832
+74a492badcfb5a143c15071563f351b9,2026-12-04T00:10:00Z,Columbus Blue Jackets @ Carolina Hurricanes,fanduel,player_shots_on_goal,Zach Werenski,over,2.5,-128,2026-12-03T23:31:37Z,2026-12-03T1832
+74a492badcfb5a143c15071563f351b9,2026-12-04T00:10:00Z,Columbus Blue Jackets @ Carolina Hurricanes,fanduel,player_shots_on_goal,Zach Werenski,under,2.5,-102,2026-12-03T23:31:37Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Cale Makar,over,2.5,102,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Cale Makar,under,2.5,-132,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Lucas Raymond,over,2.5,136,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Lucas Raymond,under,2.5,-178,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Artturi Lehkonen,over,2.5,146,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Artturi Lehkonen,under,2.5,-192,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Brock Nelson,over,1.5,-188,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Brock Nelson,under,1.5,140,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Nazem Kadri,over,2.5,108,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Nazem Kadri,under,2.5,-140,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Viktor Arvidsson,over,2.5,112,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Viktor Arvidsson,under,2.5,-146,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Alex DeBrincat,over,3.5,116,2026-12-03T23:31:34Z,2026-12-03T1832
+57b5563dd51547861c24c8e51ee66c8e,2026-12-04T00:10:00Z,Colorado Avalanche @ Detroit Red Wings,fanduel,player_shots_on_goal,Alex DeBrincat,under,3.5,-152,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Aleksander Barkov,over,1.5,-174,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Aleksander Barkov,under,1.5,132,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,John Tavares,over,2.5,150,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,John Tavares,under,2.5,-198,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Darren Raddysh,over,2.5,102,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Darren Raddysh,under,2.5,-132,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Brady Tkachuk,over,3.5,112,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Brady Tkachuk,under,3.5,-146,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Sam Reinhart,over,2.5,-110,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Sam Reinhart,under,2.5,-118,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Jack Roslovic,over,1.5,-135,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Jack Roslovic,under,1.5,104,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,William Nylander,over,2.5,138,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,William Nylander,under,2.5,-182,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Kirill Marchenko,over,2.5,146,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Kirill Marchenko,under,2.5,-192,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Auston Matthews,over,3.5,130,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Auston Matthews,under,3.5,-170,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Sam Bennett,over,2.5,130,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Sam Bennett,under,2.5,-170,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Matthew Tkachuk,over,2.5,-113,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Matthew Tkachuk,under,2.5,-115,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Brad Marchand,over,1.5,-205,2026-12-03T23:31:34Z,2026-12-03T1832
+235055b9975e567062ba6e5a554560c6,2026-12-04T00:10:00Z,Florida Panthers @ Toronto Maple Leafs,fanduel,player_shots_on_goal,Brad Marchand,under,1.5,154,2026-12-03T23:31:34Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,138,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-182,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Tim Stützle,over,1.5,-210,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Tim Stützle,under,1.5,158,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Nico Hischier,over,1.5,-144,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Nico Hischier,under,1.5,110,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Timo Meier,over,2.5,-178,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Timo Meier,under,2.5,136,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Drake Batherson,over,1.5,-192,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Drake Batherson,under,1.5,146,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Dylan Cozens,over,2.5,126,2026-12-03T23:32:08Z,2026-12-03T1832
+0375b6f5d1e52ad15dad40ecb78c8fa1,2026-12-04T00:10:00Z,New Jersey Devils @ Ottawa Senators,fanduel,player_shots_on_goal,Dylan Cozens,under,2.5,-165,2026-12-03T23:32:08Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Will Smith,over,1.5,-190,2026-12-03T23:31:38Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Will Smith,under,1.5,144,2026-12-03T23:31:38Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Tyler Toffoli,over,1.5,-148,2026-12-03T23:31:38Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Tyler Toffoli,under,1.5,114,2026-12-03T23:31:38Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Macklin Celebrini,over,3.5,108,2026-12-03T23:31:38Z,2026-12-03T1832
+08840057371e7c21d1357486985e47c3,2026-12-04T00:10:00Z,San Jose Sharks @ New York Rangers,fanduel,player_shots_on_goal,Macklin Celebrini,under,3.5,-140,2026-12-03T23:31:38Z,2026-12-03T1832
