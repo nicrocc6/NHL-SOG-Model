@@ -324,3 +324,23 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-12-01,Dallas Stars @ Seattle Kraken,8480036.0,Miro Heiskanen,1.5,-138,106,1.88,0.547,0.544,-138,106,0.5443,over,-0.057,False,-138,-138,-0.0355,0.0,3.0,1.0,graded,0.7246
 2026-12-01,Vegas Golden Knights @ Los Angeles Kings,8482155.0,Alex Laferriere,2.5,-154,118,3.05,0.569,0.569,-154,118,0.5693,under,-0.059,False,118,118,-0.028,0.0,7.0,1.0,graded,-1.0
 2026-12-01,Florida Panthers @ New York Islanders,8478445.0,Mathew Barzal,2.5,144,-190,2.24,0.384,0.385,136,-178,0.3982,under,-0.059,False,-190,-178,-0.0534,0.0,3.0,1.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8482745.0,Mason McTavish,2.5,130,-170,1.95,0.31,0.408,130,-170,0.4085,under,0.096,True,-170,-170,-0.0381,0.0,3.0,1.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8481598.0,Philip Broberg,1.5,-138,106,1.67,0.487,0.544,-138,106,0.5443,under,0.056,True,106,106,-0.0297,0.0,2.0,1.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8471215.0,Evgeni Malkin,2.5,136,-178,2.48,0.442,0.398,136,-178,0.3982,over,0.044,False,136,136,-0.0255,0.0,1.0,0.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8485414.0,Ben Kindel,1.5,-176,134,2.33,0.656,0.599,-176,134,0.5987,over,0.029,False,-176,-176,-0.0389,0.0,5.0,1.0,graded,0.5682
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8475810.0,Bryan Rust,2.5,136,-178,2.11,0.351,0.398,136,-178,0.3982,under,0.014,False,-178,-178,-0.0385,0.0,6.0,1.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8476483.0,Rickard Rakell,2.5,104,-135,2.71,0.496,0.46,104,-135,0.4604,over,0.011,False,104,104,-0.0298,0.0,1.0,0.0,graded,-1.0
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8478398.0,Kyle Connor,3.5,104,-135,3.33,0.419,0.46,104,-135,0.4604,under,0.011,False,-135,-135,-0.0349,0.0,2.0,0.0,graded,0.7407
+2026-12-02,Tampa Bay Lightning @ Montréal Canadiens,8480865.0,Noah Dobson,1.5,-128,-102,1.95,0.566,0.526,-128,-102,0.5265,over,0.008,False,-128,-128,-0.0349,0.0,2.0,1.0,graded,0.7812
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8482077.0,Dylan Holloway,2.5,110,-144,2.64,0.48,0.447,110,-144,0.4466,over,0.008,False,110,110,-0.0296,0.0,2.0,0.0,graded,-1.0
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8480014.0,Gabriel Vilardi,1.5,-140,108,1.77,0.516,0.548,-140,108,0.5482,under,0.006,False,108,108,-0.029,0.0,2.0,1.0,graded,-1.0
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8474578.0,Erik Karlsson,2.5,125,-164,2.48,0.442,0.417,125,-164,0.4171,over,-0.005,False,125,125,-0.0274,0.0,2.0,0.0,graded,-1.0
+2026-12-02,Tampa Bay Lightning @ Montréal Canadiens,8480018.0,Nick Suzuki,2.5,136,-178,2.37,0.416,0.398,136,-178,0.3982,over,-0.019,False,136,136,-0.0255,0.0,1.0,0.0,graded,-1.0
+2026-12-02,Tampa Bay Lightning @ Montréal Canadiens,8483457.0,Lane Hutson,1.5,-146,112,1.85,0.539,0.557,-146,112,0.5572,under,-0.022,False,112,112,-0.0289,0.0,3.0,1.0,graded,-1.0
+2026-12-02,Tampa Bay Lightning @ Montréal Canadiens,8481540.0,Cole Caufield,2.5,-135,104,3.01,0.56,0.54,-135,104,0.5396,over,-0.025,False,-135,-135,-0.0349,0.0,2.0,0.0,graded,-1.0
+2026-12-02,Tampa Bay Lightning @ Montréal Canadiens,8477946.0,Dylan Larkin,2.5,-114,-114,2.79,0.514,0.5,-114,-114,0.5,over,-0.036,False,-114,-114,-0.0327,0.0,0.0,0.0,graded,-1.0
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8476460.0,Mark Scheifele,1.5,-165,126,1.99,0.576,0.585,-165,126,0.5846,under,-0.042,False,126,126,-0.0271,0.0,2.0,1.0,graded,-1.0
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8482149.0,Cole Perfetti,1.5,-178,136,2.13,0.611,0.602,-178,136,0.6018,over,-0.046,False,-178,-178,-0.0385,0.0,5.0,1.0,graded,0.5618
+2026-12-02,Pittsburgh Penguins @ St Louis Blues,8471675.0,Sidney Crosby,2.5,142,-188,2.22,0.379,0.388,142,-188,0.3876,under,-0.048,False,-188,-188,-0.0404,0.0,1.0,0.0,graded,0.5319
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8480145.0,Neal Pionk,1.5,104,-135,1.6,0.466,0.46,104,-135,0.4604,over,-0.049,False,104,104,-0.0298,0.0,1.0,0.0,graded,-1.0
+2026-12-02,Winnipeg Jets @ Utah Mammoth,8477504.0,Josh Morrissey,1.5,-138,106,1.89,0.55,0.544,-138,106,0.5443,over,-0.052,False,-138,-138,-0.0355,0.0,4.0,1.0,graded,0.7246
