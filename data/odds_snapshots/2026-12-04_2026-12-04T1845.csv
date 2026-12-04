@@ -1,0 +1,7 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,-132,2026-12-04T23:44:19Z,2026-12-04T1845
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,102,2026-12-04T23:44:19Z,2026-12-04T1845
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,over,2.5,116,2026-12-04T23:44:19Z,2026-12-04T1845
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,under,2.5,-152,2026-12-04T23:44:19Z,2026-12-04T1845
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,-178,2026-12-04T23:44:19Z,2026-12-04T1845
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,136,2026-12-04T23:44:19Z,2026-12-04T1845
