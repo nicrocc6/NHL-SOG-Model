@@ -1,0 +1,47 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,-144,2026-12-04T14:56:01Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,110,2026-12-04T14:56:01Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,over,2.5,118,2026-12-04T14:56:01Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,under,2.5,-154,2026-12-04T14:56:01Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,-184,2026-12-04T14:56:01Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,San Jose Sharks @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,140,2026-12-04T14:56:01Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Anton Frondell,over,1.5,-198,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Anton Frondell,under,1.5,150,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Frank Nazar,over,2.5,136,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Frank Nazar,under,2.5,-178,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Roman Kantserov,over,1.5,-118,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Roman Kantserov,under,1.5,-110,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Robert Thomas,over,1.5,-152,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Robert Thomas,under,1.5,116,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,over,2.5,-115,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,under,2.5,-113,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jake Neighbours,over,1.5,-146,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jake Neighbours,under,1.5,112,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Sam Rinzel,over,1.5,-164,2026-12-04T14:56:34Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Sam Rinzel,under,1.5,125,2026-12-04T14:56:34Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jiri Kulich,over,2.5,142,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jiri Kulich,under,2.5,-188,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Marco Rossi,over,1.5,-148,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Marco Rossi,under,1.5,116,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Filip Hronek,over,1.5,-130,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Filip Hronek,under,1.5,100,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Brock Boeser,over,1.5,-196,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Brock Boeser,under,1.5,148,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jake DeBrusk,over,2.5,112,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jake DeBrusk,under,2.5,-146,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Rasmus Dahlin,over,2.5,116,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Rasmus Dahlin,under,2.5,-152,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jack Quinn,over,2.5,-154,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Jack Quinn,under,2.5,118,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Tage Thompson,over,3.5,110,2026-12-04T14:56:55Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Buffalo Sabres @ Vancouver Canucks,fanduel,player_shots_on_goal,Tage Thompson,under,3.5,-144,2026-12-04T14:56:55Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Cutter Gauthier,over,3.5,-144,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Cutter Gauthier,under,3.5,110,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Beckett Sennecke,over,2.5,-114,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Beckett Sennecke,under,2.5,-114,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Brandon Montour,over,2.5,138,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Brandon Montour,under,2.5,-182,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Matty Beniers,over,1.5,-156,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Matty Beniers,under,1.5,120,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Jordan Eberle,over,1.5,-144,2026-12-04T14:56:09Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Seattle Kraken @ Anaheim Ducks,fanduel,player_shots_on_goal,Jordan Eberle,under,1.5,110,2026-12-04T14:56:09Z,2026-12-04T0956

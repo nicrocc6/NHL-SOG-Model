@@ -1,0 +1,17 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,h2h,New York Islanders,,-176,2026-12-04T14:56:53Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,h2h,San Jose Sharks,,146,2026-12-04T14:56:53Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,totals,Over,6.5,-120,2026-12-04T14:56:53Z,2026-12-04T0956
+218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,totals,Under,6.5,-102,2026-12-04T14:56:53Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,h2h,Chicago Blackhawks,,225,2026-12-04T14:56:53Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,h2h,St Louis Blues,,-280,2026-12-04T14:56:53Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,totals,Over,6.5,110,2026-12-04T14:56:53Z,2026-12-04T0956
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,totals,Under,6.5,-134,2026-12-04T14:56:53Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,h2h,Buffalo Sabres,,-215,2026-12-04T14:56:53Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,h2h,Vancouver Canucks,,176,2026-12-04T14:56:53Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,totals,Over,6.5,-120,2026-12-04T14:56:53Z,2026-12-04T0956
+5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,totals,Under,6.5,-102,2026-12-04T14:56:53Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,h2h,Anaheim Ducks,,-200,2026-12-04T14:56:53Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,h2h,Seattle Kraken,,164,2026-12-04T14:56:53Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,totals,Over,6.5,-120,2026-12-04T14:56:53Z,2026-12-04T0956
+e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,totals,Under,6.5,-102,2026-12-04T14:56:53Z,2026-12-04T0956
