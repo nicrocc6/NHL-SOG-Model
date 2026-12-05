@@ -1,0 +1,15 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Anton Frondell,over,1.5,-184,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Anton Frondell,under,1.5,140,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Frank Nazar,over,2.5,142,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Frank Nazar,under,2.5,-188,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Roman Kantserov,over,1.5,-128,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Roman Kantserov,under,1.5,-102,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Robert Thomas,over,1.5,-165,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Robert Thomas,under,1.5,126,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,over,2.5,-144,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,under,2.5,110,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jake Neighbours,over,1.5,-168,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Jake Neighbours,under,1.5,128,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Sam Rinzel,over,1.5,-160,2026-12-05T00:48:31Z,2026-12-04T1949
+cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,Chicago Blackhawks @ St Louis Blues,fanduel,player_shots_on_goal,Sam Rinzel,under,1.5,122,2026-12-05T00:48:31Z,2026-12-04T1949
