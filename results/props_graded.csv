@@ -425,3 +425,26 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-12-03,Florida Panthers @ Toronto Maple Leafs,8479318.0,Auston Matthews,3.5,132,-174,3.24,0.401,0.404,130,-170,0.4085,under,-0.057,False,-174,-170,-0.0435,0.0,2.0,0.0,graded,0.5747
 2026-12-03,Chicago Blackhawks @ Nashville Predators,8474564.0,Steven Stamkos,2.5,-104,-125,2.64,0.48,0.479,-104,-125,0.4785,over,-0.059,False,-104,-104,-0.0313,0.0,4.0,1.0,graded,0.9615
 2026-12-03,Columbus Blue Jackets @ Carolina Hurricanes,8484166.0,Adam Fantilli,2.5,122,-160,2.4,0.423,0.423,118,-154,0.4307,over,-0.061,False,122,118,-0.0197,1.0,3.0,1.0,graded,1.22
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8480023.0,Robert Thomas,1.5,-152,116,1.61,0.469,0.566,-165,126,0.5846,under,0.147,True,116,126,-0.0475,0.0,3.0,1.0,graded,-1.0
+2026-12-04,San Jose Sharks @ New York Islanders,8477500.0,Bo Horvat,2.5,-184,140,2.85,0.527,0.609,-178,136,0.6018,under,0.136,True,140,136,-0.0184,1.0,1.0,0.0,graded,1.4
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8482089.0,Jake Neighbours,1.5,-146,112,1.6,0.466,0.557,-168,128,0.5884,under,0.132,True,112,128,-0.06,0.0,2.0,1.0,graded,-1.0
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8483506.0,Sam Rinzel,1.5,-164,125,1.73,0.505,0.583,-160,122,0.5774,under,0.114,True,125,122,-0.0218,1.0,3.0,1.0,graded,-1.0
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8482079.0,Marco Rossi,1.5,-148,116,1.68,0.49,0.563,-148,116,0.5631,under,0.101,True,116,116,-0.0261,0.0,3.0,1.0,graded,-1.0
+2026-12-04,Seattle Kraken @ Anaheim Ducks,8474586.0,Jordan Eberle,1.5,-144,110,1.66,0.484,0.553,-144,110,0.5534,under,0.083,True,110,110,-0.0296,0.0,1.0,0.0,graded,1.1
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8479420.0,Tage Thompson,3.5,110,-144,3.07,0.367,0.447,110,-144,0.4466,under,0.073,True,-144,-144,-0.0367,0.0,1.0,0.0,graded,0.6944
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8479425.0,Filip Hronek,1.5,-130,100,2.04,0.589,0.531,-130,100,0.5306,over,0.042,False,-130,-130,-0.0346,0.0,1.0,0.0,graded,-1.0
+2026-12-04,Seattle Kraken @ Anaheim Ducks,8477986.0,Brandon Montour,2.5,138,-182,2.07,0.341,0.394,138,-182,0.3943,under,0.021,False,-182,-182,-0.0397,0.0,2.0,0.0,graded,0.5495
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8478498.0,Jake DeBrusk,2.5,112,-146,2.64,0.48,0.443,112,-146,0.4428,over,0.017,False,112,112,-0.0289,0.0,1.0,0.0,graded,-1.0
+2026-12-04,Seattle Kraken @ Anaheim Ducks,8484762.0,Beckett Sennecke,2.5,-114,-114,2.9,0.537,0.5,-114,-114,0.5,over,0.009,False,-114,-114,-0.0327,0.0,4.0,1.0,graded,0.8772
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8483516.0,Jimmy Snuggerud,2.5,-115,-113,2.89,0.535,0.502,-144,110,0.5534,over,0.001,False,-115,-144,0.0186,1.0,5.0,1.0,graded,0.8696
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8478444.0,Brock Boeser,1.5,-196,148,2.34,0.658,0.622,-196,148,0.6215,over,-0.006,False,-196,-196,-0.0406,0.0,3.0,1.0,graded,0.5102
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8483493.0,Frank Nazar,2.5,136,-178,2.16,0.364,0.398,142,-188,0.3876,under,-0.006,False,-178,-188,-0.0279,1.0,1.0,0.0,graded,0.5618
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8480839.0,Rasmus Dahlin,2.5,116,-152,2.31,0.401,0.434,116,-152,0.4342,under,-0.007,False,-152,-152,-0.0374,0.0,1.0,0.0,graded,0.6579
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8485391.0,Anton Frondell,1.5,-198,150,2.12,0.608,0.624,-184,140,0.6086,under,-0.021,False,150,140,-0.0086,1.0,1.0,0.0,graded,1.5
+2026-12-04,San Jose Sharks @ New York Islanders,8478445.0,Mathew Barzal,2.5,118,-154,2.34,0.408,0.431,116,-152,0.4342,under,-0.024,False,-154,-152,-0.0405,0.0,2.0,0.0,graded,0.6494
+2026-12-04,Seattle Kraken @ Anaheim Ducks,8482665.0,Matty Beniers,1.5,-156,120,1.93,0.56,0.573,-156,120,0.5728,under,-0.033,False,120,120,-0.0273,0.0,3.0,1.0,graded,-1.0
+2026-12-04,Seattle Kraken @ Anaheim Ducks,8483445.0,Cutter Gauthier,3.5,-144,110,3.97,0.54,0.553,-144,110,0.5534,under,-0.035,False,110,110,-0.0296,0.0,7.0,1.0,graded,-1.0
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8483468.0,Jiri Kulich,2.5,142,-188,2.2,0.374,0.388,142,-188,0.3876,under,-0.041,False,-188,-188,-0.0404,0.0,1.0,0.0,graded,0.5319
+2026-12-04,Chicago Blackhawks @ St Louis Blues,8484390.0,Roman Kantserov,1.5,-118,-110,1.76,0.514,0.508,-128,-102,0.5265,over,-0.051,False,-118,-128,-0.0148,1.0,2.0,1.0,graded,0.8475
+2026-12-04,Buffalo Sabres @ Vancouver Canucks,8482097.0,Jack Quinn,2.5,-154,118,3.05,0.569,0.569,-154,118,0.5693,under,-0.059,False,118,118,-0.028,0.0,0.0,0.0,graded,1.18
+2026-12-04,San Jose Sharks @ New York Islanders,8485366.0,Matthew Schaefer,2.5,-144,110,2.98,0.554,0.553,-132,102,0.5347,over,-0.061,False,-144,-132,-0.0554,0.0,6.0,1.0,graded,0.6944

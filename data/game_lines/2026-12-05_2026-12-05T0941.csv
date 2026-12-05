@@ -1,0 +1,49 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,h2h,Boston Bruins,,-166,2026-12-05T14:40:44Z,2026-12-05T0941
+52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,h2h,Detroit Red Wings,,138,2026-12-05T14:40:44Z,2026-12-05T0941
+52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,totals,Over,5.5,-130,2026-12-05T14:40:44Z,2026-12-05T0941
+52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,totals,Under,5.5,106,2026-12-05T14:40:44Z,2026-12-05T0941
+7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,h2h,Florida Panthers,,-106,2026-12-05T14:40:44Z,2026-12-05T0941
+7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,h2h,Montréal Canadiens,,-113,2026-12-05T14:40:44Z,2026-12-05T0941
+7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,totals,Over,5.5,-128,2026-12-05T14:40:44Z,2026-12-05T0941
+7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,totals,Under,5.5,104,2026-12-05T14:40:44Z,2026-12-05T0941
+6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,h2h,Columbus Blue Jackets,,110,2026-12-05T14:40:44Z,2026-12-05T0941
+6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,h2h,Nashville Predators,,-132,2026-12-05T14:40:44Z,2026-12-05T0941
+6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,totals,Over,6.5,112,2026-12-05T14:40:44Z,2026-12-05T0941
+6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,totals,Under,6.5,-138,2026-12-05T14:40:44Z,2026-12-05T0941
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,h2h,New Jersey Devils,,-146,2026-12-05T14:40:44Z,2026-12-05T0941
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,h2h,Pittsburgh Penguins,,122,2026-12-05T14:40:44Z,2026-12-05T0941
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,totals,Over,6.5,-115,2026-12-05T14:40:44Z,2026-12-05T0941
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,totals,Under,6.5,-105,2026-12-05T14:40:44Z,2026-12-05T0941
+67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,h2h,Calgary Flames,,134,2026-12-05T14:40:44Z,2026-12-05T0941
+67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,h2h,Washington Capitals,,-162,2026-12-05T14:40:44Z,2026-12-05T0941
+67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,totals,Over,6.5,-102,2026-12-05T14:40:44Z,2026-12-05T0941
+67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,totals,Under,6.5,-120,2026-12-05T14:40:44Z,2026-12-05T0941
+b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,h2h,Ottawa Senators,,-130,2026-12-05T14:40:44Z,2026-12-05T0941
+b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,h2h,Tampa Bay Lightning,,108,2026-12-05T14:40:44Z,2026-12-05T0941
+b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,totals,Over,5.5,-118,2026-12-05T14:40:44Z,2026-12-05T0941
+b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,totals,Under,5.5,-104,2026-12-05T14:40:44Z,2026-12-05T0941
+61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,h2h,Carolina Hurricanes,,-295,2026-12-05T14:40:44Z,2026-12-05T0941
+61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,235,2026-12-05T14:40:44Z,2026-12-05T0941
+61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,totals,Over,6.5,-112,2026-12-05T14:40:44Z,2026-12-05T0941
+61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,totals,Under,6.5,-108,2026-12-05T14:40:44Z,2026-12-05T0941
+6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,h2h,Colorado Avalanche,,-144,2026-12-05T14:40:44Z,2026-12-05T0941
+6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,h2h,New York Rangers,,120,2026-12-05T14:40:44Z,2026-12-05T0941
+6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,totals,Over,5.5,-140,2026-12-05T14:40:44Z,2026-12-05T0941
+6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,totals,Under,5.5,114,2026-12-05T14:40:44Z,2026-12-05T0941
+04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,h2h,Vegas Golden Knights,,-166,2026-12-05T14:40:44Z,2026-12-05T0941
+04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,h2h,Winnipeg Jets,,138,2026-12-05T14:40:44Z,2026-12-05T0941
+04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,totals,Over,6.5,100,2026-12-05T14:40:44Z,2026-12-05T0941
+04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,totals,Under,6.5,-122,2026-12-05T14:40:44Z,2026-12-05T0941
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,h2h,Minnesota Wild,,-235,2026-12-05T14:40:44Z,2026-12-05T0941
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,h2h,Philadelphia Flyers,,190,2026-12-05T14:40:44Z,2026-12-05T0941
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,totals,Over,6.5,112,2026-12-05T14:40:44Z,2026-12-05T0941
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,totals,Under,6.5,-138,2026-12-05T14:40:44Z,2026-12-05T0941
+1b08f39f06abe1bee984e48e7724214d,2026-12-06T03:10:00Z,Vancouver Canucks,Dallas Stars,fanduel,h2h,Dallas Stars,,-375,2026-12-05T14:40:44Z,2026-12-05T0941
+1b08f39f06abe1bee984e48e7724214d,2026-12-06T03:10:00Z,Vancouver Canucks,Dallas Stars,fanduel,h2h,Vancouver Canucks,,290,2026-12-05T14:40:44Z,2026-12-05T0941
+1b08f39f06abe1bee984e48e7724214d,2026-12-06T03:10:00Z,Vancouver Canucks,Dallas Stars,fanduel,totals,Over,6.5,104,2026-12-05T14:40:44Z,2026-12-05T0941
+1b08f39f06abe1bee984e48e7724214d,2026-12-06T03:10:00Z,Vancouver Canucks,Dallas Stars,fanduel,totals,Under,6.5,-128,2026-12-05T14:40:44Z,2026-12-05T0941
+4c584428a1d2fa3d88888188f308bf85,2026-12-06T03:10:00Z,Los Angeles Kings,Utah Mammoth,fanduel,h2h,Los Angeles Kings,,-115,2026-12-05T14:40:44Z,2026-12-05T0941
+4c584428a1d2fa3d88888188f308bf85,2026-12-06T03:10:00Z,Los Angeles Kings,Utah Mammoth,fanduel,h2h,Utah Mammoth,,-104,2026-12-05T14:40:44Z,2026-12-05T0941
+4c584428a1d2fa3d88888188f308bf85,2026-12-06T03:10:00Z,Los Angeles Kings,Utah Mammoth,fanduel,totals,Over,6.5,102,2026-12-05T14:40:44Z,2026-12-05T0941
+4c584428a1d2fa3d88888188f308bf85,2026-12-06T03:10:00Z,Los Angeles Kings,Utah Mammoth,fanduel,totals,Under,6.5,-124,2026-12-05T14:40:44Z,2026-12-05T0941
