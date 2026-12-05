@@ -1,0 +1,25 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Rickard Rakell,over,2.5,106,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Rickard Rakell,under,2.5,-138,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Bryan Rust,over,2.5,122,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Bryan Rust,under,2.5,-160,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Evgeni Malkin,over,2.5,140,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Evgeni Malkin,under,2.5,-184,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Ben Kindel,over,1.5,-196,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Ben Kindel,under,1.5,148,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Arseny Gritsyuk,over,2.5,136,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Arseny Gritsyuk,under,2.5,-178,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Timo Meier,over,2.5,-178,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Timo Meier,under,2.5,136,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Luke Evangelista,over,1.5,-168,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Luke Evangelista,under,1.5,128,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,112,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-146,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Dougie Hamilton,over,2.5,126,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Dougie Hamilton,under,2.5,-165,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Erik Karlsson,over,2.5,128,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Erik Karlsson,under,2.5,-168,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Sidney Crosby,over,2.5,144,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Sidney Crosby,under,2.5,-190,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Luke Hughes,over,1.5,-156,2026-12-05T19:44:38Z,2026-12-05T1445
+e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,New Jersey Devils @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Luke Hughes,under,1.5,120,2026-12-05T19:44:38Z,2026-12-05T1445
