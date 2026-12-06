@@ -448,3 +448,96 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-12-04,Chicago Blackhawks @ St Louis Blues,8484390.0,Roman Kantserov,1.5,-118,-110,1.76,0.514,0.508,-128,-102,0.5265,over,-0.051,False,-118,-128,-0.0148,1.0,2.0,1.0,graded,0.8475
 2026-12-04,Buffalo Sabres @ Vancouver Canucks,8482097.0,Jack Quinn,2.5,-154,118,3.05,0.569,0.569,-154,118,0.5693,under,-0.059,False,118,118,-0.028,0.0,0.0,0.0,graded,1.18
 2026-12-04,San Jose Sharks @ New York Islanders,8485366.0,Matthew Schaefer,2.5,-144,110,2.98,0.554,0.553,-132,102,0.5347,over,-0.061,False,-144,-132,-0.0554,0.0,6.0,1.0,graded,0.6944
+2026-12-05,Detroit Red Wings @ Boston Bruins,8477956.0,David Pastrnak,3.5,108,-140,2.84,0.319,0.452,108,-140,0.4518,under,0.167,True,-140,-140,-0.0351,0.0,1.0,0.0,graded,0.7143
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8478864.0,Kirill Kaprizov,2.5,-178,136,2.83,0.522,0.602,-176,134,0.5987,under,0.127,True,136,134,-0.0225,1.0,1.0,0.0,graded,1.36
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8476887.0,Filip Forsberg,2.5,-182,138,2.86,0.529,0.606,-165,126,0.5846,under,0.122,True,138,126,-0.0047,1.0,5.0,1.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8478109.0,Victor Olofsson,2.5,132,-174,1.89,0.295,0.404,134,-176,0.4013,under,0.11,True,-174,-176,-0.0363,1.0,4.0,1.0,graded,-1.0
+2026-12-05,Colorado Avalanche @ New York Rangers,8482109.0,Alexis Lafrenière,2.5,122,-160,2.04,0.333,0.423,125,-164,0.4171,under,0.083,True,-160,-164,-0.0324,1.0,1.0,0.0,graded,0.625
+2026-12-05,Florida Panthers @ Montréal Canadiens,8477933.0,Sam Reinhart,2.5,-108,-120,2.36,0.413,0.488,106,-138,0.4557,under,0.075,True,-120,-138,-0.0011,1.0,1.0,0.0,graded,0.8333
+2026-12-05,Washington Capitals @ Calgary Flames,8484186.0,Ryan Leonard,2.5,-125,-104,2.52,0.452,0.521,-125,-104,0.5215,under,0.075,True,-104,-104,-0.0313,0.0,2.0,0.0,graded,0.9615
+2026-12-05,Detroit Red Wings @ Boston Bruins,8479337.0,Alex DeBrincat,3.5,-102,-128,3.23,0.399,0.474,106,-138,0.4557,under,0.07,True,-128,-138,-0.0171,1.0,1.0,0.0,graded,0.7812
+2026-12-05,Florida Panthers @ Montréal Canadiens,8480801.0,Brady Tkachuk,3.5,122,-160,2.98,0.348,0.423,136,-178,0.3982,under,0.059,True,-160,-178,-0.0136,1.0,2.0,0.0,graded,0.625
+2026-12-05,Colorado Avalanche @ New York Rangers,8476459.0,Mika Zibanejad,2.5,110,-144,2.21,0.376,0.447,110,-144,0.4466,under,0.057,True,-144,-144,-0.0367,0.0,1.0,0.0,graded,0.6944
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8482155.0,Alex Laferriere,2.5,-138,106,3.27,0.611,0.544,-138,106,0.5443,over,0.054,True,-138,-138,-0.0355,0.0,3.0,1.0,graded,0.7246
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8481557.0,Matt Boldy,3.5,-104,-125,3.31,0.415,0.479,-102,-128,0.4735,under,0.052,True,-125,-128,-0.0291,1.0,1.0,0.0,graded,0.8
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8484803.0,Trevor Connelly,2.5,140,-184,1.99,0.32,0.391,140,-184,0.3914,under,0.049,False,-184,-184,-0.0393,0.0,1.0,0.0,graded,0.5435
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8476389.0,Vincent Trocheck,1.5,-196,148,2.0,0.579,0.622,-196,148,0.6215,under,0.045,False,148,148,-0.0247,0.0,1.0,0.0,graded,1.48
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8482146.0,Luke Evangelista,1.5,-174,132,1.9,0.552,0.596,-168,128,0.5884,under,0.038,False,132,128,-0.0194,1.0,3.0,1.0,graded,-1.0
+2026-12-05,Washington Capitals @ Calgary Flames,8480797.0,Joel Farabee,2.5,118,-154,2.19,0.371,0.431,118,-154,0.4307,under,0.037,False,-154,-154,-0.037,0.0,4.0,1.0,graded,-1.0
+2026-12-05,Colorado Avalanche @ New York Rangers,8482157.0,Will Cuylle,2.5,132,-174,2.08,0.343,0.404,132,-174,0.4043,under,0.034,False,-174,-174,-0.0394,0.0,4.0,1.0,graded,-1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8481559.0,Jack Hughes,3.5,108,-140,3.22,0.397,0.452,112,-146,0.4428,under,0.033,False,-140,-146,-0.0262,1.0,5.0,1.0,graded,-1.0
+2026-12-05,Florida Panthers @ Montréal Canadiens,8483515.0,Juraj Slafkovský,1.5,-160,122,2.23,0.634,0.577,-154,118,0.5693,over,0.03,False,-160,-154,-0.0461,0.0,1.0,0.0,graded,-1.0
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8482124.0,Quinton Byfield,1.5,-170,130,2.29,0.647,0.592,-170,130,0.5915,over,0.028,False,-170,-170,-0.0381,0.0,1.0,0.0,graded,-1.0
+2026-12-05,Florida Panthers @ Montréal Canadiens,8481540.0,Cole Caufield,2.5,-118,-110,2.99,0.556,0.508,-106,-122,0.4836,over,0.028,False,-118,-106,-0.0577,0.0,0.0,0.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8478483.0,Mitch Marner,2.5,128,-168,2.5,0.447,0.412,132,-174,0.4043,over,0.019,False,128,132,-0.0343,0.0,4.0,1.0,graded,1.28
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8485414.0,Ben Kindel,1.5,-188,142,2.37,0.665,0.612,-196,148,0.6215,over,0.018,False,-188,-196,-0.0313,1.0,3.0,1.0,graded,0.5319
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8478493.0,Joel Eriksson Ek,2.5,-146,112,2.82,0.52,0.557,-146,112,0.5572,under,0.017,False,112,112,-0.0289,0.0,2.0,0.0,graded,1.12
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8474600.0,Roman Josi,2.5,114,-148,2.62,0.475,0.439,108,-140,0.4518,over,0.017,False,114,108,-0.0155,1.0,1.0,0.0,graded,-1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8476462.0,Dougie Hamilton,2.5,136,-178,2.43,0.43,0.398,126,-165,0.4154,over,0.016,False,136,126,-0.0083,1.0,4.0,1.0,graded,1.36
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8478414.0,Timo Meier,2.5,-174,132,3.02,0.562,0.596,-178,136,0.6018,under,0.015,False,132,136,-0.0328,0.0,1.0,0.0,graded,1.32
+2026-12-05,Tampa Bay Lightning @ Ottawa Senators,8481596.0,Shane Pinto,2.5,154,-205,1.98,0.318,0.369,154,-205,0.3694,under,0.015,False,-205,-205,-0.0415,0.0,3.0,1.0,graded,-1.0
+2026-12-05,Colorado Avalanche @ New York Rangers,8475172.0,Nazem Kadri,2.5,-106,-122,2.48,0.442,0.484,-106,-122,0.4836,under,0.015,False,-122,-122,-0.0331,0.0,4.0,1.0,graded,-1.0
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8484387.0,Matvei Michkov,1.5,-130,100,1.69,0.493,0.531,-135,104,0.5396,under,0.014,False,100,104,-0.0396,0.0,1.0,0.0,graded,1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8476483.0,Rickard Rakell,2.5,108,-140,2.67,0.487,0.452,106,-138,0.4557,over,0.012,False,108,106,-0.0251,1.0,4.0,1.0,graded,1.08
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8478439.0,Travis Konecny,1.5,-148,114,2.1,0.604,0.561,-140,108,0.5482,over,0.011,False,-148,-140,-0.0486,0.0,1.0,0.0,graded,-1.0
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8477942.0,Kevin Fiala,1.5,-160,122,2.17,0.62,0.577,-160,122,0.5774,over,0.008,False,-160,-160,-0.038,0.0,4.0,1.0,graded,0.625
+2026-12-05,Washington Capitals @ Calgary Flames,8482679.0,Matt Coronato,2.5,100,-130,2.43,0.43,0.469,100,-130,0.4694,under,0.008,False,-130,-130,-0.0346,0.0,1.0,0.0,graded,0.7692
+2026-12-05,Dallas Stars @ Vancouver Canucks,8480036.0,Miro Heiskanen,1.5,-170,130,1.94,0.563,0.592,-170,130,0.5915,under,0.005,False,130,130,-0.0263,0.0,2.0,1.0,graded,-1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8475810.0,Bryan Rust,2.5,130,-170,2.18,0.369,0.408,122,-160,0.4226,under,0.003,False,-170,-160,-0.0523,0.0,1.0,0.0,graded,0.5882
+2026-12-05,Dallas Stars @ Vancouver Canucks,8478498.0,Jake DeBrusk,2.5,134,-176,2.15,0.361,0.401,134,-176,0.4013,under,0.002,False,-176,-176,-0.0389,0.0,,,void,
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8475745.0,Charlie Coyle,2.5,144,-190,2.09,0.346,0.385,144,-190,0.3848,under,-0.002,False,-190,-190,-0.04,0.0,2.0,0.0,graded,0.5263
+2026-12-05,Washington Capitals @ Calgary Flames,8484873.0,Cole Hutson,2.5,110,-144,2.36,0.413,0.447,110,-144,0.4466,under,-0.006,False,-144,-144,-0.0367,0.0,1.0,0.0,graded,0.6944
+2026-12-05,Florida Panthers @ Montréal Canadiens,8480018.0,Nick Suzuki,2.5,140,-184,2.36,0.413,0.391,140,-184,0.3914,over,-0.008,False,140,140,-0.0253,0.0,3.0,1.0,graded,1.4
+2026-12-05,Tampa Bay Lightning @ Ottawa Senators,8480208.0,Drake Batherson,1.5,-156,120,1.89,0.55,0.573,-156,120,0.5728,under,-0.009,False,120,120,-0.0273,0.0,2.0,1.0,graded,-1.0
+2026-12-05,Detroit Red Wings @ Boston Bruins,8482175.0,JJ Peterka,2.5,122,-160,2.27,0.391,0.423,122,-160,0.4226,under,-0.011,False,-160,-160,-0.038,0.0,1.0,0.0,graded,0.625
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8480002.0,Nico Hischier,1.5,-178,136,2.01,0.581,0.602,-178,136,0.6018,under,-0.012,False,136,136,-0.0255,0.0,2.0,1.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8476448.0,William Karlsson,1.5,-188,142,2.28,0.645,0.612,-188,142,0.6124,over,-0.012,False,-188,-188,-0.0404,0.0,3.0,1.0,graded,0.5319
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8482159.0,Tyson Foerster,1.5,-146,112,2.03,0.586,0.557,-146,112,0.5572,over,-0.012,False,-146,-146,-0.0363,0.0,0.0,0.0,graded,-1.0
+2026-12-05,Detroit Red Wings @ Boston Bruins,8479987.0,Morgan Geekie,1.5,-196,148,2.1,0.604,0.622,-196,148,0.6215,under,-0.017,False,148,148,-0.0247,0.0,3.0,1.0,graded,-1.0
+2026-12-05,Colorado Avalanche @ New York Rangers,8475754.0,Brock Nelson,2.5,148,-196,2.29,0.396,0.378,148,-196,0.3785,over,-0.018,False,148,148,-0.0247,0.0,0.0,0.0,graded,-1.0
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8484166.0,Adam Fantilli,2.5,-104,-125,2.53,0.454,0.479,-110,-118,0.4918,under,-0.018,False,-125,-118,-0.0474,0.0,2.0,0.0,graded,0.8
+2026-12-05,Colorado Avalanche @ New York Rangers,8480069.0,Cale Makar,2.5,-102,-128,2.51,0.449,0.474,-102,-128,0.4735,under,-0.019,False,-128,-128,-0.0349,0.0,4.0,1.0,graded,-1.0
+2026-12-05,Dallas Stars @ Vancouver Canucks,8478449.0,Roope Hintz,1.5,-164,125,2.12,0.608,0.583,-164,125,0.5829,over,-0.021,False,-164,-164,-0.0383,0.0,2.0,1.0,graded,0.6098
+2026-12-05,Washington Capitals @ Calgary Flames,8474150.0,Mikael Backlund,2.5,126,-165,2.27,0.391,0.415,126,-165,0.4154,under,-0.022,False,-165,-165,-0.0381,0.0,4.0,1.0,graded,-1.0
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8478460.0,Zach Werenski,3.5,128,-168,3.17,0.387,0.412,126,-165,0.4154,under,-0.022,False,-168,-165,-0.0423,0.0,1.0,0.0,graded,0.5952
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8480015.0,Owen Tippett,1.5,-165,126,2.12,0.608,0.585,-156,120,0.5728,over,-0.023,False,-165,-156,-0.0499,0.0,2.0,1.0,graded,0.6061
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8480014.0,Gabriel Vilardi,1.5,-135,104,1.79,0.522,0.54,-138,104,0.5419,under,-0.025,False,104,104,-0.0321,0.0,0.0,0.0,graded,1.04
+2026-12-05,Colorado Avalanche @ New York Rangers,8477476.0,Artturi Lehkonen,2.5,136,-182,2.19,0.371,0.396,136,-182,0.3963,under,-0.026,False,-182,-182,-0.0417,0.0,2.0,0.0,graded,0.5495
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8476539.0,Jonathan Marchessault,2.5,136,-178,2.21,0.376,0.398,126,-165,0.4154,under,-0.026,False,-178,-165,-0.0557,0.0,1.0,0.0,graded,0.5618
+2026-12-05,Florida Panthers @ Montréal Canadiens,8479314.0,Matthew Tkachuk,2.5,106,-138,2.61,0.473,0.456,104,-135,0.4604,over,-0.026,False,106,104,-0.025,1.0,2.0,0.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8478398.0,Kyle Connor,3.5,110,-144,3.36,0.425,0.447,108,-140,0.4518,under,-0.026,False,-144,-140,-0.042,0.0,2.0,0.0,graded,0.6944
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8482149.0,Cole Perfetti,2.5,136,-178,2.22,0.379,0.398,140,-182,0.3923,under,-0.03,False,-178,-182,-0.0326,1.0,1.0,0.0,graded,0.5618
+2026-12-05,Washington Capitals @ Calgary Flames,8471214.0,Alex Ovechkin,1.5,-160,122,1.94,0.563,0.577,-160,122,0.5774,under,-0.03,False,122,122,-0.0278,0.0,1.0,0.0,graded,1.22
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8474578.0,Erik Karlsson,2.5,126,-165,2.29,0.396,0.415,128,-168,0.4116,under,-0.03,False,-165,-168,-0.0343,1.0,2.0,0.0,graded,0.6061
+2026-12-05,Dallas Stars @ Vancouver Canucks,8480027.0,Jason Robertson,3.5,122,-160,3.25,0.403,0.423,122,-160,0.4226,under,-0.03,False,-160,-160,-0.038,0.0,3.0,0.0,graded,0.625
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8479343.0,Clayton Keller,2.5,110,-144,2.56,0.461,0.447,110,-144,0.4466,over,-0.031,False,110,110,-0.0296,0.0,0.0,0.0,graded,-1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8471215.0,Evgeni Malkin,2.5,146,-192,2.28,0.394,0.382,140,-184,0.3914,over,-0.032,False,146,140,-0.0151,1.0,2.0,0.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8478403.0,Jack Eichel,2.5,-176,134,3.14,0.586,0.599,-165,126,0.5846,under,-0.032,False,134,126,-0.0119,1.0,1.0,0.0,graded,1.34
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8477960.0,Adrian Kempe,2.5,-118,-110,2.7,0.493,0.508,-118,-110,0.5082,under,-0.033,False,-110,-110,-0.032,0.0,2.0,0.0,graded,0.9091
+2026-12-05,Tampa Bay Lightning @ Ottawa Senators,8482105.0,Jake Sanderson,1.5,-168,128,1.99,0.576,0.588,-164,125,0.5829,under,-0.033,False,128,125,-0.0215,1.0,3.0,1.0,graded,-1.0
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8482699.0,Dylan Guenther,2.5,-120,-108,2.85,0.527,0.512,-120,-108,0.5123,over,-0.035,False,-120,-120,-0.0331,0.0,1.0,0.0,graded,-1.0
+2026-12-05,Philadelphia Flyers @ Minnesota Wild,8480800.0,Quinn Hughes,2.5,142,-188,2.3,0.399,0.388,126,-165,0.4154,over,-0.035,False,142,126,0.0022,1.0,3.0,1.0,graded,1.42
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8475314.0,Anders Lee,2.5,148,-196,2.26,0.389,0.378,148,-196,0.3785,over,-0.036,False,148,148,-0.0247,0.0,3.0,1.0,graded,1.48
+2026-12-05,Florida Panthers @ Montréal Canadiens,8477935.0,Sam Bennett,2.5,134,-176,2.25,0.386,0.401,132,-174,0.4043,under,-0.037,False,-176,-174,-0.042,0.0,2.0,0.0,graded,0.5682
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8471675.0,Sidney Crosby,2.5,148,-196,2.16,0.364,0.378,144,-190,0.3848,under,-0.039,False,-196,-190,-0.047,0.0,3.0,1.0,graded,-1.0
+2026-12-05,Colorado Avalanche @ New York Rangers,8476468.0,J.T. Miller,1.5,-188,142,2.2,0.627,0.612,-188,142,0.6124,over,-0.039,False,-188,-188,-0.0404,0.0,3.0,1.0,graded,0.5319
+2026-12-05,Florida Panthers @ Montréal Canadiens,8473419.0,Brad Marchand,1.5,-168,128,2.0,0.579,0.588,-170,130,0.5915,under,-0.039,False,128,130,-0.0301,0.0,3.0,1.0,graded,-1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8482684.0,Luke Hughes,1.5,-170,130,2.1,0.604,0.592,-156,120,0.5728,over,-0.041,False,-170,-156,-0.0569,0.0,3.0,1.0,graded,0.5882
+2026-12-05,Dallas Stars @ Vancouver Canucks,8478444.0,Brock Boeser,1.5,-165,126,1.99,0.576,0.585,-165,126,0.5846,under,-0.042,False,126,126,-0.0271,0.0,2.0,1.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8476881.0,Tomas Hertl,2.5,122,-160,2.35,0.411,0.423,122,-160,0.4226,under,-0.043,False,-160,-160,-0.038,0.0,2.0,0.0,graded,0.625
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8477504.0,Josh Morrissey,1.5,-140,108,1.92,0.558,0.548,-128,-102,0.5265,over,-0.044,False,-140,-128,-0.0569,0.0,1.0,0.0,graded,-1.0
+2026-12-05,Detroit Red Wings @ Boston Bruins,8482078.0,Lucas Raymond,2.5,128,-168,2.31,0.401,0.412,128,-168,0.4116,under,-0.045,False,-168,-168,-0.0385,0.0,2.0,0.0,graded,0.5952
+2026-12-05,Utah Mammoth @ Los Angeles Kings,8478550.0,Artemi Panarin,2.5,-122,-106,2.77,0.509,0.516,-122,-106,0.5164,under,-0.046,False,-106,-106,-0.031,0.0,1.0,0.0,graded,0.9434
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8474564.0,Steven Stamkos,2.5,110,-140,2.53,0.454,0.449,108,-140,0.4518,over,-0.046,False,110,108,-0.0244,1.0,1.0,0.0,graded,-1.0
+2026-12-05,Winnipeg Jets @ Vegas Golden Knights,8476460.0,Mark Scheifele,1.5,-165,126,2.06,0.594,0.585,-160,122,0.5774,over,-0.046,False,-165,-160,-0.0453,0.0,2.0,1.0,graded,0.6061
+2026-12-05,Washington Capitals @ Calgary Flames,8477949.0,Alex Tuch,2.5,-104,-125,2.6,0.471,0.479,-104,-125,0.4785,under,-0.047,False,-125,-125,-0.0341,0.0,2.0,0.0,graded,0.8
+2026-12-05,Detroit Red Wings @ Boston Bruins,8478042.0,Viktor Arvidsson,2.5,108,-140,2.49,0.445,0.452,112,-146,0.4428,under,-0.048,False,-140,-146,-0.0262,1.0,4.0,1.0,graded,-1.0
+2026-12-05,Tampa Bay Lightning @ Ottawa Senators,8481528.0,Dylan Cozens,2.5,136,-178,2.27,0.391,0.398,132,-174,0.4043,under,-0.049,False,-178,-174,-0.0446,0.0,2.0,0.0,graded,0.5618
+2026-12-05,Washington Capitals @ Calgary Flames,8481068.0,Yegor Sharangovich,1.5,-165,126,2.05,0.591,0.585,-165,126,0.5846,over,-0.05,False,-165,-165,-0.0381,0.0,0.0,0.0,graded,-1.0
+2026-12-05,Tampa Bay Lightning @ Ottawa Senators,8482116.0,Tim Stützle,1.5,-170,130,2.07,0.596,0.592,-178,136,0.6018,over,-0.053,False,-170,-178,-0.0279,1.0,2.0,1.0,graded,0.5882
+2026-12-05,Dallas Stars @ Vancouver Canucks,8478420.0,Mikko Rantanen,2.5,136,-178,2.31,0.401,0.398,136,-178,0.3982,over,-0.053,False,136,136,-0.0255,0.0,6.0,1.0,graded,1.36
+2026-12-05,Dallas Stars @ Vancouver Canucks,8482740.0,Wyatt Johnston,2.5,-115,-113,2.72,0.498,0.502,-115,-113,0.502,under,-0.054,False,-113,-113,-0.0326,0.0,5.0,1.0,graded,-1.0
+2026-12-05,Florida Panthers @ Montréal Canadiens,8477946.0,Dylan Larkin,2.5,100,-130,2.6,0.471,0.469,100,-130,0.4694,over,-0.059,False,100,100,-0.0306,0.0,3.0,1.0,graded,1.0
+2026-12-05,New Jersey Devils @ Pittsburgh Penguins,8481721.0,Arseny Gritsyuk,2.5,142,-188,2.26,0.389,0.388,136,-178,0.3982,over,-0.059,False,142,136,-0.015,1.0,4.0,1.0,graded,1.42
+2026-12-05,Columbus Blue Jackets @ Nashville Predators,8482660.0,Kent Johnson,2.5,134,-178,2.3,0.399,0.4,142,-188,0.3876,under,-0.061,False,-178,-188,-0.0279,1.0,2.0,0.0,graded,0.5618
+2026-12-05,Florida Panthers @ Montréal Canadiens,8477409.0,Carter Verhaeghe,2.5,128,-170,2.35,0.411,0.411,132,-174,0.4043,over,-0.063,False,128,132,-0.0343,0.0,3.0,1.0,graded,1.28
