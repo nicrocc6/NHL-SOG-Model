@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,over,2.5,-146,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,under,2.5,112,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Matvei Michkov,over,1.5,-135,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Matvei Michkov,under,1.5,104,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,over,2.5,126,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,under,2.5,-165,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Travis Konecny,over,1.5,-140,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Travis Konecny,under,1.5,108,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,over,3.5,-102,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,under,3.5,-128,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,over,2.5,-176,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,under,2.5,134,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Owen Tippett,over,1.5,-156,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Owen Tippett,under,1.5,120,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Tyson Foerster,over,1.5,-146,2026-12-06T00:34:05Z,2026-12-05T1935
+445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Philadelphia Flyers @ Minnesota Wild,fanduel,player_shots_on_goal,Tyson Foerster,under,1.5,112,2026-12-06T00:34:05Z,2026-12-05T1935
