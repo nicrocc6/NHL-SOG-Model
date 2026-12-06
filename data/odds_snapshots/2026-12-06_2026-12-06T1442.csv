@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Evgeni Malkin,over,2.5,126,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Evgeni Malkin,under,2.5,-165,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Macklin Celebrini,over,3.5,100,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Macklin Celebrini,under,3.5,-130,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Erik Karlsson,over,2.5,128,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Erik Karlsson,under,2.5,-168,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Ben Kindel,over,2.5,126,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Ben Kindel,under,2.5,-168,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Will Smith,over,2.5,148,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Will Smith,under,2.5,-196,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Rickard Rakell,over,2.5,-125,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Rickard Rakell,under,2.5,-104,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Bryan Rust,over,2.5,102,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Bryan Rust,under,2.5,-132,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Sidney Crosby,over,2.5,128,2026-12-06T19:42:37Z,2026-12-06T1442
+b844ec87c470bca9d95415c4a378cde7,2026-12-06T20:10:00Z,San Jose Sharks @ Pittsburgh Penguins,fanduel,player_shots_on_goal,Sidney Crosby,under,2.5,-170,2026-12-06T19:42:37Z,2026-12-06T1442
