@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Martin Necas,over,2.5,114,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Martin Necas,under,2.5,-148,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,-135,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,104,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Cale Makar,over,2.5,-118,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Cale Makar,under,2.5,-110,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Nazem Kadri,over,2.5,100,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Nazem Kadri,under,2.5,-130,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,-128,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,-102,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Brock Nelson,over,2.5,128,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Brock Nelson,under,2.5,-168,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Artturi Lehkonen,over,2.5,112,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Artturi Lehkonen,under,2.5,-146,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,over,2.5,142,2026-12-07T17:53:35Z,2026-12-07T1254
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,under,2.5,-188,2026-12-07T17:53:35Z,2026-12-07T1254
