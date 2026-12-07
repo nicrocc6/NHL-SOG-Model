@@ -1,12 +1,12 @@
 # Model scorecard
 
-_Updated 2026-12-06 09:40 ET by the nightly job._
+_Updated 2026-12-07 09:55 ET by the nightly job._
 
 ## Paper picks (every FanDuel prop at 5%+ EV at the morning pull)
 
-- All time: 67 bets, 38-29, +6.58 units, ROI +9.8%, avg CLV -2.9%, line moved your way 37%
-- Last 7 days: 43 bets, 24-19, +4.99 units, ROI +11.6%, avg CLV -2.9%, line moved your way 33%
-- Last 30 days: 67 bets, 38-29, +6.58 units, ROI +9.8%, avg CLV -2.9%, line moved your way 37%
+- All time: 74 bets, 41-33, +4.56 units, ROI +6.2%, avg CLV -2.9%, line moved your way 39%
+- Last 7 days: 50 bets, 27-23, +2.97 units, ROI +5.9%, avg CLV -2.8%, line moved your way 36%
+- Last 30 days: 74 bets, 41-33, +4.56 units, ROI +6.2%, avg CLV -2.9%, line moved your way 39%
 
 ## Your real bets
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 09:40 ET by the nightly job._
 
 ## Model vs FanDuel on every graded prop
 
-Props graded: 538 (lower log loss = better probabilities)
+Props graded: 589 (lower log loss = better probabilities)
 
 | Forecast | Log loss |
 |---|---|
-| Model | 0.6810 |
+| Model | 0.6813 |
 | FanDuel no-vig, morning | 0.6784 |
-| FanDuel no-vig, closing | 0.6781 |
-| 50/50 blend of model + morning line | 0.6789 |
+| FanDuel no-vig, closing | 0.6787 |
+| 50/50 blend of model + morning line | 0.6790 |
 
 If the model's number drops below FanDuel's closing line over a few hundred props, it is beating the market.

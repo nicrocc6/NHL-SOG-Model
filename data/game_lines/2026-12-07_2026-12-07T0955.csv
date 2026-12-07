@@ -1,0 +1,17 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,New York Islanders,Colorado Avalanche,fanduel,h2h,Colorado Avalanche,,-156,2026-12-07T14:55:15Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,New York Islanders,Colorado Avalanche,fanduel,h2h,New York Islanders,,130,2026-12-07T14:55:15Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,New York Islanders,Colorado Avalanche,fanduel,totals,Over,6.5,106,2026-12-07T14:55:15Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,New York Islanders,Colorado Avalanche,fanduel,totals,Under,6.5,-130,2026-12-07T14:55:15Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Tampa Bay Lightning,Columbus Blue Jackets,fanduel,h2h,Columbus Blue Jackets,,126,2026-12-07T14:55:15Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Tampa Bay Lightning,Columbus Blue Jackets,fanduel,h2h,Tampa Bay Lightning,,-150,2026-12-07T14:55:15Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Tampa Bay Lightning,Columbus Blue Jackets,fanduel,totals,Over,5.5,-132,2026-12-07T14:55:15Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Tampa Bay Lightning,Columbus Blue Jackets,fanduel,totals,Under,5.5,108,2026-12-07T14:55:15Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New York Rangers,New Jersey Devils,fanduel,h2h,New Jersey Devils,,-152,2026-12-07T14:55:15Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New York Rangers,New Jersey Devils,fanduel,h2h,New York Rangers,,126,2026-12-07T14:55:15Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New York Rangers,New Jersey Devils,fanduel,totals,Over,6.5,108,2026-12-07T14:55:15Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New York Rangers,New Jersey Devils,fanduel,totals,Under,6.5,-132,2026-12-07T14:55:15Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Vancouver Canucks,Washington Capitals,fanduel,h2h,Vancouver Canucks,,235,2026-12-07T14:55:15Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Vancouver Canucks,Washington Capitals,fanduel,h2h,Washington Capitals,,-295,2026-12-07T14:55:15Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Vancouver Canucks,Washington Capitals,fanduel,totals,Over,6.5,-124,2026-12-07T14:55:15Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Vancouver Canucks,Washington Capitals,fanduel,totals,Under,6.5,102,2026-12-07T14:55:15Z,2026-12-07T0955

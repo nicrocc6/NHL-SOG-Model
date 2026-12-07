@@ -1,0 +1,45 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Martin Necas,over,2.5,120,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Martin Necas,under,2.5,-156,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,-148,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,114,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Cale Makar,over,2.5,-114,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Cale Makar,under,2.5,-114,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Nazem Kadri,over,2.5,104,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Nazem Kadri,under,2.5,-135,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,-146,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,112,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Brock Nelson,over,2.5,122,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Brock Nelson,under,2.5,-160,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Artturi Lehkonen,over,2.5,122,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Artturi Lehkonen,under,2.5,-160,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,over,2.5,116,2026-12-07T14:55:18Z,2026-12-07T0955
+c45695f1811358f446d3279241687219,2026-12-07T18:10:00Z,Colorado Avalanche @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,under,2.5,-152,2026-12-07T14:55:18Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Kent Johnson,over,1.5,-165,2026-12-07T14:55:32Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Kent Johnson,under,1.5,126,2026-12-07T14:55:32Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Zach Werenski,over,2.5,-148,2026-12-07T14:55:32Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Zach Werenski,under,2.5,114,2026-12-07T14:55:32Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Adam Fantilli,over,1.5,-196,2026-12-07T14:55:32Z,2026-12-07T0955
+ff0a8c2b49b00276753ddd05aeb56f7e,2026-12-08T00:10:00Z,Columbus Blue Jackets @ Tampa Bay Lightning,fanduel,player_shots_on_goal,Adam Fantilli,under,1.5,150,2026-12-07T14:55:32Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Timo Meier,over,2.5,-178,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Timo Meier,under,2.5,136,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,100,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-130,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Mika Zibanejad,over,2.5,120,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Mika Zibanejad,under,2.5,-156,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Nico Hischier,over,2.5,144,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Nico Hischier,under,2.5,-190,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Luke Hughes,over,2.5,144,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Luke Hughes,under,2.5,-190,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,J.T. Miller,over,1.5,-188,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,J.T. Miller,under,1.5,142,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Alexis Lafrenière,over,2.5,126,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Alexis Lafrenière,under,2.5,-165,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Will Cuylle,over,2.5,132,2026-12-07T14:54:59Z,2026-12-07T0955
+9d93c623423eec36efdac5ce24a6d018,2026-12-08T00:10:00Z,New Jersey Devils @ New York Rangers,fanduel,player_shots_on_goal,Will Cuylle,under,2.5,-174,2026-12-07T14:54:59Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Cole Hutson,over,2.5,120,2026-12-07T14:55:00Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Cole Hutson,under,2.5,-156,2026-12-07T14:55:00Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Ryan Leonard,over,2.5,-122,2026-12-07T14:55:00Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Ryan Leonard,under,2.5,-106,2026-12-07T14:55:00Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Alex Tuch,over,2.5,104,2026-12-07T14:55:00Z,2026-12-07T0955
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:10:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Alex Tuch,under,2.5,-135,2026-12-07T14:55:00Z,2026-12-07T0955
