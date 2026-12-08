@@ -1,0 +1,9 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Cole Hutson,over,2.5,130,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Cole Hutson,under,2.5,-170,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Ryan Leonard,over,2.5,-132,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Ryan Leonard,under,2.5,102,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Alex Tuch,over,2.5,-113,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Alex Tuch,under,2.5,-115,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Brock Boeser,over,2.5,120,2026-12-08T02:11:31Z,2026-12-07T2112
+573d9b8ae3e2f618032243b97266ea81,2026-12-08T02:15:00Z,Washington Capitals @ Vancouver Canucks,fanduel,player_shots_on_goal,Brock Boeser,under,2.5,-156,2026-12-08T02:11:31Z,2026-12-07T2112
