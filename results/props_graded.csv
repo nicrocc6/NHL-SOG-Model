@@ -592,3 +592,25 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-12-06,Edmonton Oilers @ Chicago Blackhawks,8483493.0,Frank Nazar,1.5,-196,148,2.19,0.625,0.622,-196,148,0.6215,over,-0.056,False,-196,-196,-0.0406,0.0,3.0,1.0,graded,0.5102
 2026-12-06,Ottawa Senators @ Montréal Canadiens,8481528.0,Dylan Cozens,2.5,134,-176,2.3,0.399,0.401,134,-176,0.4013,under,-0.057,False,-176,-176,-0.0389,0.0,3.0,1.0,graded,-1.0
 2026-12-06,Edmonton Oilers @ Chicago Blackhawks,8480803.0,Evan Bouchard,2.5,-102,-128,2.61,0.473,0.474,102,-132,0.4653,under,-0.061,False,-128,-132,-0.0267,1.0,2.0,0.0,graded,0.7812
+2026-12-07,Washington Capitals @ Vancouver Canucks,8484186.0,Ryan Leonard,2.5,-122,-106,2.27,0.391,0.516,-132,102,0.5347,under,0.183,True,-106,102,-0.0493,0.0,2.0,0.0,graded,0.9434
+2026-12-07,Colorado Avalanche @ New York Islanders,8478445.0,Mathew Barzal,2.5,116,-152,2.08,0.343,0.434,142,-188,0.3876,under,0.089,True,-152,-188,0.0092,1.0,2.0,0.0,graded,0.6579
+2026-12-07,Colorado Avalanche @ New York Islanders,8477500.0,Bo Horvat,2.5,-146,112,2.75,0.505,0.557,-128,-102,0.5265,under,0.05,True,112,-102,0.0018,1.0,3.0,1.0,graded,-1.0
+2026-12-07,New Jersey Devils @ New York Rangers,8481559.0,Jack Hughes,3.5,100,-130,3.29,0.411,0.469,102,-132,0.4653,under,0.042,False,-130,-132,-0.0305,1.0,5.0,1.0,graded,-1.0
+2026-12-07,Washington Capitals @ Vancouver Canucks,8484873.0,Cole Hutson,2.5,120,-156,2.18,0.369,0.427,130,-170,0.4085,under,0.036,False,-156,-170,-0.0178,1.0,4.0,1.0,graded,-1.0
+2026-12-07,Columbus Blue Jackets @ Tampa Bay Lightning,8484166.0,Adam Fantilli,1.5,-196,150,2.44,0.679,0.623,-196,148,0.6215,over,0.025,False,-196,-196,-0.0406,0.0,2.0,1.0,graded,0.5102
+2026-12-07,Colorado Avalanche @ New York Islanders,8480039.0,Martin Necas,2.5,120,-156,2.56,0.461,0.427,114,-148,0.4392,over,0.015,False,120,114,-0.0154,1.0,3.0,1.0,graded,1.2
+2026-12-07,New Jersey Devils @ New York Rangers,8476459.0,Mika Zibanejad,2.5,120,-156,2.24,0.384,0.427,126,-168,0.4138,under,0.011,False,-156,-168,-0.0232,1.0,0.0,0.0,graded,0.641
+2026-12-07,New Jersey Devils @ New York Rangers,8478414.0,Timo Meier,2.5,-178,136,3.07,0.572,0.602,-178,136,0.6018,under,0.009,False,136,136,-0.0255,0.0,4.0,1.0,graded,-1.0
+2026-12-07,New Jersey Devils @ New York Rangers,8482157.0,Will Cuylle,2.5,132,-174,2.17,0.366,0.404,132,-174,0.4043,under,-0.002,False,-174,-174,-0.0394,0.0,3.0,1.0,graded,-1.0
+2026-12-07,Washington Capitals @ Vancouver Canucks,8477949.0,Alex Tuch,2.5,104,-135,2.44,0.433,0.46,-113,-115,0.498,under,-0.013,False,-135,-115,-0.0724,0.0,2.0,0.0,graded,0.7407
+2026-12-07,New Jersey Devils @ New York Rangers,8482109.0,Alexis Lafrenière,2.5,126,-165,2.25,0.386,0.415,136,-178,0.3982,under,-0.014,False,-165,-178,-0.0209,1.0,2.0,0.0,graded,0.6061
+2026-12-07,Colorado Avalanche @ New York Islanders,8477476.0,Artturi Lehkonen,2.5,122,-160,2.29,0.396,0.423,112,-146,0.4428,under,-0.019,False,-160,-146,-0.0582,0.0,2.0,0.0,graded,0.625
+2026-12-07,Colorado Avalanche @ New York Islanders,8475754.0,Brock Nelson,2.5,122,-160,2.29,0.396,0.423,128,-168,0.4116,under,-0.019,False,-160,-168,-0.027,1.0,2.0,0.0,graded,0.625
+2026-12-07,Colorado Avalanche @ New York Islanders,8485366.0,Matthew Schaefer,2.5,-148,114,3.13,0.584,0.561,-135,104,0.5396,over,-0.021,False,-148,-135,-0.0572,0.0,5.0,1.0,graded,0.6757
+2026-12-07,New Jersey Devils @ New York Rangers,8480002.0,Nico Hischier,2.5,144,-190,2.14,0.359,0.385,138,-182,0.3943,under,-0.021,False,-190,-182,-0.0495,0.0,2.0,0.0,graded,0.5263
+2026-12-07,New Jersey Devils @ New York Rangers,8476468.0,J.T. Miller,1.5,-188,142,2.2,0.627,0.612,-188,142,0.6124,over,-0.039,False,-188,-188,-0.0404,0.0,1.0,0.0,graded,-1.0
+2026-12-07,Columbus Blue Jackets @ Tampa Bay Lightning,8482660.0,Kent Johnson,1.5,-165,126,2.07,0.596,0.585,-170,130,0.5915,over,-0.043,False,-165,-170,-0.0311,1.0,1.0,0.0,graded,-1.0
+2026-12-07,New Jersey Devils @ New York Rangers,8482684.0,Luke Hughes,2.5,144,-190,2.27,0.391,0.385,150,-198,0.3758,over,-0.046,False,144,150,-0.034,0.0,3.0,1.0,graded,1.44
+2026-12-07,Colorado Avalanche @ New York Islanders,8480069.0,Cale Makar,2.5,-114,-114,2.71,0.496,0.5,-118,-110,0.5082,under,-0.053,False,-114,-110,-0.0409,0.0,7.0,1.0,graded,-1.0
+2026-12-07,Columbus Blue Jackets @ Tampa Bay Lightning,8478460.0,Zach Werenski,2.5,-148,114,3.03,0.564,0.561,-170,130,0.5915,over,-0.054,False,-148,-170,-0.0052,1.0,6.0,1.0,graded,0.6757
+2026-12-07,Colorado Avalanche @ New York Islanders,8475172.0,Nazem Kadri,2.5,104,-135,2.56,0.461,0.46,100,-130,0.4694,over,-0.059,False,104,100,-0.0208,1.0,3.0,1.0,graded,1.04
