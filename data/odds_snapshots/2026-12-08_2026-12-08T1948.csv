@@ -1,0 +1,51 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Connor McDavid,over,2.5,-164,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Connor McDavid,under,2.5,125,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Blake Coleman,over,1.5,-174,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Blake Coleman,under,1.5,132,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,over,2.5,140,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,under,2.5,-184,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,over,1.5,-148,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,under,1.5,114,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Leon Draisaitl,over,3.5,130,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Leon Draisaitl,under,3.5,-170,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Kasperi Kapanen,over,1.5,102,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Kasperi Kapanen,under,1.5,-132,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Evan Bouchard,over,2.5,106,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Evan Bouchard,under,2.5,-138,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,over,2.5,-128,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,under,2.5,-102,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,over,2.5,-170,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,under,2.5,130,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,over,3.5,-102,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,under,3.5,-128,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Brock Faber,over,1.5,-114,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Brock Faber,under,1.5,-114,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Vasily Podkolzin,over,1.5,-148,2026-12-09T00:48:04Z,2026-12-08T1948
+e511295228a2fac13688589fc8d92ba4,2026-12-09T01:08:00Z,Edmonton Oilers @ Minnesota Wild,fanduel,player_shots_on_goal,Vasily Podkolzin,under,1.5,114,2026-12-09T00:48:04Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Mason McTavish,over,2.5,134,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Mason McTavish,under,2.5,-176,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Philip Broberg,over,1.5,-122,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Philip Broberg,under,1.5,-106,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Dylan Holloway,over,2.5,122,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Dylan Holloway,under,2.5,-160,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,over,2.5,-114,2026-12-09T00:47:43Z,2026-12-08T1948
+51d55e7630fd75c1ff380a99dd23da3e,2026-12-09T01:09:00Z,Colorado Avalanche @ St Louis Blues,fanduel,player_shots_on_goal,Jimmy Snuggerud,under,2.5,-114,2026-12-09T00:47:43Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Joel Farabee,over,2.5,112,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Joel Farabee,under,2.5,-146,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Matvei Gridin,over,1.5,-164,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Matvei Gridin,under,1.5,125,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Filip Forsberg,over,2.5,-168,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Filip Forsberg,under,2.5,128,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Zayne Parekh,over,1.5,-118,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Zayne Parekh,under,1.5,-110,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Jonathan Marchessault,over,2.5,138,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Jonathan Marchessault,under,2.5,-182,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Matt Coronato,over,2.5,104,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Matt Coronato,under,2.5,-135,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Roman Josi,over,2.5,-102,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Roman Josi,under,2.5,-128,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Steven Stamkos,over,2.5,104,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Steven Stamkos,under,2.5,-135,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Mikael Backlund,over,2.5,122,2026-12-09T00:48:07Z,2026-12-08T1948
+5af846c4533434d95cd21fcf1cd0956d,2026-12-09T01:10:00Z,Nashville Predators @ Calgary Flames,fanduel,player_shots_on_goal,Mikael Backlund,under,2.5,-160,2026-12-09T00:48:07Z,2026-12-08T1948
