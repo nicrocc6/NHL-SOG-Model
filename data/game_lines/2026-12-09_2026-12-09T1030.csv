@@ -1,0 +1,13 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,New Jersey Devils,Detroit Red Wings,fanduel,h2h,Detroit Red Wings,,180,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,New Jersey Devils,Detroit Red Wings,fanduel,h2h,New Jersey Devils,,-220,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,New Jersey Devils,Detroit Red Wings,fanduel,totals,Over,5.5,-134,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,New Jersey Devils,Detroit Red Wings,fanduel,totals,Under,5.5,110,2026-12-09T15:29:48Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Dallas Stars,Toronto Maple Leafs,fanduel,h2h,Dallas Stars,,-196,2026-12-09T15:29:48Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Dallas Stars,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,162,2026-12-09T15:29:48Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Dallas Stars,Toronto Maple Leafs,fanduel,totals,Over,5.5,-138,2026-12-09T15:29:48Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Dallas Stars,Toronto Maple Leafs,fanduel,totals,Under,5.5,112,2026-12-09T15:29:48Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,Los Angeles Kings,San Jose Sharks,fanduel,h2h,Los Angeles Kings,,-220,2026-12-09T15:29:48Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,Los Angeles Kings,San Jose Sharks,fanduel,h2h,San Jose Sharks,,180,2026-12-09T15:29:48Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,Los Angeles Kings,San Jose Sharks,fanduel,totals,Over,6.5,100,2026-12-09T15:29:48Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,Los Angeles Kings,San Jose Sharks,fanduel,totals,Under,6.5,-122,2026-12-09T15:29:48Z,2026-12-09T1030

@@ -1,0 +1,57 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,-110,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-118,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,over,3.5,112,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,under,3.5,-146,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Lucas Raymond,over,2.5,134,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Lucas Raymond,under,2.5,-176,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Emmitt Finnie,over,1.5,-130,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Emmitt Finnie,under,1.5,100,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Viktor Arvidsson,over,2.5,120,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Viktor Arvidsson,under,2.5,-156,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Moritz Seider,over,1.5,-135,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Moritz Seider,under,1.5,104,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Alex DeBrincat,over,3.5,132,2026-12-09T15:29:48Z,2026-12-09T1030
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:10:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Alex DeBrincat,under,3.5,-174,2026-12-09T15:29:48Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Wyatt Johnston,over,2.5,-140,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Wyatt Johnston,under,2.5,108,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Darren Raddysh,over,2.5,136,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Darren Raddysh,under,2.5,-178,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Jack Roslovic,over,1.5,-148,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Jack Roslovic,under,1.5,114,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Tyler Seguin,over,1.5,-138,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Tyler Seguin,under,1.5,106,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Mikko Rantanen,over,2.5,104,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Mikko Rantanen,under,2.5,-135,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Thomas Harley,over,1.5,-138,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Thomas Harley,under,1.5,106,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Roope Hintz,over,2.5,154,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Roope Hintz,under,2.5,-205,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Kirill Marchenko,over,1.5,-205,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Kirill Marchenko,under,1.5,154,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Miro Heiskanen,over,1.5,-165,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Miro Heiskanen,under,1.5,126,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Jason Robertson,over,3.5,-110,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Jason Robertson,under,3.5,-118,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,John Tavares,over,1.5,-152,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,John Tavares,under,1.5,116,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,William Nylander,over,2.5,134,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,William Nylander,under,2.5,-176,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Auston Matthews,over,2.5,-170,2026-12-09T15:30:22Z,2026-12-09T1030
+7d0518c089c23ed9ebc53e6595221fd4,2026-12-10T00:40:00Z,Toronto Maple Leafs @ Dallas Stars,fanduel,player_shots_on_goal,Auston Matthews,under,2.5,130,2026-12-09T15:30:22Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Artemi Panarin,over,2.5,-168,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Artemi Panarin,under,2.5,128,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Adrian Kempe,over,2.5,-148,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Adrian Kempe,under,2.5,114,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Alex Laferriere,over,3.5,128,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Alex Laferriere,under,3.5,-168,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Ivar Stenberg,over,1.5,-120,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Ivar Stenberg,under,1.5,-108,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Macklin Celebrini,over,3.5,112,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Macklin Celebrini,under,3.5,-146,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Tyler Toffoli,over,1.5,-146,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Tyler Toffoli,under,1.5,112,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Quinton Byfield,over,2.5,128,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Quinton Byfield,under,2.5,-168,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Will Smith,over,1.5,-168,2026-12-09T15:30:23Z,2026-12-09T1030
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:40:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Will Smith,under,1.5,128,2026-12-09T15:30:23Z,2026-12-09T1030
