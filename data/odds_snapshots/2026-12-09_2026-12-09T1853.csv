@@ -1,0 +1,19 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,-110,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-118,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,over,3.5,112,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,under,3.5,-146,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Dougie Hamilton,over,2.5,122,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Dougie Hamilton,under,2.5,-160,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Arseny Gritsyuk,over,2.5,112,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Arseny Gritsyuk,under,2.5,-146,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Lucas Raymond,over,2.5,130,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Lucas Raymond,under,2.5,-170,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Emmitt Finnie,over,1.5,-130,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Emmitt Finnie,under,1.5,100,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Viktor Arvidsson,over,2.5,116,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Viktor Arvidsson,under,2.5,-152,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Moritz Seider,over,1.5,-144,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Moritz Seider,under,1.5,110,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Alex DeBrincat,over,2.5,-176,2026-12-09T23:53:07Z,2026-12-09T1853
+1d1338a5a4c07d81b0447543512eebc0,2026-12-10T00:15:00Z,Detroit Red Wings @ New Jersey Devils,fanduel,player_shots_on_goal,Alex DeBrincat,under,2.5,134,2026-12-09T23:53:07Z,2026-12-09T1853
