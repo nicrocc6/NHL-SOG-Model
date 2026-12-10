@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Artemi Panarin,over,2.5,-165,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Artemi Panarin,under,2.5,126,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Adrian Kempe,over,2.5,-148,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Adrian Kempe,under,2.5,114,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Alex Laferriere,over,3.5,120,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Alex Laferriere,under,3.5,-156,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Ivar Stenberg,over,1.5,-114,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Ivar Stenberg,under,1.5,-114,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Macklin Celebrini,over,3.5,116,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Macklin Celebrini,under,3.5,-152,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Tyler Toffoli,over,1.5,-140,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Tyler Toffoli,under,1.5,108,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Quinton Byfield,over,2.5,126,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Quinton Byfield,under,2.5,-165,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Will Smith,over,1.5,-165,2026-12-10T02:48:30Z,2026-12-09T2149
+9d1fd3f54c81ab258ef6e2ffb752b346,2026-12-10T02:55:00Z,San Jose Sharks @ Los Angeles Kings,fanduel,player_shots_on_goal,Will Smith,under,1.5,126,2026-12-10T02:48:30Z,2026-12-09T2149
