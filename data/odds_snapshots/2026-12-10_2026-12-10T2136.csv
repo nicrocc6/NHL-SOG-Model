@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Bobby McMann,over,2.5,108,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Bobby McMann,under,2.5,-140,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Matty Beniers,over,1.5,-168,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Matty Beniers,under,1.5,128,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Jordan Eberle,over,1.5,-140,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Jordan Eberle,under,1.5,108,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Brandon Montour,over,2.5,138,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Brandon Montour,under,2.5,-182,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Vince Dunn,over,1.5,-122,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Vince Dunn,under,1.5,-106,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Ryan Leonard,over,2.5,-110,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Ryan Leonard,under,2.5,-118,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Cole Hutson,over,2.5,116,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Cole Hutson,under,2.5,-152,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Alex Tuch,over,2.5,-120,2026-12-11T02:35:58Z,2026-12-10T2136
+35dddd31c396b6cd5573b92259be43a0,2026-12-11T02:40:00Z,Washington Capitals @ Seattle Kraken,fanduel,player_shots_on_goal,Alex Tuch,under,2.5,-108,2026-12-11T02:35:58Z,2026-12-10T2136
