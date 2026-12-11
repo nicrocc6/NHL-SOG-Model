@@ -1,0 +1,17 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Philadelphia Flyers,Calgary Flames,fanduel,h2h,Calgary Flames,,158,2026-12-11T15:25:32Z,2026-12-11T1025
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Philadelphia Flyers,Calgary Flames,fanduel,h2h,Philadelphia Flyers,,-192,2026-12-11T15:25:32Z,2026-12-11T1025
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Philadelphia Flyers,Calgary Flames,fanduel,totals,Over,5.5,-140,2026-12-11T15:25:32Z,2026-12-11T1025
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Philadelphia Flyers,Calgary Flames,fanduel,totals,Under,5.5,114,2026-12-11T15:25:32Z,2026-12-11T1025
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,Carolina Hurricanes,New York Islanders,fanduel,h2h,Carolina Hurricanes,,-400,2026-12-11T15:25:32Z,2026-12-11T1025
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,Carolina Hurricanes,New York Islanders,fanduel,h2h,New York Islanders,,310,2026-12-11T15:25:32Z,2026-12-11T1025
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,Carolina Hurricanes,New York Islanders,fanduel,totals,Over,6.5,100,2026-12-11T15:25:32Z,2026-12-11T1025
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,Carolina Hurricanes,New York Islanders,fanduel,totals,Under,6.5,-122,2026-12-11T15:25:32Z,2026-12-11T1025
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,Detroit Red Wings,New York Rangers,fanduel,h2h,Detroit Red Wings,,-120,2026-12-11T15:25:32Z,2026-12-11T1025
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,Detroit Red Wings,New York Rangers,fanduel,h2h,New York Rangers,,100,2026-12-11T15:25:32Z,2026-12-11T1025
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,Detroit Red Wings,New York Rangers,fanduel,totals,Over,5.5,-140,2026-12-11T15:25:32Z,2026-12-11T1025
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,Detroit Red Wings,New York Rangers,fanduel,totals,Under,5.5,114,2026-12-11T15:25:32Z,2026-12-11T1025
+095c22fcdc6cd93b03694aac1bb73274,2026-12-12T03:10:00Z,San Jose Sharks,Los Angeles Kings,fanduel,h2h,Los Angeles Kings,,-134,2026-12-11T15:25:32Z,2026-12-11T1025
+095c22fcdc6cd93b03694aac1bb73274,2026-12-12T03:10:00Z,San Jose Sharks,Los Angeles Kings,fanduel,h2h,San Jose Sharks,,112,2026-12-11T15:25:32Z,2026-12-11T1025
+095c22fcdc6cd93b03694aac1bb73274,2026-12-12T03:10:00Z,San Jose Sharks,Los Angeles Kings,fanduel,totals,Over,6.5,-106,2026-12-11T15:25:32Z,2026-12-11T1025
+095c22fcdc6cd93b03694aac1bb73274,2026-12-12T03:10:00Z,San Jose Sharks,Los Angeles Kings,fanduel,totals,Under,6.5,-114,2026-12-11T15:25:32Z,2026-12-11T1025
