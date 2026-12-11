@@ -1,0 +1,41 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Yegor Sharangovich,over,1.5,-115,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Yegor Sharangovich,under,1.5,-113,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Joel Farabee,over,2.5,142,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Joel Farabee,under,2.5,-188,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Travis Konecny,over,2.5,134,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Travis Konecny,under,2.5,-176,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matt Coronato,over,2.5,136,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matt Coronato,under,2.5,-178,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matvei Michkov,over,1.5,-196,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matvei Michkov,under,1.5,148,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Tyson Foerster,over,1.5,-170,2026-12-11T23:53:51Z,2026-12-11T1854
+4563ee054876f9ae7b70e88f7c86041f,2026-12-12T00:10:00Z,Calgary Flames @ Philadelphia Flyers,fanduel,player_shots_on_goal,Tyson Foerster,under,1.5,130,2026-12-11T23:53:51Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Shayne Gostisbehere,over,1.5,-140,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Shayne Gostisbehere,under,1.5,108,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Jackson Blake,over,2.5,102,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Jackson Blake,under,2.5,-132,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,106,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,-138,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Mathew Barzal,over,1.5,-135,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Mathew Barzal,under,1.5,104,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Seth Jarvis,over,2.5,-110,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Seth Jarvis,under,2.5,-118,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Sebastian Aho,over,2.5,-113,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Sebastian Aho,under,2.5,-115,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,114,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,-148,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Andrei Svechnikov,over,2.5,-128,2026-12-11T23:54:42Z,2026-12-11T1854
+c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:00Z,New York Islanders @ Carolina Hurricanes,fanduel,player_shots_on_goal,Andrei Svechnikov,under,2.5,-102,2026-12-11T23:54:42Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Mika Zibanejad,over,2.5,140,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Mika Zibanejad,under,2.5,-184,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Alexis Lafrenière,over,2.5,144,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Alexis Lafrenière,under,2.5,-190,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Viktor Arvidsson,over,2.5,-102,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Viktor Arvidsson,under,2.5,-128,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,J.T. Miller,over,2.5,154,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,J.T. Miller,under,2.5,-205,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Lucas Raymond,over,2.5,112,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Lucas Raymond,under,2.5,-146,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Alex DeBrincat,over,3.5,122,2026-12-11T23:53:52Z,2026-12-11T1854
+07afdff9a3d27435fe0f66e6b6c563e5,2026-12-12T00:10:00Z,New York Rangers @ Detroit Red Wings,fanduel,player_shots_on_goal,Alex DeBrincat,under,3.5,-160,2026-12-11T23:53:52Z,2026-12-11T1854
