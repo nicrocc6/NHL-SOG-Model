@@ -820,3 +820,29 @@ date,game,playerId,name,line,over,under,proj_sog,model_over,novig_over,close_ove
 2026-12-10,Pittsburgh Penguins @ Florida Panthers,8477935.0,Sam Bennett,2.5,130,-170,2.32,0.404,0.408,130,-170,0.4085,under,-0.053,False,-170,-170,-0.0381,0.0,2.0,0.0,graded,0.5882
 2026-12-10,Pittsburgh Penguins @ Florida Panthers,8471675.0,Sidney Crosby,1.5,-170,130,2.05,0.591,0.592,-170,130,0.5915,under,-0.06,False,130,130,-0.0263,0.0,1.0,0.0,graded,1.3
 2026-12-10,Calgary Flames @ New York Islanders,8474150.0,Mikael Backlund,2.5,140,-184,2.27,0.391,0.391,140,-184,0.3914,under,-0.06,False,-184,-184,-0.0393,0.0,3.0,1.0,graded,-1.0
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8482159.0,Tyson Foerster,1.5,-160,122,2.38,0.667,0.577,-170,130,0.5915,over,0.083,True,-160,-170,-0.0239,1.0,6.0,1.0,graded,0.625
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8478439.0,Travis Konecny,1.5,-192,146,2.54,0.699,0.618,-192,146,0.618,over,0.062,True,-192,-192,-0.0396,0.0,3.0,1.0,graded,0.5208
+2026-12-11,New York Rangers @ Detroit Red Wings,8476459.0,Mika Zibanejad,2.5,134,-176,2.01,0.326,0.401,140,-184,0.3914,under,0.058,True,-176,-184,-0.0291,1.0,1.0,0.0,graded,0.5682
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8481068.0,Yegor Sharangovich,1.5,-122,-106,1.99,0.576,0.516,-115,-113,0.502,over,0.048,False,-122,-115,-0.0475,0.0,2.0,1.0,graded,0.8197
+2026-12-11,New York Rangers @ Detroit Red Wings,8476468.0,J.T. Miller,1.5,-198,150,2.01,0.581,0.624,-198,150,0.6242,under,0.047,False,150,150,-0.0242,0.0,0.0,0.0,graded,1.5
+2026-12-11,New York Rangers @ Detroit Red Wings,8482109.0,Alexis Lafrenière,2.5,148,-196,1.96,0.313,0.378,144,-190,0.3848,under,0.038,False,-196,-190,-0.047,0.0,3.0,1.0,graded,-1.0
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8480797.0,Joel Farabee,2.5,142,-188,2.0,0.323,0.388,142,-188,0.3876,under,0.037,False,-188,-188,-0.0404,0.0,3.0,1.0,graded,-1.0
+2026-12-11,New York Rangers @ Detroit Red Wings,8479337.0,Alex DeBrincat,3.5,106,-138,3.76,0.502,0.456,122,-160,0.4226,over,0.035,False,106,122,-0.0628,0.0,8.0,1.0,graded,1.06
+2026-12-11,New York Rangers @ Detroit Red Wings,8478042.0,Viktor Arvidsson,2.5,-102,-128,2.82,0.52,0.474,-102,-128,0.4735,over,0.03,False,-102,-102,-0.0314,0.0,1.0,0.0,graded,-1.0
+2026-12-11,New York Islanders @ Carolina Hurricanes,8482093.0,Seth Jarvis,2.5,-114,-114,2.95,0.548,0.5,-110,-118,0.4918,over,0.028,False,-114,-110,-0.0409,0.0,3.0,1.0,graded,0.8772
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8478550.0,Artemi Panarin,2.5,-135,104,2.72,0.498,0.54,-135,104,0.5396,under,0.024,False,104,104,-0.0298,0.0,6.0,1.0,graded,-1.0
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8482679.0,Matt Coronato,2.5,134,-176,2.13,0.356,0.401,136,-178,0.3982,under,0.01,False,-176,-178,-0.0359,1.0,3.0,1.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8484227.0,Will Smith,1.5,-198,150,2.39,0.669,0.624,-198,150,0.6242,over,0.006,False,-198,-198,-0.0402,0.0,3.0,1.0,graded,0.5051
+2026-12-11,New York Islanders @ Carolina Hurricanes,8477500.0,Bo Horvat,2.5,112,-146,2.61,0.473,0.443,114,-148,0.4392,over,0.002,False,112,114,-0.0325,0.0,3.0,1.0,graded,1.12
+2026-12-11,New York Islanders @ Carolina Hurricanes,8478427.0,Sebastian Aho,2.5,-110,-118,2.82,0.52,0.492,-113,-115,0.498,over,-0.007,False,-110,-113,-0.0259,1.0,2.0,0.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8486103.0,Ivar Stenberg,1.5,-135,104,1.77,0.516,0.54,-135,104,0.5396,under,-0.013,False,104,104,-0.0298,0.0,5.0,1.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8482730.0,Brandt Clarke,1.5,-156,120,1.93,0.56,0.573,-156,120,0.5728,under,-0.033,False,120,120,-0.0273,0.0,1.0,0.0,graded,1.2
+2026-12-11,New York Islanders @ Carolina Hurricanes,8485366.0,Matthew Schaefer,2.5,-102,-128,2.67,0.487,0.474,106,-138,0.4557,over,-0.036,False,-102,106,-0.0493,0.0,5.0,1.0,graded,0.9804
+2026-12-11,New York Islanders @ Carolina Hurricanes,8478445.0,Mathew Barzal,1.5,-128,-102,1.85,0.539,0.526,-135,104,0.5396,over,-0.04,False,-128,-135,-0.0218,1.0,4.0,1.0,graded,0.7812
+2026-12-11,Calgary Flames @ Philadelphia Flyers,8484387.0,Matvei Michkov,1.5,-182,138,2.08,0.599,0.606,-196,148,0.6215,under,-0.045,False,138,148,-0.0417,0.0,3.0,1.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8477960.0,Adrian Kempe,2.5,-114,-114,2.69,0.491,0.5,-114,-114,0.5,under,-0.045,False,-114,-114,-0.0327,0.0,2.0,0.0,graded,0.8772
+2026-12-11,New York Islanders @ Carolina Hurricanes,8480830.0,Andrei Svechnikov,2.5,-118,-110,2.73,0.5,0.508,-128,-102,0.5265,under,-0.046,False,-110,-102,-0.0503,0.0,3.0,1.0,graded,-1.0
+2026-12-11,New York Rangers @ Detroit Red Wings,8482078.0,Lucas Raymond,2.5,112,-146,2.51,0.449,0.443,112,-146,0.4428,over,-0.047,False,112,112,-0.0289,0.0,2.0,0.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8482155.0,Alex Laferriere,2.5,-152,116,3.08,0.574,0.566,-152,116,0.5658,over,-0.048,False,-152,-152,-0.0374,0.0,3.0,1.0,graded,0.6579
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8475726.0,Tyler Toffoli,1.5,-170,130,2.06,0.594,0.592,-170,130,0.5915,over,-0.057,False,-170,-170,-0.0381,0.0,0.0,0.0,graded,-1.0
+2026-12-11,Los Angeles Kings @ San Jose Sharks,8484801.0,Macklin Celebrini,3.5,-110,-118,3.71,0.493,0.492,-110,-118,0.4918,over,-0.059,False,-110,-110,-0.032,0.0,2.0,0.0,graded,-1.0
