@@ -1,12 +1,12 @@
 # Model scorecard
 
-_Updated 2026-12-13 23:48 ET by the nightly job._
+_Updated 2026-12-15 06:08 ET by the nightly job._
 
 ## Paper picks (every FanDuel prop at 5%+ EV at the morning pull)
 
 - All time: 115 bets, 68-47, +14.37 units, ROI +12.5%, avg CLV -2.7%, line moved your way 40%
-- Last 7 days: 48 bets, 30-18, +7.80 units, ROI +16.2%, avg CLV -2.4%, line moved your way 44%
-- Last 30 days: 101 bets, 59-42, +11.72 units, ROI +11.6%, avg CLV -2.7%, line moved your way 37%
+- Last 7 days: 38 bets, 25-13, +9.21 units, ROI +24.2%, avg CLV -2.5%, line moved your way 39%
+- Last 30 days: 99 bets, 59-40, +13.72 units, ROI +13.9%, avg CLV -2.7%, line moved your way 37%
 
 ## Your real bets
 
