@@ -1,0 +1,21 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matvei Michkov,over,2.5,138,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Matvei Michkov,under,2.5,-182,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Owen Tippett,over,2.5,100,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Owen Tippett,under,2.5,-130,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Trevor Zegras,over,1.5,-154,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Trevor Zegras,under,1.5,118,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Travis Konecny,over,2.5,120,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Travis Konecny,under,2.5,-156,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Tyson Foerster,over,1.5,-174,2026-12-16T06:52:47Z,2026-12-16T0153
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,New York Rangers @ Philadelphia Flyers,fanduel,player_shots_on_goal,Tyson Foerster,under,1.5,132,2026-12-16T06:52:47Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Bo Horvat,over,2.5,-122,2026-12-16T06:52:42Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Bo Horvat,under,2.5,-106,2026-12-16T06:52:42Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Matthew Schaefer,over,2.5,-148,2026-12-16T06:52:42Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Matthew Schaefer,under,2.5,114,2026-12-16T06:52:42Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Mathew Barzal,over,1.5,-196,2026-12-16T06:52:42Z,2026-12-16T0153
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,New York Islanders @ Colorado Avalanche,fanduel,player_shots_on_goal,Mathew Barzal,under,1.5,150,2026-12-16T06:52:42Z,2026-12-16T0153
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,San Jose Sharks @ Vegas Golden Knights,fanduel,player_shots_on_goal,Will Smith,over,2.5,-110,2026-12-16T06:53:11Z,2026-12-16T0153
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,San Jose Sharks @ Vegas Golden Knights,fanduel,player_shots_on_goal,Will Smith,under,2.5,-118,2026-12-16T06:53:11Z,2026-12-16T0153
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,San Jose Sharks @ Vegas Golden Knights,fanduel,player_shots_on_goal,Macklin Celebrini,over,3.5,-102,2026-12-16T06:53:11Z,2026-12-16T0153
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,San Jose Sharks @ Vegas Golden Knights,fanduel,player_shots_on_goal,Macklin Celebrini,under,3.5,-128,2026-12-16T06:53:11Z,2026-12-16T0153

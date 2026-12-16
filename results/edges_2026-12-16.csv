@@ -1,0 +1,11 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+San Jose Sharks @ Vegas Golden Knights,8484227,Will Smith,SJS,2.5,-110,-118,16.91,2.19,0.371,0.492,-0.121,0.065,-0.291,0.162,under,0.162,2026-12-17T03:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8484801,Macklin Celebrini,SJS,3.5,-102,-128,20.2,3.0,0.352,0.474,-0.121,0.066,-0.302,0.154,under,0.154,2026-12-17T03:10:00Z
+New York Islanders @ Colorado Avalanche,8478445,Mathew Barzal,NYI,1.5,-196,150,18.06,1.96,0.568,0.623,-0.055,0.062,-0.142,0.079,under,0.079,2026-12-17T02:10:00Z
+New York Rangers @ Philadelphia Flyers,8484387,Matvei Michkov,PHI,2.5,138,-182,16.56,1.98,0.318,0.394,-0.076,0.066,-0.243,0.057,under,0.057,2026-12-17T00:40:00Z
+New York Rangers @ Philadelphia Flyers,8482159,Tyson Foerster,PHI,1.5,-174,132,17.04,2.35,0.66,0.596,0.065,0.066,0.04,-0.212,over,0.04,2026-12-17T00:40:00Z
+New York Islanders @ Colorado Avalanche,8477500,Bo Horvat,NYI,2.5,-122,-106,20.57,2.65,0.482,0.516,-0.034,0.064,-0.123,0.006,under,0.006,2026-12-17T02:10:00Z
+New York Rangers @ Philadelphia Flyers,8478439,Travis Konecny,PHI,2.5,120,-156,16.89,2.28,0.394,0.427,-0.034,0.064,-0.134,-0.005,under,-0.005,2026-12-17T00:40:00Z
+New York Rangers @ Philadelphia Flyers,8481533,Trevor Zegras,PHI,1.5,-154,118,16.31,1.89,0.55,0.569,-0.02,0.065,-0.093,-0.018,under,-0.018,2026-12-17T00:40:00Z
+New York Rangers @ Philadelphia Flyers,8480015,Owen Tippett,PHI,2.5,100,-130,16.1,2.68,0.489,0.469,0.02,0.065,-0.022,-0.096,over,-0.022,2026-12-17T00:40:00Z
+New York Islanders @ Colorado Avalanche,8485366,Matthew Schaefer,NYI,2.5,-148,114,27.75,2.94,0.546,0.561,-0.015,0.064,-0.085,-0.028,under,-0.028,2026-12-17T02:10:00Z
