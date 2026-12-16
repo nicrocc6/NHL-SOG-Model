@@ -1,0 +1,17 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,Philadelphia Flyers,New York Rangers,fanduel,h2h,New York Rangers,,128,2026-12-16T22:00:42Z,2026-12-16T1700
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,Philadelphia Flyers,New York Rangers,fanduel,h2h,Philadelphia Flyers,,-154,2026-12-16T22:00:42Z,2026-12-16T1700
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,Philadelphia Flyers,New York Rangers,fanduel,totals,Over,5.5,-138,2026-12-16T22:00:42Z,2026-12-16T1700
+eca1b2343384636713f0f0e21860024e,2026-12-17T00:40:00Z,Philadelphia Flyers,New York Rangers,fanduel,totals,Under,5.5,112,2026-12-16T22:00:42Z,2026-12-16T1700
+a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,Anaheim Ducks,Vancouver Canucks,fanduel,h2h,Anaheim Ducks,,-275,2026-12-16T22:00:42Z,2026-12-16T1700
+a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,Anaheim Ducks,Vancouver Canucks,fanduel,h2h,Vancouver Canucks,,220,2026-12-16T22:00:42Z,2026-12-16T1700
+a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,Anaheim Ducks,Vancouver Canucks,fanduel,totals,Over,6.5,-150,2026-12-16T22:00:42Z,2026-12-16T1700
+a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,Anaheim Ducks,Vancouver Canucks,fanduel,totals,Under,6.5,122,2026-12-16T22:00:42Z,2026-12-16T1700
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,Colorado Avalanche,New York Islanders,fanduel,h2h,Colorado Avalanche,,-260,2026-12-16T22:00:42Z,2026-12-16T1700
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,Colorado Avalanche,New York Islanders,fanduel,h2h,New York Islanders,,210,2026-12-16T22:00:42Z,2026-12-16T1700
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,Colorado Avalanche,New York Islanders,fanduel,totals,Over,6.5,100,2026-12-16T22:00:42Z,2026-12-16T1700
+7271b9962406c9e10dd72674d962e942,2026-12-17T02:10:00Z,Colorado Avalanche,New York Islanders,fanduel,totals,Under,6.5,-122,2026-12-16T22:00:42Z,2026-12-16T1700
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,Vegas Golden Knights,San Jose Sharks,fanduel,h2h,San Jose Sharks,,195,2026-12-16T22:00:42Z,2026-12-16T1700
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,Vegas Golden Knights,San Jose Sharks,fanduel,h2h,Vegas Golden Knights,,-240,2026-12-16T22:00:42Z,2026-12-16T1700
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,Vegas Golden Knights,San Jose Sharks,fanduel,totals,Over,6.5,-130,2026-12-16T22:00:42Z,2026-12-16T1700
+8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,Vegas Golden Knights,San Jose Sharks,fanduel,totals,Under,6.5,106,2026-12-16T22:00:42Z,2026-12-16T1700

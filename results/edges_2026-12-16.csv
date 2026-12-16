@@ -1,11 +1,29 @@
 game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
-San Jose Sharks @ Vegas Golden Knights,8484227,Will Smith,SJS,2.5,-110,-118,16.91,2.19,0.371,0.492,-0.121,0.065,-0.291,0.162,under,0.162,2026-12-17T03:10:00Z
-San Jose Sharks @ Vegas Golden Knights,8484801,Macklin Celebrini,SJS,3.5,-102,-128,20.2,3.0,0.352,0.474,-0.121,0.066,-0.302,0.154,under,0.154,2026-12-17T03:10:00Z
-New York Islanders @ Colorado Avalanche,8478445,Mathew Barzal,NYI,1.5,-196,150,18.06,1.96,0.568,0.623,-0.055,0.062,-0.142,0.079,under,0.079,2026-12-17T02:10:00Z
-New York Rangers @ Philadelphia Flyers,8484387,Matvei Michkov,PHI,2.5,138,-182,16.56,1.98,0.318,0.394,-0.076,0.066,-0.243,0.057,under,0.057,2026-12-17T00:40:00Z
-New York Rangers @ Philadelphia Flyers,8482159,Tyson Foerster,PHI,1.5,-174,132,17.04,2.35,0.66,0.596,0.065,0.066,0.04,-0.212,over,0.04,2026-12-17T00:40:00Z
+Vancouver Canucks @ Anaheim Ducks,8483445,Cutter Gauthier,ANA,3.5,-164,125,18.85,3.6,0.472,0.583,-0.111,0.066,-0.24,0.188,under,0.188,2026-12-17T02:10:00Z
+New York Islanders @ Colorado Avalanche,8478445,Mathew Barzal,NYI,1.5,-196,148,18.06,1.96,0.568,0.622,-0.053,0.065,-0.142,0.071,under,0.071,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8476881,Tomas Hertl,VGK,2.5,125,-164,14.73,2.05,0.336,0.417,-0.081,0.066,-0.244,0.069,under,0.069,2026-12-17T03:10:00Z
+New York Rangers @ Philadelphia Flyers,8482159,Tyson Foerster,PHI,1.5,-170,130,17.04,2.35,0.66,0.592,0.069,0.064,0.049,-0.219,over,0.049,2026-12-17T00:40:00Z
+New York Islanders @ Colorado Avalanche,8475754,Brock Nelson,COL,2.5,136,-178,19.58,2.46,0.438,0.398,0.039,0.064,0.033,-0.122,over,0.033,2026-12-17T02:10:00Z
+New York Islanders @ Colorado Avalanche,8478038,Devon Toews,COL,1.5,-130,100,24.29,2.01,0.581,0.531,0.051,0.065,0.028,-0.162,over,0.028,2026-12-17T02:10:00Z
+New York Rangers @ Philadelphia Flyers,8484387,Matvei Michkov,PHI,2.5,150,-198,16.56,1.98,0.318,0.376,-0.058,0.064,-0.205,0.027,under,0.027,2026-12-17T00:40:00Z
+Vancouver Canucks @ Anaheim Ducks,8483476,Jonathan Lekkerimäki,VAN,1.5,-114,-114,16.04,1.57,0.457,0.5,-0.043,0.065,-0.142,0.02,under,0.02,2026-12-17T02:10:00Z
+New York Rangers @ Philadelphia Flyers,8480015,Owen Tippett,PHI,2.5,108,-140,16.1,2.68,0.489,0.452,0.037,0.064,0.017,-0.124,over,0.017,2026-12-17T00:40:00Z
+San Jose Sharks @ Vegas Golden Knights,8476448,William Karlsson,VGK,1.5,-190,144,18.2,2.37,0.665,0.615,0.049,0.065,0.014,-0.182,over,0.014,2026-12-17T03:10:00Z
 New York Islanders @ Colorado Avalanche,8477500,Bo Horvat,NYI,2.5,-122,-106,20.57,2.65,0.482,0.516,-0.034,0.064,-0.123,0.006,under,0.006,2026-12-17T02:10:00Z
-New York Rangers @ Philadelphia Flyers,8478439,Travis Konecny,PHI,2.5,120,-156,16.89,2.28,0.394,0.427,-0.034,0.064,-0.134,-0.005,under,-0.005,2026-12-17T00:40:00Z
-New York Rangers @ Philadelphia Flyers,8481533,Trevor Zegras,PHI,1.5,-154,118,16.31,1.89,0.55,0.569,-0.02,0.065,-0.093,-0.018,under,-0.018,2026-12-17T00:40:00Z
-New York Rangers @ Philadelphia Flyers,8480015,Owen Tippett,PHI,2.5,100,-130,16.1,2.68,0.489,0.469,0.02,0.065,-0.022,-0.096,over,-0.022,2026-12-17T00:40:00Z
-New York Islanders @ Colorado Avalanche,8485366,Matthew Schaefer,NYI,2.5,-148,114,27.75,2.94,0.546,0.561,-0.015,0.064,-0.085,-0.028,under,-0.028,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8475913,Mark Stone,VGK,2.5,154,-205,19.47,2.01,0.326,0.369,-0.044,0.066,-0.173,0.003,under,0.003,2026-12-17T03:10:00Z
+New York Islanders @ Colorado Avalanche,8485366,Matthew Schaefer,NYI,2.5,-156,120,27.75,2.94,0.546,0.573,-0.027,0.064,-0.104,-0.001,under,-0.001,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8478483,Mitch Marner,VGK,2.5,112,-146,21.92,2.58,0.466,0.443,0.023,0.065,-0.012,-0.1,over,-0.012,2026-12-17T03:10:00Z
+New York Islanders @ Colorado Avalanche,8475172,Nazem Kadri,COL,2.5,-120,-108,18.12,2.68,0.489,0.512,-0.023,0.065,-0.104,-0.016,under,-0.016,2026-12-17T02:10:00Z
+New York Islanders @ Colorado Avalanche,8477476,Artturi Lehkonen,COL,2.5,136,-178,19.57,2.37,0.416,0.398,0.018,0.064,-0.019,-0.088,over,-0.019,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8484801,Macklin Celebrini,SJS,2.5,-160,122,20.2,3.0,0.558,0.577,-0.019,0.066,-0.093,-0.019,under,-0.019,2026-12-17T03:10:00Z
+New York Islanders @ Colorado Avalanche,8486171,T.J. Hughes,COL,1.5,-165,126,16.26,2.12,0.608,0.585,0.024,0.065,-0.023,-0.115,over,-0.023,2026-12-17T02:10:00Z
+Vancouver Canucks @ Anaheim Ducks,8484762,Beckett Sennecke,ANA,2.5,-122,-106,19.0,2.72,0.498,0.516,-0.018,0.064,-0.094,-0.024,under,-0.024,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8478403,Jack Eichel,VGK,3.5,128,-168,22.64,3.19,0.391,0.412,-0.021,0.065,-0.108,-0.029,under,-0.029,2026-12-17T03:10:00Z
+Vancouver Canucks @ Anaheim Ducks,8475798,Mikael Granlund,ANA,1.5,-165,126,20.28,2.1,0.604,0.585,0.019,0.065,-0.031,-0.104,over,-0.031,2026-12-17T02:10:00Z
+New York Rangers @ Philadelphia Flyers,8481533,Trevor Zegras,PHI,1.5,-148,114,16.31,1.89,0.55,0.561,-0.011,0.064,-0.079,-0.036,under,-0.036,2026-12-17T00:40:00Z
+New York Rangers @ Philadelphia Flyers,8478439,Travis Konecny,PHI,2.5,130,-170,16.89,2.28,0.394,0.408,-0.015,0.064,-0.095,-0.037,under,-0.037,2026-12-17T00:40:00Z
+New York Islanders @ Colorado Avalanche,8480069,Cale Makar,COL,2.5,-148,114,26.04,3.08,0.575,0.561,0.014,0.064,-0.037,-0.09,over,-0.037,2026-12-17T02:10:00Z
+Vancouver Canucks @ Anaheim Ducks,8484153,Leo Carlsson,ANA,2.5,136,-178,18.57,2.33,0.406,0.398,0.008,0.064,-0.042,-0.072,over,-0.042,2026-12-17T02:10:00Z
+Vancouver Canucks @ Anaheim Ducks,8478444,Brock Boeser,VAN,1.5,-165,126,19.59,2.0,0.579,0.585,-0.006,0.065,-0.071,-0.048,under,-0.048,2026-12-17T02:10:00Z
+New York Islanders @ Colorado Avalanche,8480039,Martin Necas,COL,2.5,-106,-122,19.76,2.67,0.487,0.484,0.003,0.064,-0.054,-0.066,over,-0.054,2026-12-17T02:10:00Z
+San Jose Sharks @ Vegas Golden Knights,8484227,Will Smith,SJS,1.5,-196,148,16.91,2.19,0.625,0.622,0.003,0.065,-0.056,-0.07,over,-0.056,2026-12-17T03:10:00Z

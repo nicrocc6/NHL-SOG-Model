@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 2026-12-16 01:53 ET by the nightly job._
+_Updated 2026-12-16 17:00 ET by the nightly job._
 
 ## Paper picks (every FanDuel prop at 5%+ EV at the morning pull)
 
