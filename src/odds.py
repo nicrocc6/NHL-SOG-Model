@@ -59,9 +59,12 @@ def fetch(date, key, window_min=None, skip=()):
             continue
         if window_min is not None and (start - now).total_seconds() > window_min * 60:
             continue
-        r = requests.get(f"{API}/events/{ev['id']}/odds", timeout=30, params={
-            "apiKey": key, "bookmakers": BOOK, "markets": MARKETS, "oddsFormat": "american"})
-        r.raise_for_status()
+        try:
+            r = requests.get(f"{API}/events/{ev['id']}/odds", timeout=30, params={
+                "apiKey": key, "bookmakers": BOOK, "markets": MARKETS, "oddsFormat": "american"})
+            r.raise_for_status()
+        except requests.RequestException as ex:  # keep the games already paid for; the next run retries this one
+            print(f"odds: {ev['away_team']} @ {ev['home_team']} failed ({type(ex).__name__})"); continue
         print(f"{ev['away_team']} @ {ev['home_team']}  (credits left: {r.headers.get('x-requests-remaining')})")
         rows += parse_event(r.json())
     return pd.DataFrame(rows)
@@ -146,21 +149,37 @@ def game_lines(date, key):
 
 
 def entry(date, key):
-    """Opening pull: price every prop vs the model and log them all (paper picks flagged)."""
+    """Opening pull: price every prop vs the model and log them all (paper picks flagged).
+    Each game is pulled once a day, so repeat runs only pick up games whose props weren't posted before."""
     proj_path = ROOT / f"results/projections_{date}.csv"
     if not proj_path.exists():
         print(f"odds: no projections for {date} (no games?)"); return None
-    try:
-        game_lines(date, key)
-    except Exception as ex:  # never let the extra pull block the props pull
-        print("odds: game lines failed:", ex)
-    lines = fetch(date, key)
+    SNAP.mkdir(parents=True, exist_ok=True)
+    lines_done = SNAP / f"game_lines_{date}.txt"
+    if not lines_done.exists():  # 2 credits, once a day
+        try:
+            game_lines(date, key)
+            lines_done.write_text("done")
+        except requests.RequestException as ex:  # not charged: the next run retries. Never blocks the props pull
+            print("odds: game lines failed:", type(ex).__name__)
+        except Exception as ex:  # already charged: don't pay for the same bad response again
+            lines_done.write_text("failed")
+            print("odds: game lines failed:", ex)
+    done_path = SNAP / f"opened_{date}.txt"
+    done = set(done_path.read_text().split()) if done_path.exists() else set()
+    lines = fetch(date, key, skip=done)
     if lines.empty:
-        print("odds: FanDuel has no SOG props posted yet"); return None
+        print("odds: no new SOG props posted"); return None
     stamp = save_snapshot(lines, date)
+    done_path.write_text("\n".join(sorted(done | set(lines.event_id))))
     alpha = joblib.load(ROOT / "models/sog_gbm.joblib")["alpha"]
     e = edges(lines, pd.read_csv(proj_path), alpha)
-    e.to_csv(ROOT / f"results/edges_{date}.csv", index=False)
+    edges_path = ROOT / f"results/edges_{date}.csv"
+    if done and edges_path.exists():  # later pull: add the new games to today's file
+        pd.concat([pd.read_csv(edges_path), e], ignore_index=True).drop_duplicates(["name", "line"], keep="first") \
+            .sort_values("best_ev", ascending=False).to_csv(edges_path, index=False)
+    else:
+        e.to_csv(edges_path, index=False)
     log = e.assign(date=date, pulled_at=stamp, paper_pick=e.best_ev >= PAPER_EV)
     if PROPS_LOG.exists():  # keep the FIRST price seen for each prop: that is the price a paper bet would get
         old = pd.read_csv(PROPS_LOG)

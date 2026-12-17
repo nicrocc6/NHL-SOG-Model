@@ -2,14 +2,15 @@ name: Nightly model run
 
 on:
   schedule:
-    - cron: "0 14 * * *"         # 9:00 AM ET (EST): update data, grade, retrain Mondays, project, opening odds
-    - cron: "*/30 16-23 * * *"   # every 30 min, 11 AM - 6:30 PM ET: closing lines for games about to start
-    - cron: "*/30 0-3 * * *"     # every 30 min, 7 PM - 10:30 PM ET
+    # Every 15 min, off the hour (GitHub delays on-the-hour jobs most). Each run does whatever is still due today:
+    # the morning job if it hasn't finished, opening odds for games not pulled yet, closing lines for games about to start.
+    - cron: "7,22,37,52 13-23 * * *"   # 8:07 AM - 6:52 PM ET (EST)
+    - cron: "7,22,37,52 0-3 * * *"     # 7:07 PM - 10:52 PM ET (EST)
   workflow_dispatch:
     inputs:
       mode:
-        description: "morning or close"
-        default: morning
+        description: "auto, morning or close"
+        default: auto
 
 permissions:
   contents: write
@@ -24,7 +25,7 @@ jobs:
     timeout-minutes: 30
     env:
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 14 * * *' && 'morning' || 'close') }}
+      MODE: ${{ github.event.inputs.mode || 'auto' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
