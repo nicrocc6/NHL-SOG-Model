@@ -1,0 +1,50 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+Los Angeles Kings @ Pittsburgh Penguins,8477942,Kevin Fiala,LAK,1.5,-154,118,17.36,2.33,0.656,0.569,0.087,0.065,0.082,-0.25,over,0.082,2026-12-18T00:10:00Z
+Calgary Flames @ Tampa Bay Lightning,8480797,Joel Farabee,CGY,1.5,-188,142,18.4,1.93,0.56,0.612,-0.052,0.066,-0.142,0.064,under,0.064,2026-12-18T00:00:00Z
+Toronto Maple Leafs @ New Jersey Devils,8475166,John Tavares,TOR,1.5,-156,120,16.64,1.78,0.519,0.573,-0.053,0.064,-0.148,0.058,under,0.058,2026-12-18T00:40:00Z
+Dallas Stars @ Edmonton Oilers,8478420,Mikko Rantanen,DAL,2.5,136,-178,19.27,2.0,0.323,0.398,-0.075,0.064,-0.238,0.057,under,0.057,2026-12-18T01:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8476462,Dougie Hamilton,NJD,2.5,116,-152,21.16,2.67,0.487,0.434,0.052,0.066,0.051,-0.149,over,0.051,2026-12-18T00:40:00Z
+Detroit Red Wings @ Washington Capitals,8484471,Emmitt Finnie,DET,1.5,-128,-102,18.59,1.62,0.472,0.526,-0.054,0.066,-0.159,0.045,under,0.045,2026-12-18T00:10:00Z
+Carolina Hurricanes @ Utah Mammoth,8480830,Andrei Svechnikov,CAR,2.5,100,-130,16.34,2.35,0.411,0.469,-0.058,0.065,-0.178,0.042,under,0.042,2026-12-18T02:10:00Z
+Seattle Kraken @ Columbus Blue Jackets,8475745,Charlie Coyle,CBJ,1.5,-164,125,19.82,2.27,0.643,0.583,0.06,0.066,0.035,-0.197,over,0.035,2026-12-18T00:10:00Z
+Seattle Kraken @ Columbus Blue Jackets,8482720,Matthew Knies,CBJ,1.5,-152,116,18.68,1.79,0.522,0.566,-0.044,0.066,-0.134,0.032,under,0.032,2026-12-18T00:10:00Z
+Seattle Kraken @ Columbus Blue Jackets,8484166,Adam Fantilli,CBJ,2.5,112,-146,18.12,2.67,0.487,0.443,0.044,0.065,0.032,-0.135,over,0.032,2026-12-18T00:10:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8476483,Rickard Rakell,PIT,2.5,120,-156,18.85,2.59,0.468,0.427,0.041,0.064,0.03,-0.127,over,0.03,2026-12-18T00:10:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8471215,Evgeni Malkin,PIT,1.5,-188,142,18.32,2.4,0.671,0.612,0.058,0.066,0.028,-0.203,over,0.028,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8481721,Arseny Gritsyuk,NJD,2.5,108,-140,16.19,2.32,0.404,0.452,-0.048,0.064,-0.161,0.022,under,0.022,2026-12-18T00:40:00Z
+Toronto Maple Leafs @ New Jersey Devils,8478542,Evan Rodrigues,NJD,1.5,-140,108,16.33,2.07,0.596,0.548,0.048,0.064,0.022,-0.16,over,0.022,2026-12-18T00:40:00Z
+Detroit Red Wings @ Washington Capitals,8482078,Lucas Raymond,DET,2.5,126,-165,20.24,2.16,0.364,0.415,-0.052,0.065,-0.178,0.022,under,0.022,2026-12-18T00:10:00Z
+Detroit Red Wings @ Washington Capitals,8478042,Viktor Arvidsson,DET,2.5,120,-156,17.19,2.22,0.379,0.427,-0.048,0.064,-0.167,0.02,under,0.02,2026-12-18T00:10:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8475810,Bryan Rust,PIT,2.5,136,-178,17.95,2.1,0.349,0.398,-0.05,0.064,-0.178,0.018,under,0.018,2026-12-18T00:10:00Z
+Dallas Stars @ Edmonton Oilers,8482740,Wyatt Johnston,DAL,2.5,100,-130,18.63,2.42,0.428,0.469,-0.041,0.065,-0.144,0.012,under,0.012,2026-12-18T01:10:00Z
+Carolina Hurricanes @ Utah Mammoth,8477951,Nick Schmaltz,UTA,1.5,-160,122,16.77,1.87,0.544,0.577,-0.033,0.066,-0.116,0.012,under,0.012,2026-12-18T02:10:00Z
+Carolina Hurricanes @ Utah Mammoth,8482093,Seth Jarvis,CAR,2.5,146,-192,17.41,2.35,0.411,0.382,0.029,0.064,0.011,-0.104,over,0.011,2026-12-18T02:10:00Z
+Seattle Kraken @ Columbus Blue Jackets,8482660,Kent Johnson,CBJ,2.5,148,-196,18.45,2.33,0.406,0.378,0.028,0.065,0.007,-0.103,over,0.007,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8478178,Darren Raddysh,TOR,2.5,128,-168,24.36,2.47,0.44,0.412,0.028,0.065,0.003,-0.107,over,0.003,2026-12-18T00:40:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8482155,Alex Laferriere,LAK,2.5,-140,108,20.15,3.11,0.581,0.548,0.032,0.064,-0.005,-0.128,over,-0.005,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8480893,Kirill Marchenko,TOR,1.5,-188,142,16.67,2.05,0.591,0.612,-0.021,0.066,-0.094,-0.011,under,-0.011,2026-12-18T00:40:00Z
+Calgary Flames @ Tampa Bay Lightning,8482679,Matt Coronato,CGY,1.5,-192,146,18.03,2.08,0.599,0.618,-0.019,0.064,-0.09,-0.013,under,-0.013,2026-12-18T00:00:00Z
+Carolina Hurricanes @ Utah Mammoth,8478427,Sebastian Aho,CAR,2.5,106,-138,18.84,2.43,0.43,0.456,-0.025,0.065,-0.113,-0.018,under,-0.018,2026-12-18T02:10:00Z
+Dallas Stars @ Edmonton Oilers,8480027,Jason Robertson,DAL,2.5,-140,108,19.17,3.06,0.571,0.548,0.022,0.064,-0.022,-0.107,over,-0.022,2026-12-18T01:10:00Z
+Dallas Stars @ Edmonton Oilers,8481617,Vasily Podkolzin,EDM,1.5,-146,112,18.6,1.85,0.539,0.557,-0.018,0.065,-0.092,-0.022,under,-0.022,2026-12-18T01:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8477939,William Nylander,TOR,1.5,-164,125,17.9,2.11,0.606,0.583,0.023,0.066,-0.025,-0.113,over,-0.025,2026-12-18T00:40:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8478550,Artemi Panarin,LAK,2.5,-108,-120,20.43,2.75,0.505,0.488,0.017,0.065,-0.028,-0.092,over,-0.028,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8482684,Luke Hughes,NJD,2.5,110,-144,24.54,2.56,0.461,0.447,0.015,0.066,-0.031,-0.087,over,-0.031,2026-12-18T00:40:00Z
+Carolina Hurricanes @ Utah Mammoth,8482809,Jackson Blake,CAR,2.5,142,-188,17.37,2.19,0.371,0.388,-0.016,0.066,-0.102,-0.037,under,-0.037,2026-12-18T02:10:00Z
+Dallas Stars @ Edmonton Oilers,8480803,Evan Bouchard,EDM,2.5,104,-135,25.04,2.5,0.447,0.46,-0.013,0.065,-0.088,-0.038,under,-0.038,2026-12-18T01:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8478414,Timo Meier,NJD,3.5,110,-144,17.45,3.4,0.433,0.447,-0.013,0.066,-0.09,-0.04,under,-0.04,2026-12-18T00:40:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8477960,Adrian Kempe,LAK,2.5,-102,-128,19.06,2.66,0.484,0.474,0.011,0.066,-0.041,-0.082,over,-0.041,2026-12-18T00:10:00Z
+Dallas Stars @ Edmonton Oilers,8477934,Leon Draisaitl,EDM,2.5,-170,130,22.79,3.23,0.604,0.592,0.012,0.064,-0.041,-0.089,over,-0.041,2026-12-18T01:10:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8482124,Quinton Byfield,LAK,2.5,148,-196,20.85,2.25,0.386,0.378,0.008,0.065,-0.042,-0.073,over,-0.042,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8479318,Auston Matthews,TOR,2.5,-144,110,20.53,3.03,0.564,0.553,0.011,0.066,-0.044,-0.085,over,-0.044,2026-12-18T00:40:00Z
+Seattle Kraken @ Columbus Blue Jackets,8478460,Zach Werenski,CBJ,3.5,114,-148,25.95,3.38,0.429,0.439,-0.01,0.064,-0.081,-0.044,under,-0.044,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8482146,Luke Evangelista,NJD,1.5,-182,138,17.29,2.08,0.599,0.606,-0.007,0.066,-0.072,-0.045,under,-0.045,2026-12-18T00:40:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8485414,Ben Kindel,PIT,1.5,-174,132,17.04,2.11,0.606,0.596,0.01,0.066,-0.046,-0.086,over,-0.046,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8481559,Jack Hughes,NJD,3.5,-102,-128,19.74,3.65,0.482,0.474,0.008,0.066,-0.046,-0.077,over,-0.046,2026-12-18T00:40:00Z
+Dallas Stars @ Edmonton Oilers,8478402,Connor McDavid,EDM,2.5,-140,108,24.01,2.92,0.542,0.548,-0.007,0.064,-0.072,-0.046,under,-0.046,2026-12-18T01:10:00Z
+Carolina Hurricanes @ Utah Mammoth,8482699,Dylan Guenther,UTA,2.5,108,-140,17.49,2.54,0.457,0.452,0.005,0.064,-0.05,-0.068,over,-0.05,2026-12-18T02:10:00Z
+Carolina Hurricanes @ Utah Mammoth,8479343,Clayton Keller,UTA,2.5,148,-196,18.87,2.2,0.374,0.378,-0.005,0.065,-0.073,-0.054,under,-0.054,2026-12-18T02:10:00Z
+Los Angeles Kings @ Pittsburgh Penguins,8471675,Sidney Crosby,PIT,2.5,148,-196,19.34,2.23,0.381,0.378,0.003,0.065,-0.055,-0.066,over,-0.055,2026-12-18T00:10:00Z
+Detroit Red Wings @ Washington Capitals,8481542,Moritz Seider,DET,1.5,-144,110,26.05,1.92,0.558,0.553,0.004,0.066,-0.055,-0.071,over,-0.055,2026-12-18T00:10:00Z
+Detroit Red Wings @ Washington Capitals,8479337,Alex DeBrincat,DET,3.5,136,-178,19.21,3.21,0.395,0.398,-0.003,0.064,-0.067,-0.055,under,-0.055,2026-12-18T00:10:00Z
+Toronto Maple Leafs @ New Jersey Devils,8480002,Nico Hischier,NJD,2.5,114,-148,19.29,2.46,0.438,0.439,-0.002,0.064,-0.064,-0.058,under,-0.058,2026-12-18T00:40:00Z
