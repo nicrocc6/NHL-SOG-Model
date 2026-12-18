@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Shane Pinto,over,1.5,-210,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Shane Pinto,under,1.5,158,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Dylan Cozens,over,2.5,116,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Dylan Cozens,under,2.5,-152,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Anton Frondell,over,1.5,-196,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Anton Frondell,under,1.5,148,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Ridly Greig,over,1.5,-160,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Ridly Greig,under,1.5,122,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Frank Nazar,over,1.5,-170,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Frank Nazar,under,1.5,130,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Thomas Chabot,over,1.5,-125,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Thomas Chabot,under,1.5,-104,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Fabian Zetterlund,over,1.5,-130,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Fabian Zetterlund,under,1.5,100,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Jake Sanderson,over,1.5,-168,2026-12-18T18:03:06Z,2026-12-18T1304
+13b9f369bd9bb3474c7e82785b930ab7,2026-12-18T18:10:00Z,Chicago Blackhawks @ Ottawa Senators,fanduel,player_shots_on_goal,Jake Sanderson,under,1.5,128,2026-12-18T18:03:06Z,2026-12-18T1304

@@ -1,0 +1,40 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+Seattle Kraken @ Pittsburgh Penguins,8474578,Erik Karlsson,PIT,2.5,126,-165,22.0,2.63,0.478,0.415,0.062,0.065,0.079,-0.161,over,0.079,2026-12-19T00:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8484387,Matvei Michkov,PHI,1.5,-165,126,16.75,1.8,0.525,0.585,-0.06,0.065,-0.157,0.074,under,0.074,2026-12-19T00:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8482092,Ridly Greig,OTT,1.5,-160,122,17.96,1.77,0.516,0.577,-0.061,0.066,-0.161,0.074,under,0.074,2026-12-18T18:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8485391,Anton Frondell,CHI,1.5,-196,148,17.54,1.98,0.573,0.622,-0.048,0.065,-0.134,0.058,under,0.058,2026-12-18T18:10:00Z
+Montréal Canadiens @ Buffalo Sabres,8481540,Cole Caufield,MTL,2.5,-125,-104,18.04,2.57,0.464,0.521,-0.058,0.065,-0.166,0.052,under,0.052,2026-12-19T00:40:00Z
+Seattle Kraken @ Pittsburgh Penguins,8482259,Bobby McMann,SEA,2.5,148,-196,16.03,2.4,0.423,0.378,0.045,0.065,0.049,-0.129,over,0.049,2026-12-19T00:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8481533,Trevor Zegras,PHI,1.5,-146,112,16.56,1.74,0.508,0.557,-0.049,0.065,-0.144,0.043,under,0.043,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8482157,Will Cuylle,NYR,2.5,120,-156,17.01,2.2,0.374,0.427,-0.054,0.064,-0.178,0.028,under,0.028,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8476459,Mika Zibanejad,NYR,2.5,114,-148,20.7,2.26,0.389,0.439,-0.05,0.064,-0.168,0.024,under,0.024,2026-12-19T00:10:00Z
+Anaheim Ducks @ Minnesota Wild,8483445,Cutter Gauthier,ANA,3.5,-104,-125,19.66,3.39,0.431,0.479,-0.047,0.065,-0.154,0.024,under,0.024,2026-12-19T01:10:00Z
+Nashville Predators @ New York Rangers,8476539,Jonathan Marchessault,NSH,1.5,-190,144,15.14,2.01,0.581,0.615,-0.034,0.065,-0.113,0.022,under,0.022,2026-12-19T00:10:00Z
+Seattle Kraken @ Pittsburgh Penguins,8471215,Evgeni Malkin,PIT,2.5,120,-156,18.08,2.55,0.459,0.427,0.032,0.064,0.01,-0.112,over,0.01,2026-12-19T00:10:00Z
+Seattle Kraken @ Pittsburgh Penguins,8475810,Bryan Rust,PIT,2.5,110,-144,18.31,2.34,0.408,0.447,-0.038,0.066,-0.142,0.002,under,0.002,2026-12-19T00:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8483493,Frank Nazar,CHI,1.5,-170,130,19.07,1.95,0.566,0.592,-0.026,0.064,-0.102,-0.001,under,-0.001,2026-12-18T18:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8480015,Owen Tippett,PHI,2.5,132,-174,15.84,2.43,0.43,0.404,0.026,0.066,-0.002,-0.103,over,-0.002,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8474564,Steven Stamkos,NSH,2.5,138,-182,16.78,2.38,0.418,0.394,0.024,0.066,-0.005,-0.099,over,-0.005,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8476468,J.T. Miller,NYR,2.5,118,-154,20.98,2.3,0.399,0.431,-0.032,0.065,-0.131,-0.008,under,-0.008,2026-12-19T00:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8482078,Lucas Raymond,DET,2.5,130,-170,19.77,2.22,0.379,0.408,-0.03,0.064,-0.129,-0.013,under,-0.013,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8479323,Adam Fox,NYR,1.5,-114,-114,22.99,1.63,0.475,0.5,-0.025,0.065,-0.108,-0.015,under,-0.015,2026-12-19T00:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8479337,Alex DeBrincat,DET,3.5,130,-170,18.53,3.15,0.383,0.408,-0.025,0.064,-0.119,-0.02,under,-0.02,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8482109,Alexis Lafrenière,NYR,2.5,102,-132,19.39,2.49,0.445,0.465,-0.021,0.064,-0.102,-0.024,under,-0.024,2026-12-19T00:10:00Z
+Seattle Kraken @ Pittsburgh Penguins,8477986,Brandon Montour,SEA,2.5,136,-178,24.99,2.36,0.413,0.398,0.015,0.064,-0.024,-0.084,over,-0.024,2026-12-19T00:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8480188,Fabian Zetterlund,OTT,1.5,-130,100,12.98,1.76,0.514,0.531,-0.017,0.065,-0.091,-0.027,under,-0.027,2026-12-18T18:10:00Z
+Detroit Red Wings @ Philadelphia Flyers,8478042,Viktor Arvidsson,DET,2.5,118,-154,17.07,2.35,0.411,0.431,-0.02,0.065,-0.104,-0.028,under,-0.028,2026-12-19T00:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8481596,Shane Pinto,OTT,1.5,-210,158,20.02,2.32,0.654,0.636,0.018,0.065,-0.035,-0.107,over,-0.035,2026-12-18T18:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8478469,Thomas Chabot,OTT,1.5,-125,-104,22.93,1.75,0.511,0.521,-0.011,0.065,-0.081,-0.04,under,-0.04,2026-12-18T18:10:00Z
+Nashville Predators @ New York Rangers,8476887,Filip Forsberg,NSH,2.5,-148,114,19.7,3.07,0.573,0.561,0.012,0.064,-0.041,-0.085,over,-0.041,2026-12-19T00:10:00Z
+Montréal Canadiens @ Buffalo Sabres,8483515,Juraj Slafkovský,MTL,2.5,148,-196,18.51,2.25,0.386,0.378,0.008,0.065,-0.042,-0.073,over,-0.042,2026-12-19T00:40:00Z
+Detroit Red Wings @ Philadelphia Flyers,8482159,Tyson Foerster,PHI,1.5,-148,114,16.85,1.97,0.571,0.561,0.01,0.064,-0.043,-0.082,over,-0.043,2026-12-19T00:10:00Z
+Nashville Predators @ New York Rangers,8474600,Roman Josi,NSH,2.5,-113,-115,24.3,2.76,0.507,0.498,0.009,0.065,-0.045,-0.078,over,-0.045,2026-12-19T00:10:00Z
+Montréal Canadiens @ Buffalo Sabres,8477946,Dylan Larkin,MTL,2.5,-106,-122,17.34,2.69,0.491,0.484,0.008,0.064,-0.045,-0.074,over,-0.045,2026-12-19T00:40:00Z
+Anaheim Ducks @ Minnesota Wild,8484762,Beckett Sennecke,ANA,2.5,106,-138,19.08,2.56,0.461,0.456,0.006,0.065,-0.05,-0.071,over,-0.05,2026-12-19T01:10:00Z
+Anaheim Ducks @ Minnesota Wild,8484153,Leo Carlsson,ANA,1.5,-178,136,19.13,2.12,0.608,0.602,0.007,0.064,-0.05,-0.076,over,-0.05,2026-12-19T01:10:00Z
+Chicago Blackhawks @ Ottawa Senators,8481528,Dylan Cozens,OTT,2.5,116,-152,16.57,2.42,0.428,0.434,-0.006,0.066,-0.076,-0.052,under,-0.052,2026-12-18T18:10:00Z
+Montréal Canadiens @ Buffalo Sabres,8483457,Lane Hutson,MTL,1.5,-135,104,24.67,1.87,0.544,0.54,0.005,0.065,-0.053,-0.07,over,-0.053,2026-12-19T00:40:00Z
+Seattle Kraken @ Pittsburgh Penguins,8471675,Sidney Crosby,PIT,2.5,114,-148,19.54,2.48,0.442,0.439,0.003,0.064,-0.053,-0.066,over,-0.053,2026-12-19T00:10:00Z
+Montréal Canadiens @ Buffalo Sabres,8480018,Nick Suzuki,MTL,2.5,140,-184,19.63,2.28,0.394,0.391,0.002,0.065,-0.055,-0.064,over,-0.055,2026-12-19T00:40:00Z
+Chicago Blackhawks @ Ottawa Senators,8482105,Jake Sanderson,OTT,1.5,-168,128,23.67,2.05,0.591,0.588,0.003,0.065,-0.057,-0.068,over,-0.057,2026-12-18T18:10:00Z
+Nashville Predators @ New York Rangers,8482145,Mavrik Bourque,NSH,1.5,-146,112,15.86,1.92,0.558,0.557,0.001,0.065,-0.06,-0.062,over,-0.06,2026-12-19T00:10:00Z
