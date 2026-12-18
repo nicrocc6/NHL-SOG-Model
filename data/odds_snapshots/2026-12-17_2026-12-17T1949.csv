@@ -1,0 +1,15 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,over,2.5,-160,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,under,2.5,122,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,over,1.5,-128,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,under,1.5,-102,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Wyatt Johnston,over,2.5,100,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Wyatt Johnston,under,2.5,-130,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Jason Robertson,over,2.5,-144,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Jason Robertson,under,2.5,110,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,over,2.5,-138,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,under,2.5,106,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,over,2.5,104,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,under,2.5,-135,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikko Rantanen,over,2.5,132,2026-12-18T00:48:26Z,2026-12-17T1949
+3c423eb32849c807946625f1a425c92f,2026-12-18T01:10:00Z,Dallas Stars @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikko Rantanen,under,2.5,-174,2026-12-18T00:48:26Z,2026-12-17T1949
