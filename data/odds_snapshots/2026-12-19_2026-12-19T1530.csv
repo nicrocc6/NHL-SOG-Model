@@ -1,0 +1,19 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,over,2.5,-160,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,under,2.5,122,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Dylan Guenther,over,2.5,-104,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Dylan Guenther,under,2.5,-125,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,over,1.5,-130,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,under,1.5,100,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Nick Schmaltz,over,1.5,-170,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Nick Schmaltz,under,1.5,130,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikhail Sergachev,over,1.5,-132,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikhail Sergachev,under,1.5,102,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Clayton Keller,over,2.5,128,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Clayton Keller,under,2.5,-168,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,over,3.5,128,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,under,3.5,-168,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,over,1.5,-132,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,under,1.5,102,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,over,2.5,-102,2026-12-19T20:29:49Z,2026-12-19T1530
+0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Utah Mammoth @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,under,2.5,-128,2026-12-19T20:29:49Z,2026-12-19T1530
