@@ -1,0 +1,9 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Seth Jones,over,1.5,-205,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Seth Jones,under,1.5,154,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Matt Coronato,over,2.5,146,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Matt Coronato,under,2.5,-192,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Joel Farabee,over,1.5,-156,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Joel Farabee,under,1.5,120,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Matvei Gridin,over,1.5,-146,2026-12-19T17:34:31Z,2026-12-19T1234
+a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Calgary Flames @ Florida Panthers,fanduel,player_shots_on_goal,Matvei Gridin,under,1.5,112,2026-12-19T17:34:31Z,2026-12-19T1234
