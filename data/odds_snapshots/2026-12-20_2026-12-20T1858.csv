@@ -1,0 +1,39 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,over,2.5,-178,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Leon Draisaitl,under,2.5,136,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,over,2.5,-140,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Connor McDavid,under,2.5,108,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,over,2.5,110,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Evan Bouchard,under,2.5,-144,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Leo Carlsson,over,1.5,-184,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Leo Carlsson,under,1.5,140,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikael Granlund,over,1.5,-144,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Mikael Granlund,under,1.5,110,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,over,1.5,100,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,under,1.5,-130,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,over,1.5,-118,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Vasily Podkolzin,under,1.5,-110,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Beckett Sennecke,over,2.5,-118,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Beckett Sennecke,under,2.5,-110,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Cutter Gauthier,over,3.5,-128,2026-12-20T23:58:00Z,2026-12-20T1858
+06068cec02adbdc76deb0ffdaf3ed39c,2026-12-21T00:10:00Z,Anaheim Ducks @ Edmonton Oilers,fanduel,player_shots_on_goal,Cutter Gauthier,under,3.5,-102,2026-12-20T23:58:00Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Jonathan Marchessault,over,1.5,-176,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Jonathan Marchessault,under,1.5,134,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,110,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-144,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Roman Josi,over,2.5,-113,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Roman Josi,under,2.5,-115,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,over,2.5,-170,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Timo Meier,under,2.5,130,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Luke Hughes,over,2.5,106,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Luke Hughes,under,2.5,-138,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Filip Forsberg,over,2.5,-144,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Filip Forsberg,under,2.5,110,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Steven Stamkos,over,2.5,132,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Steven Stamkos,under,2.5,-174,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Nico Hischier,over,2.5,125,2026-12-20T23:57:30Z,2026-12-20T1858
+124c32e5f826762c85287a696d138fc0,2026-12-21T00:10:00Z,Nashville Predators @ New Jersey Devils,fanduel,player_shots_on_goal,Nico Hischier,under,2.5,-164,2026-12-20T23:57:30Z,2026-12-20T1858
+27a2d6685eb0375f9360e0172336885a,2026-12-21T00:10:00Z,New York Rangers @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,over,3.5,-118,2026-12-20T23:57:38Z,2026-12-20T1858
+27a2d6685eb0375f9360e0172336885a,2026-12-21T00:10:00Z,New York Rangers @ New York Islanders,fanduel,player_shots_on_goal,Matthew Schaefer,under,3.5,-110,2026-12-20T23:57:38Z,2026-12-20T1858
+27a2d6685eb0375f9360e0172336885a,2026-12-21T00:10:00Z,New York Rangers @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,over,2.5,106,2026-12-20T23:57:38Z,2026-12-20T1858
+27a2d6685eb0375f9360e0172336885a,2026-12-21T00:10:00Z,New York Rangers @ New York Islanders,fanduel,player_shots_on_goal,Mathew Barzal,under,2.5,-138,2026-12-20T23:57:38Z,2026-12-20T1858

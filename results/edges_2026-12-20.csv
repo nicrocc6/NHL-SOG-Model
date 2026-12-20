@@ -1,9 +1,11 @@
 game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+New York Rangers @ New York Islanders,8485366,Matthew Schaefer,NYI,3.5,-118,-110,27.92,3.12,0.377,0.508,-0.131,0.065,-0.304,0.19,under,0.19,2026-12-21T00:10:00Z
 Anaheim Ducks @ Edmonton Oilers,8483445,Cutter Gauthier,ANA,3.5,-132,102,19.55,3.47,0.447,0.535,-0.088,0.064,-0.214,0.117,under,0.117,2026-12-21T00:10:00Z
 Seattle Kraken @ Colorado Avalanche,8474586,Jordan Eberle,SEA,1.5,-148,114,16.87,1.67,0.487,0.561,-0.074,0.064,-0.183,0.097,under,0.097,2026-12-21T01:10:00Z
 Philadelphia Flyers @ Boston Bruins,8484387,Matvei Michkov,PHI,1.5,-188,142,16.33,1.91,0.555,0.612,-0.057,0.066,-0.15,0.077,under,0.077,2026-12-20T18:10:00Z
 Philadelphia Flyers @ Boston Bruins,8485395,James Hagens,BOS,1.5,-128,-102,13.42,1.57,0.457,0.526,-0.07,0.066,-0.186,0.076,under,0.076,2026-12-20T18:10:00Z
 Nashville Predators @ New Jersey Devils,8474600,Roman Josi,NSH,2.5,-114,-114,23.83,2.43,0.43,0.5,-0.07,0.065,-0.192,0.069,under,0.069,2026-12-21T00:10:00Z
+New York Rangers @ New York Islanders,8478445,Mathew Barzal,NYI,2.5,106,-138,19.05,2.27,0.391,0.456,-0.064,0.065,-0.194,0.05,under,0.05,2026-12-21T00:10:00Z
 Philadelphia Flyers @ Boston Bruins,8479987,Morgan Geekie,BOS,2.5,126,-165,16.88,2.12,0.354,0.415,-0.062,0.065,-0.201,0.038,under,0.038,2026-12-20T18:10:00Z
 Los Angeles Kings @ Buffalo Sabres,8479420,Tage Thompson,BUF,3.5,114,-148,21.94,3.62,0.476,0.439,0.037,0.064,0.019,-0.122,over,0.019,2026-12-20T23:10:00Z
 Los Angeles Kings @ Buffalo Sabres,8482659,Josh Doan,BUF,2.5,112,-146,18.33,2.31,0.401,0.443,-0.042,0.065,-0.15,0.009,under,0.009,2026-12-20T23:10:00Z
@@ -37,7 +39,7 @@ Los Angeles Kings @ Buffalo Sabres,8482097,Jack Quinn,BUF,3.5,126,-165,20.4,3.29
 Nashville Predators @ New Jersey Devils,8481559,Jack Hughes,NJD,3.5,116,-152,20.25,3.42,0.437,0.434,0.003,0.066,-0.056,-0.067,over,-0.056,2026-12-21T00:10:00Z
 Dallas Stars @ Winnipeg Jets,8482740,Wyatt Johnston,DAL,2.5,-138,106,19.2,2.92,0.542,0.544,-0.003,0.065,-0.066,-0.056,under,-0.056,2026-12-20T22:10:00Z
 Nashville Predators @ New Jersey Devils,8480002,Nico Hischier,NJD,2.5,132,-174,19.54,2.31,0.401,0.404,-0.003,0.066,-0.069,-0.057,under,-0.057,2026-12-21T00:10:00Z
-Anaheim Ducks @ Edmonton Oilers,8480803,Evan Bouchard,EDM,2.5,106,-138,25.95,2.53,0.454,0.456,-0.001,0.065,-0.064,-0.059,under,-0.059,2026-12-21T00:10:00Z
 Philadelphia Flyers @ Boston Bruins,8478401,Pavel Zacha,BOS,1.5,-135,104,19.02,1.85,0.539,0.54,-0.001,0.065,-0.062,-0.059,under,-0.059,2026-12-20T18:10:00Z
-Los Angeles Kings @ Buffalo Sabres,8483468,Jiri Kulich,BUF,1.5,-168,128,15.64,2.04,0.589,0.588,0.0,0.065,-0.061,-0.062,over,-0.061,2026-12-20T23:10:00Z
+Anaheim Ducks @ Edmonton Oilers,8480803,Evan Bouchard,EDM,2.5,106,-138,25.95,2.53,0.454,0.456,-0.001,0.065,-0.064,-0.059,under,-0.059,2026-12-21T00:10:00Z
 Dallas Stars @ Winnipeg Jets,8480027,Jason Robertson,DAL,3.5,134,-176,19.74,3.24,0.401,0.401,0.0,0.065,-0.061,-0.061,over,-0.061,2026-12-20T22:10:00Z
+Los Angeles Kings @ Buffalo Sabres,8483468,Jiri Kulich,BUF,1.5,-168,128,15.64,2.04,0.589,0.588,0.0,0.065,-0.061,-0.062,over,-0.061,2026-12-20T23:10:00Z
