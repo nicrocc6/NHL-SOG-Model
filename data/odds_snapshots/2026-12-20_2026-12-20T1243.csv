@@ -1,0 +1,15 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Pavel Zacha,over,1.5,-135,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Pavel Zacha,under,1.5,104,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,James Hagens,over,1.5,-128,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,James Hagens,under,1.5,-102,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,JJ Peterka,over,2.5,144,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,JJ Peterka,under,2.5,-190,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Matvei Michkov,over,1.5,-188,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Matvei Michkov,under,1.5,142,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Morgan Geekie,over,2.5,126,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Morgan Geekie,under,2.5,-165,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,David Pastrnak,over,3.5,126,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,David Pastrnak,under,3.5,-165,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Tyson Foerster,over,1.5,-160,2026-12-20T17:42:04Z,2026-12-20T1243
+6c0212e7ea882f208cc1cd498b8cb2d4,2026-12-20T18:10:00Z,Philadelphia Flyers @ Boston Bruins,fanduel,player_shots_on_goal,Tyson Foerster,under,1.5,122,2026-12-20T17:42:04Z,2026-12-20T1243
