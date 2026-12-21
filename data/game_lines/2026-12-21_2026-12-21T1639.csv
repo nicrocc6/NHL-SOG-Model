@@ -1,0 +1,17 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,h2h,Columbus Blue Jackets,,-126,2026-12-21T21:38:29Z,2026-12-21T1639
+6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,h2h,Philadelphia Flyers,,105,2026-12-21T21:38:29Z,2026-12-21T1639
+6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,totals,Over,5.5,-128,2026-12-21T21:38:29Z,2026-12-21T1639
+6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,totals,Under,5.5,104,2026-12-21T21:38:29Z,2026-12-21T1639
+5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,h2h,Florida Panthers,,-230,2026-12-21T21:38:29Z,2026-12-21T1639
+5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,h2h,St Louis Blues,,188,2026-12-21T21:38:29Z,2026-12-21T1639
+5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,totals,Over,6.5,-120,2026-12-21T21:38:29Z,2026-12-21T1639
+5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,totals,Under,6.5,-102,2026-12-21T21:38:29Z,2026-12-21T1639
+257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,h2h,Utah Mammoth,,-310,2026-12-21T21:38:29Z,2026-12-21T1639
+257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,h2h,Vancouver Canucks,,245,2026-12-21T21:38:29Z,2026-12-21T1639
+257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,totals,Over,6.5,-104,2026-12-21T21:38:29Z,2026-12-21T1639
+257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,totals,Under,6.5,-118,2026-12-21T21:38:29Z,2026-12-21T1639
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,h2h,Carolina Hurricanes,,-166,2026-12-21T21:38:29Z,2026-12-21T1639
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,h2h,Vegas Golden Knights,,138,2026-12-21T21:38:29Z,2026-12-21T1639
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,totals,Over,6.5,104,2026-12-21T21:38:29Z,2026-12-21T1639
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,totals,Under,6.5,-128,2026-12-21T21:38:29Z,2026-12-21T1639

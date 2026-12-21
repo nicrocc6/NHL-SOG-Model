@@ -1,5 +1,5 @@
 {
  "Naive (last-15 avg SOG)": 0.09044767748113065,
- "Structural (TOI x rate x opp)": 0.06392551460167413,
- "GBM (final)": 0.060222907400727575
+ "Structural (TOI x rate x opp)": 0.06392265162277537,
+ "GBM (final)": 0.059969756355280665
 }
