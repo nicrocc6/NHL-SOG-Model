@@ -1,0 +1,85 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,commence_time
+San Jose Sharks @ Seattle Kraken,8474586,Jordan Eberle,SEA,1.5,-192,146,16.97,1.87,0.544,0.618,-0.074,0.064,-0.172,0.121,under,0.121,2026-12-23T02:40:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8481542,Moritz Seider,DET,2.5,154,-205,23.93,2.42,0.428,0.369,0.059,0.066,0.087,-0.149,over,0.087,2026-12-23T00:09:00Z
+Los Angeles Kings @ Minnesota Wild,8478864,Kirill Kaprizov,MIN,2.5,-148,114,21.47,2.72,0.498,0.561,-0.063,0.064,-0.165,0.074,under,0.074,2026-12-23T01:08:00Z
+Vegas Golden Knights @ Anaheim Ducks,8475798,Mikael Granlund,ANA,1.5,-138,106,21.25,2.16,0.618,0.544,0.074,0.065,0.066,-0.213,over,0.066,2026-12-23T02:39:20Z
+Calgary Flames @ Dallas Stars,8483495,Simon Nemec,CGY,1.5,-114,-114,22.49,1.5,0.435,0.5,-0.065,0.065,-0.184,0.061,under,0.061,2026-12-23T01:10:00Z
+New Jersey Devils @ New York Rangers,8482157,Will Cuylle,NYR,1.5,-140,108,17.27,2.16,0.618,0.548,0.07,0.064,0.059,-0.205,over,0.059,2026-12-23T00:07:00Z
+San Jose Sharks @ Seattle Kraken,8475726,Tyler Toffoli,SJS,1.5,-135,104,13.56,2.12,0.608,0.54,0.069,0.065,0.059,-0.201,over,0.059,2026-12-23T02:40:00Z
+San Jose Sharks @ Seattle Kraken,8477986,Brandon Montour,SEA,2.5,144,-190,23.85,2.44,0.433,0.385,0.048,0.065,0.056,-0.134,over,0.056,2026-12-23T02:40:00Z
+Vegas Golden Knights @ Anaheim Ducks,8484762,Beckett Sennecke,ANA,2.5,-110,-118,21.06,2.97,0.552,0.492,0.06,0.065,0.054,-0.173,over,0.054,2026-12-23T02:39:20Z
+Toronto Maple Leafs @ Detroit Red Wings,8484471,Emmitt Finnie,DET,1.5,-176,134,18.41,1.89,0.55,0.599,-0.049,0.065,-0.138,0.054,under,0.054,2026-12-23T00:09:00Z
+Vegas Golden Knights @ Anaheim Ducks,8484153,Leo Carlsson,ANA,2.5,134,-176,20.69,2.51,0.45,0.401,0.048,0.065,0.052,-0.137,over,0.052,2026-12-23T02:39:20Z
+Buffalo Sabres @ Pittsburgh Penguins,8480839,Rasmus Dahlin,BUF,2.5,-114,-114,25.33,2.48,0.442,0.5,-0.058,0.065,-0.17,0.047,under,0.047,2026-12-23T00:10:00Z
+St Louis Blues @ Tampa Bay Lightning,8482077,Dylan Holloway,STL,1.5,-170,130,16.94,2.33,0.656,0.592,0.065,0.064,0.042,-0.209,over,0.042,2026-12-23T00:12:00Z
+Boston Bruins @ New York Islanders,8482175,JJ Peterka,BOS,2.5,142,-188,17.7,2.42,0.428,0.388,0.04,0.066,0.036,-0.124,over,0.036,2026-12-23T00:08:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8478178,Darren Raddysh,TOR,2.5,128,-168,23.5,2.53,0.454,0.412,0.043,0.065,0.036,-0.129,over,0.036,2026-12-23T00:09:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8485414,Ben Kindel,PIT,2.5,130,-170,17.78,2.11,0.351,0.408,-0.057,0.064,-0.193,0.031,under,0.031,2026-12-23T00:10:00Z
+Calgary Flames @ Dallas Stars,8482740,Wyatt Johnston,DAL,3.5,120,-156,19.48,3.11,0.375,0.427,-0.052,0.064,-0.175,0.026,under,0.026,2026-12-23T01:10:00Z
+Los Angeles Kings @ Minnesota Wild,8476399,Blake Coleman,MIN,2.5,146,-192,17.44,2.37,0.416,0.382,0.034,0.064,0.023,-0.112,over,0.023,2026-12-23T01:08:00Z
+Boston Bruins @ New York Islanders,8485395,James Hagens,BOS,1.5,-148,114,13.61,1.79,0.522,0.561,-0.039,0.064,-0.125,0.023,under,0.023,2026-12-23T00:08:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8479420,Tage Thompson,BUF,3.5,112,-146,21.5,3.2,0.393,0.443,-0.05,0.065,-0.166,0.022,under,0.022,2026-12-23T00:10:00Z
+Vegas Golden Knights @ Anaheim Ducks,8483445,Cutter Gauthier,ANA,3.5,-140,108,20.43,3.8,0.51,0.548,-0.038,0.064,-0.126,0.02,under,0.02,2026-12-23T02:39:20Z
+Toronto Maple Leafs @ Detroit Red Wings,8478458,Jack Roslovic,TOR,1.5,-120,-108,17.17,1.91,0.555,0.512,0.043,0.065,0.018,-0.143,over,0.018,2026-12-23T00:09:00Z
+New Jersey Devils @ New York Rangers,8484210,Gabe Perreault,NYR,1.5,-140,108,17.3,1.75,0.511,0.548,-0.037,0.064,-0.124,0.018,under,0.018,2026-12-23T00:07:00Z
+Los Angeles Kings @ Minnesota Wild,8482730,Brandt Clarke,LAK,1.5,-135,104,21.41,1.72,0.502,0.54,-0.038,0.065,-0.126,0.016,under,0.016,2026-12-23T01:08:00Z
+San Jose Sharks @ Seattle Kraken,8484227,Will Smith,SJS,2.5,120,-156,17.68,2.55,0.459,0.427,0.032,0.064,0.01,-0.112,over,0.01,2026-12-23T02:40:00Z
+New Jersey Devils @ New York Rangers,8481559,Jack Hughes,NJD,3.5,116,-152,20.48,3.19,0.391,0.434,-0.043,0.066,-0.155,0.009,under,0.009,2026-12-23T00:07:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8474578,Erik Karlsson,PIT,2.5,120,-156,21.85,2.25,0.386,0.427,-0.041,0.064,-0.15,0.007,under,0.007,2026-12-23T00:10:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8478460,Zach Werenski,CBJ,2.5,-176,134,26.47,3.07,0.573,0.599,-0.026,0.065,-0.102,0.0,under,0.0,2026-12-23T00:11:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8483457,Lane Hutson,MTL,1.5,-148,114,24.65,1.83,0.533,0.561,-0.027,0.064,-0.106,-0.001,under,-0.001,2026-12-23T00:11:00Z
+Boston Bruins @ New York Islanders,8477956,David Pastrnak,BOS,3.5,110,-144,19.09,3.29,0.411,0.447,-0.035,0.066,-0.136,-0.003,under,-0.003,2026-12-23T00:08:00Z
+Calgary Flames @ Dallas Stars,8482679,Matt Coronato,CGY,1.5,-188,142,16.27,2.04,0.589,0.612,-0.024,0.066,-0.098,-0.005,under,-0.005,2026-12-23T01:10:00Z
+Boston Bruins @ New York Islanders,8478445,Mathew Barzal,NYI,2.5,100,-130,19.26,2.46,0.438,0.469,-0.032,0.065,-0.125,-0.005,under,-0.005,2026-12-23T00:08:00Z
+Winnipeg Jets @ Nashville Predators,8474564,Steven Stamkos,NSH,2.5,108,-140,17.18,2.39,0.421,0.452,-0.031,0.064,-0.125,-0.007,under,-0.007,2026-12-23T01:09:00Z
+Calgary Flames @ Dallas Stars,8478449,Roope Hintz,DAL,2.5,142,-188,17.28,2.12,0.354,0.388,-0.034,0.066,-0.144,-0.01,under,-0.01,2026-12-23T01:10:00Z
+Winnipeg Jets @ Nashville Predators,8476887,Filip Forsberg,NSH,2.5,-170,130,20.3,3.33,0.623,0.592,0.031,0.064,-0.011,-0.132,over,-0.011,2026-12-23T01:09:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8478042,Viktor Arvidsson,DET,2.5,-118,-110,17.52,2.65,0.482,0.508,-0.026,0.065,-0.109,-0.011,under,-0.011,2026-12-23T00:09:00Z
+Winnipeg Jets @ Nashville Predators,8476539,Jonathan Marchessault,NSH,1.5,-188,142,15.37,2.28,0.645,0.612,0.033,0.066,-0.011,-0.142,over,-0.011,2026-12-23T01:09:00Z
+St Louis Blues @ Tampa Bay Lightning,8478010,Brayden Point,TBL,2.5,108,-140,19.76,2.62,0.475,0.452,0.023,0.064,-0.011,-0.1,over,-0.011,2026-12-23T00:12:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8481540,Cole Caufield,MTL,2.5,-130,100,17.45,2.76,0.507,0.531,-0.024,0.065,-0.103,-0.014,under,-0.014,2026-12-23T00:11:00Z
+New Jersey Devils @ New York Rangers,8478414,Timo Meier,NJD,2.5,-156,120,17.29,2.97,0.552,0.573,-0.021,0.064,-0.094,-0.015,under,-0.015,2026-12-23T00:07:00Z
+St Louis Blues @ Tampa Bay Lightning,8474590,John Carlson,TBL,2.5,100,-130,20.07,2.49,0.445,0.469,-0.025,0.065,-0.11,-0.018,under,-0.018,2026-12-23T00:12:00Z
+Los Angeles Kings @ Minnesota Wild,8481557,Matt Boldy,MIN,3.5,106,-138,21.64,3.62,0.476,0.456,0.02,0.065,-0.019,-0.096,over,-0.019,2026-12-23T01:08:00Z
+St Louis Blues @ Tampa Bay Lightning,8477404,Jake Guentzel,TBL,2.5,-130,100,21.26,2.98,0.554,0.531,0.024,0.065,-0.019,-0.108,over,-0.019,2026-12-23T00:12:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8482097,Jack Quinn,BUF,2.5,-144,110,19.93,3.1,0.579,0.553,0.025,0.066,-0.02,-0.115,over,-0.02,2026-12-23T00:10:00Z
+Vegas Golden Knights @ Anaheim Ducks,8478403,Jack Eichel,VGK,2.5,-138,106,23.03,2.84,0.525,0.544,-0.02,0.065,-0.095,-0.02,under,-0.02,2026-12-23T02:39:20Z
+New Jersey Devils @ New York Rangers,8482684,Luke Hughes,NJD,2.5,106,-138,25.08,2.62,0.475,0.456,0.02,0.065,-0.021,-0.095,over,-0.021,2026-12-23T00:07:00Z
+New Jersey Devils @ New York Rangers,8482109,Alexis Lafrenière,NYR,2.5,130,-170,19.79,2.41,0.426,0.408,0.017,0.064,-0.021,-0.088,over,-0.021,2026-12-23T00:07:00Z
+St Louis Blues @ Tampa Bay Lightning,8476453,Nikita Kucherov,TBL,3.5,-104,-125,21.2,3.74,0.499,0.479,0.02,0.065,-0.022,-0.098,over,-0.022,2026-12-23T00:12:00Z
+New Jersey Devils @ New York Rangers,8476459,Mika Zibanejad,NYR,2.5,138,-182,21.32,2.35,0.411,0.394,0.017,0.066,-0.022,-0.087,over,-0.022,2026-12-23T00:07:00Z
+Calgary Flames @ Dallas Stars,8480797,Joel Farabee,CGY,1.5,-160,122,18.54,2.09,0.601,0.577,0.024,0.066,-0.023,-0.115,over,-0.023,2026-12-23T01:10:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8479337,Alex DeBrincat,DET,3.5,-114,-114,17.74,3.65,0.482,0.5,-0.018,0.065,-0.096,-0.027,under,-0.027,2026-12-23T00:09:00Z
+Calgary Flames @ Dallas Stars,8481068,Yegor Sharangovich,CGY,1.5,-104,-125,16.5,1.58,0.46,0.479,-0.019,0.065,-0.098,-0.028,under,-0.028,2026-12-23T01:10:00Z
+Los Angeles Kings @ Minnesota Wild,8482155,Alex Laferriere,LAK,2.5,-122,-106,19.73,2.73,0.5,0.516,-0.016,0.064,-0.09,-0.029,under,-0.029,2026-12-23T01:08:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8482660,Kent Johnson,CBJ,1.5,-188,142,18.67,2.22,0.632,0.612,0.019,0.066,-0.032,-0.109,over,-0.032,2026-12-23T00:11:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8484145,Zach Benson,BUF,2.5,118,-154,22.51,2.36,0.413,0.431,-0.017,0.065,-0.099,-0.032,under,-0.032,2026-12-23T00:10:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8480893,Kirill Marchenko,TOR,2.5,144,-190,17.96,2.17,0.366,0.385,-0.019,0.065,-0.106,-0.033,under,-0.033,2026-12-23T00:09:00Z
+San Jose Sharks @ Seattle Kraken,8484801,Macklin Celebrini,SJS,3.5,-104,-125,20.94,3.71,0.493,0.479,0.015,0.065,-0.033,-0.088,over,-0.033,2026-12-23T02:40:00Z
+Los Angeles Kings @ Minnesota Wild,8478493,Joel Eriksson Ek,MIN,2.5,-132,102,20.23,2.96,0.55,0.535,0.015,0.064,-0.033,-0.091,over,-0.033,2026-12-23T01:08:00Z
+Los Angeles Kings @ Minnesota Wild,8477960,Adrian Kempe,LAK,2.5,-102,-128,19.39,2.67,0.487,0.474,0.013,0.066,-0.036,-0.086,over,-0.036,2026-12-23T01:08:00Z
+Calgary Flames @ Dallas Stars,8480027,Jason Robertson,DAL,3.5,-106,-122,19.5,3.59,0.47,0.484,-0.013,0.064,-0.086,-0.036,under,-0.036,2026-12-23T01:10:00Z
+Los Angeles Kings @ Minnesota Wild,8482124,Quinton Byfield,LAK,2.5,140,-184,21.36,2.31,0.401,0.391,0.01,0.065,-0.037,-0.076,over,-0.037,2026-12-23T01:08:00Z
+Winnipeg Jets @ Nashville Predators,8474600,Roman Josi,NSH,2.5,-130,100,24.74,2.93,0.544,0.531,0.013,0.065,-0.038,-0.088,over,-0.038,2026-12-23T01:09:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8475810,Bryan Rust,PIT,2.5,122,-160,18.23,2.34,0.408,0.423,-0.014,0.066,-0.093,-0.039,under,-0.039,2026-12-23T00:10:00Z
+Calgary Flames @ Dallas Stars,8480028,Morgan Frost,CGY,1.5,106,-138,16.69,1.6,0.466,0.456,0.01,0.065,-0.04,-0.079,over,-0.04,2026-12-23T01:10:00Z
+New Jersey Devils @ New York Rangers,8481604,Pavel Dorofeyev,NYR,2.5,114,-148,15.36,2.42,0.428,0.439,-0.011,0.064,-0.084,-0.041,under,-0.041,2026-12-23T00:07:00Z
+Boston Bruins @ New York Islanders,8479987,Morgan Geekie,BOS,2.5,136,-178,16.49,2.33,0.406,0.398,0.008,0.064,-0.042,-0.072,over,-0.042,2026-12-23T00:08:00Z
+St Louis Blues @ Tampa Bay Lightning,8483516,Jimmy Snuggerud,STL,2.5,130,-170,17.29,2.37,0.416,0.408,0.007,0.064,-0.044,-0.072,over,-0.044,2026-12-23T00:12:00Z
+Los Angeles Kings @ Minnesota Wild,8478550,Artemi Panarin,LAK,2.5,-108,-120,19.94,2.64,0.48,0.488,-0.008,0.065,-0.076,-0.046,under,-0.046,2026-12-23T01:08:00Z
+San Jose Sharks @ Seattle Kraken,8477955,Jared McCann,SEA,2.5,116,-152,16.93,2.41,0.426,0.434,-0.009,0.066,-0.081,-0.048,under,-0.048,2026-12-23T02:40:00Z
+Toronto Maple Leafs @ Detroit Red Wings,8479318,Auston Matthews,TOR,2.5,-148,114,20.51,3.04,0.567,0.561,0.006,0.064,-0.051,-0.072,over,-0.051,2026-12-23T00:09:00Z
+Vegas Golden Knights @ Anaheim Ducks,8476881,Tomas Hertl,VGK,1.5,-176,132,16.2,2.05,0.591,0.597,-0.005,0.069,-0.073,-0.052,under,-0.052,2026-12-23T02:39:20Z
+New Jersey Devils @ New York Rangers,8481721,Arseny Gritsyuk,NJD,2.5,142,-188,16.03,2.23,0.381,0.388,-0.006,0.066,-0.077,-0.052,under,-0.052,2026-12-23T00:07:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8482659,Josh Doan,BUF,2.5,136,-178,18.59,2.31,0.401,0.398,0.003,0.064,-0.053,-0.065,over,-0.053,2026-12-23T00:10:00Z
+Buffalo Sabres @ Pittsburgh Penguins,8471675,Sidney Crosby,PIT,2.5,126,-165,19.36,2.38,0.418,0.415,0.003,0.065,-0.055,-0.066,over,-0.055,2026-12-23T00:10:00Z
+Boston Bruins @ New York Islanders,8485366,Matthew Schaefer,NYI,3.5,-110,-118,29.21,3.72,0.495,0.492,0.003,0.065,-0.055,-0.067,over,-0.055,2026-12-23T00:08:00Z
+Calgary Flames @ Dallas Stars,8480036,Miro Heiskanen,DAL,1.5,-178,136,26.32,2.1,0.604,0.602,0.002,0.064,-0.057,-0.064,over,-0.057,2026-12-23T01:10:00Z
+San Jose Sharks @ Seattle Kraken,8482665,Matty Beniers,SEA,1.5,-174,132,19.06,2.06,0.594,0.596,-0.002,0.066,-0.065,-0.058,under,-0.058,2026-12-23T02:40:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8477946,Dylan Larkin,MTL,2.5,-120,-108,17.31,2.79,0.514,0.512,0.001,0.065,-0.058,-0.063,over,-0.058,2026-12-23T00:11:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8483515,Juraj Slafkovský,MTL,2.5,122,-160,18.27,2.39,0.421,0.423,-0.002,0.066,-0.066,-0.059,under,-0.059,2026-12-23T00:11:00Z
+Los Angeles Kings @ Minnesota Wild,8480800,Quinn Hughes,MIN,2.5,106,-138,29.23,2.53,0.454,0.456,-0.001,0.065,-0.064,-0.059,under,-0.059,2026-12-23T01:08:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8484166,Adam Fantilli,CBJ,2.5,106,-138,19.06,2.54,0.457,0.456,0.001,0.065,-0.059,-0.063,over,-0.059,2026-12-23T00:11:00Z
+Montréal Canadiens @ Columbus Blue Jackets,8480018,Nick Suzuki,MTL,2.5,122,-160,19.3,2.4,0.423,0.423,0.001,0.066,-0.061,-0.063,over,-0.061,2026-12-23T00:11:00Z
+Vegas Golden Knights @ Anaheim Ducks,8478483,Mitch Marner,VGK,2.5,122,-160,21.83,2.4,0.423,0.423,0.001,0.066,-0.061,-0.063,over,-0.061,2026-12-23T02:39:20Z
+Toronto Maple Leafs @ Detroit Red Wings,8482078,Lucas Raymond,DET,2.5,-102,-128,19.22,2.61,0.473,0.474,-0.001,0.066,-0.063,-0.061,under,-0.061,2026-12-23T00:09:00Z
