@@ -10,14 +10,28 @@ Projects shots on goal (SOG) for every NHL skater in tonight's games. It gives t
 
 | When | What |
 |---|---|
-| 9:00 AM daily | `daily.py morning`: add last night's games from the NHL API, grade logged bets and every priced prop, retrain on Mondays, project today's skaters, pull FanDuel's opening lines and log every prop (5%+ EV props become **paper picks**) |
-| Every 30 min, 11 AM–10:30 PM | `daily.py close`: save FanDuel's closing lines for games starting within 45 min, once per game |
+| Every 15 min, 8 AM–11 PM | `daily.py auto`: the morning job if it hasn't finished today, the opening pull for games not priced yet, then the closing pull |
+| Morning job (first run after 8 AM) | add last night's games from the NHL API, grade logged bets and every priced prop, retrain on Mondays, project today's skaters, pull FanDuel's opening lines and log every prop (2%+ blend-EV props become **blend picks**) |
+| Closing pull | save FanDuel's closing lines for games starting within 45 min, once per game, and price them as **pregame picks** |
+
+GitHub often delays or skips scheduled runs (on 2026-12-22 none fired between 1:30 AM and 2:40 PM ET). The daily-notification task checks for the morning run and starts it with a manual dispatch if it's missing.
 
 - **Learning:** The live model is refit every Monday on every game through the night before. The drift scale is set out of sample on the last 30 days. Each retrain appends a row to `results/model_history.csv`, so you can see whether the holdout error is improving.
 - **Tracking with no bets placed:** Every prop is logged in `results/props_log.csv` and graded in `results/props_graded.csv`, with the model's probability, FanDuel's opening and closing no-vig prices, the result and CLV. `SUMMARY.md` compares the model's log loss to FanDuel's line on every graded prop. That comparison shows whether the model is beating the market.
 - **Game lines:** each morning, FanDuel's moneyline and total for every game are saved to `data/game_lines/` (2 credits). Game pace isn't in the model yet. This builds the history to train on it, which can't be pulled later on the free plan.
 - **Odds API cost:** 1 credit per game for the opening pull and 1 for the close, plus 2 a day for game lines. That's about 480 a month across a full NHL schedule (the free plan has 500). The key is stored as the repo secret `ODDS_API_KEY`.
 - **Manual run:** Actions → Nightly model run → Run workflow.
+
+## Pick rules (since 2026-12-22)
+
+The first 161 paper picks (raw model, 5%+ EV at the 9 AM pull) made +6.3% ROI but averaged −2.8% CLV, and the line moved the bettor's way only 35% of the time. That pattern usually means the market is catching up on news the model doesn't have. So the rules changed:
+
+- **Blend picks:** EV now comes from a 50/50 blend of the model's probability and FanDuel's no-vig line (`blend_over`, `blend_side`, `blend_ev`). The blend has the best log loss of the three forecasts. Blending halves the edge, so the bar is **2% blend EV** (`blend_pick`). Raw-model EV (`best_ev`) is still logged, and the old rule's record stays in the scorecard for comparison.
+- **Stale-line flag:** `check_news` is true when raw EV is above 15%. Edges that big are usually a lineup change or a line FanDuel hasn't moved yet.
+- **Pregame picks:** the closing pull (~45 min before puck drop, after lineups and starting goalies are usually out) now also prices those props. They go to `results/pregame_<date>.csv` and `results/pregame_log.csv` and are graded at that price. This costs no extra Odds API credits. CLV is zero by design here, so ROI is the whole test.
+- **Keep-or-kill:** after 400 graded props since 2026-12-22, keep the model only if (1) its log loss beats FanDuel's closing line and (2) blend picks average positive CLV. `SUMMARY.md` tracks progress and gives the verdict.
+
+**Paper-trade only until the keep-or-kill check passes.**
 
 ## How it works
 

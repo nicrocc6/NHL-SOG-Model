@@ -106,14 +106,29 @@ def edges(lines, proj, alpha):
     m["ev_under"] = np.where(m.under.notna(), (1 - m.model_over) * payout(m.under.fillna(100)) - m.model_over, np.nan)
     m["best_side"] = np.where(m.ev_over.fillna(-9) >= m.ev_under.fillna(-9), "over", "under")
     m["best_ev"] = m[["ev_over", "ev_under"]].max(axis=1)
+    # Blend: the 50/50 mix of model and FanDuel's no-vig line has the best log loss of the three, so picks use it.
+    # Raw model EV is kept for comparison. One-sided lines have no fair line, so the blend falls back to the model.
+    m["blend_over"] = np.where(both, BLEND_W * m.model_over + (1 - BLEND_W) * m.novig_over, m.model_over)
+    bo = m.blend_over
+    m["blend_ev_over"] = np.where(m.over.notna(), bo * payout(m.over.fillna(100)) - (1 - bo), np.nan)
+    m["blend_ev_under"] = np.where(m.under.notna(), (1 - bo) * payout(m.under.fillna(100)) - bo, np.nan)
+    m["blend_side"] = np.where(m.blend_ev_over.fillna(-9) >= m.blend_ev_under.fillna(-9), "over", "under")
+    m["blend_ev"] = m[["blend_ev_over", "blend_ev_under"]].max(axis=1)
+    m["blend_pick"] = m.blend_ev >= BLEND_EV
+    m["check_news"] = m.best_ev > STALE_EV   # raw edge this big is usually a lineup change or a stale line
     cols = ["game"] + (["playerId"] if "playerId" in m else []) + ["name", "team", "line", "over", "under", "proj_toi", "proj_sog", "model_over", "novig_over",
-            "edge_over", "book_hold", "ev_over", "ev_under", "best_side", "best_ev", "commence_time"]
-    return m[cols].sort_values("best_ev", ascending=False).round(3)
+            "edge_over", "book_hold", "ev_over", "ev_under", "best_side", "best_ev", "blend_over", "blend_side", "blend_ev",
+            "blend_pick", "check_news", "commence_time"]
+    return m[cols].sort_values("blend_ev", ascending=False).round(3)
 
 
 SNAP = ROOT / "data/odds_snapshots"
 PROPS_LOG = ROOT / "results/props_log.csv"
-PAPER_EV = 0.05  # every prop at or above this EV is tracked as a paper pick, whether or not you bet it
+PAPER_EV = 0.05  # old rule: every prop at or above this raw-model EV is tracked as a paper pick
+BLEND_W = 0.5    # model weight in the blend with FanDuel's no-vig line
+BLEND_EV = 0.02  # new rule: props at or above this blend EV are picks (blending halves the edge, so the bar is lower)
+STALE_EV = 0.15  # raw EV above this gets a "check news" flag
+PREGAME_LOG = ROOT / "results/pregame_log.csv"
 
 
 def save_snapshot(lines, date):
@@ -177,7 +192,7 @@ def entry(date, key):
     edges_path = ROOT / f"results/edges_{date}.csv"
     if done and edges_path.exists():  # later pull: add the new games to today's file
         pd.concat([pd.read_csv(edges_path), e], ignore_index=True).drop_duplicates(["name", "line"], keep="first") \
-            .sort_values("best_ev", ascending=False).to_csv(edges_path, index=False)
+            .sort_values("blend_ev", ascending=False).to_csv(edges_path, index=False)
     else:
         e.to_csv(edges_path, index=False)
     log = e.assign(date=date, pulled_at=stamp, paper_pick=e.best_ev >= PAPER_EV)
@@ -185,12 +200,15 @@ def entry(date, key):
         old = pd.read_csv(PROPS_LOG)
         log = pd.concat([old, log], ignore_index=True).drop_duplicates(["date", "name", "line"], keep="first")
     log.to_csv(PROPS_LOG, index=False)
-    print(f"odds: {len(e)} props priced, {int((e.best_ev >= PAPER_EV).sum())} paper picks at {PAPER_EV:.0%}+ EV")
+    print(f"odds: {len(e)} props priced, {int(e.blend_pick.sum())} blend picks at {BLEND_EV:.0%}+ EV "
+          f"({int((e.best_ev >= PAPER_EV).sum())} under the old {PAPER_EV:.0%} raw-model rule)")
     return e
 
 
 def close(date, key, window_min=45):
-    """Closing pull: snapshot only games about to start, once each."""
+    """Closing pull: snapshot only games about to start, once each. Also prices those props against the model
+    (pregame picks): by 45 min before puck drop lineups and starting goalies are usually known, so these are the
+    picks you could actually bet after checking news. Costs no extra credits: it reuses the closing pull."""
     done_path = SNAP / f"closed_{date}.txt"
     done = set(done_path.read_text().split()) if done_path.exists() else set()
     lines = fetch(date, key, window_min=window_min, skip=done)
@@ -200,6 +218,29 @@ def close(date, key, window_min=45):
     SNAP.mkdir(parents=True, exist_ok=True)
     done_path.write_text("\n".join(sorted(done | set(lines.event_id))))
     print(f"odds close: saved closing lines for {lines.game.nunique()} game(s)")
+    try:
+        pregame(lines, date)
+    except Exception as ex:  # never lose the closing snapshot over this
+        print("odds close: pregame pricing failed:", ex)
+
+
+def pregame(lines, date):
+    proj_path = ROOT / f"results/projections_{date}.csv"
+    if not proj_path.exists():
+        return
+    alpha = joblib.load(ROOT / "models/sog_gbm.joblib")["alpha"]
+    stamp = datetime.now(TZ).strftime("%Y-%m-%dT%H%M")
+    e = edges(lines, pd.read_csv(proj_path), alpha).assign(date=date, pulled_at=stamp)
+    out = ROOT / f"results/pregame_{date}.csv"
+    if out.exists():
+        e = pd.concat([pd.read_csv(out), e], ignore_index=True)
+    e = e.drop_duplicates(["name", "line"], keep="first").sort_values("blend_ev", ascending=False)
+    e.to_csv(out, index=False)
+    log = e
+    if PREGAME_LOG.exists():
+        log = pd.concat([pd.read_csv(PREGAME_LOG), e], ignore_index=True)
+    log.drop_duplicates(["date", "name", "line"], keep="first").to_csv(PREGAME_LOG, index=False)
+    print(f"odds close: {int(e.blend_pick.sum())} pregame blend picks so far today")
 
 
 if __name__ == "__main__":

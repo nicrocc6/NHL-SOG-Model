@@ -14,11 +14,13 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
-from odds import implied, payout, norm
+from odds import implied, payout, norm, BLEND_W, BLEND_EV, STALE_EV
 from data_io import load_games
 
 ROOT = Path(__file__).resolve().parents[1]
 TZ = ZoneInfo("America/Toronto")
+SWITCH_DATE = "2026-12-22"   # blend rule + pregame picks start here; the keep-or-kill check counts from this date
+KILL_AFTER = 400             # graded props since the switch before the keep-or-kill verdict
 
 
 def closing_lines():
@@ -50,6 +52,54 @@ def record(df, profit="profit", clv="clv", moved="moved_my_way"):
             f"avg CLV {d[clv].mean():+.1%}, line moved your way {d[moved].mean():.0%}")
 
 
+def keep_or_kill(props, picks, bk):
+    """The rule set on 2026-12-22: after KILL_AFTER graded props, keep the model only if it beats FanDuel's
+    closing line on log loss AND blend picks average positive CLV."""
+    g = props[props.status == "graded"].dropna(subset=["novig_close_over"])
+    n = len(g)
+    out = ["## Keep-or-kill check", "",
+           f"Rule: after {KILL_AFTER} graded props since {SWITCH_DATE}, keep the model only if (1) its log loss beats "
+           f"FanDuel's closing line and (2) blend picks average positive CLV.", "",
+           f"- Progress: {n} of {KILL_AFTER} graded props"]
+    if n == 0:
+        return out + ["- Verdict: not enough data yet"]
+    y = g.over_hit.values
+    lm, lc = logloss(g.model_over.values, y), logloss(g.novig_close_over.values, y)
+    clv = picks[picks.status == "graded"][bk["clv"]].mean()
+    beats, pos = lm < lc, bool(pd.notna(clv) and clv > 0)
+    out += [f"- (1) Model {lm:.4f} vs closing line {lc:.4f}: {'passing' if beats else 'failing'}",
+            f"- (2) Blend-pick avg CLV {clv:+.1%}: {'passing' if pos else 'failing'}" if pd.notna(clv)
+            else "- (2) Blend-pick avg CLV: no graded picks yet"]
+    if n < KILL_AFTER:
+        verdict = "too early, keep collecting"
+    else:
+        verdict = "KEEP: both tests pass" if beats and pos else "KILL: retire the model or rethink it (" + \
+            " and ".join(t for t, ok in (("loses to the close", beats), ("negative CLV", pos)) if not ok) + ")"
+    return out + [f"- Verdict: {verdict}"]
+
+
+def pregame_section(today):
+    """Picks priced off the closing pull (~45 min before puck drop, lineups known), graded at that price."""
+    path = ROOT / "results/pregame_log.csv"
+    head = ["", f"## Pregame picks (blend at {BLEND_EV:.0%}+ EV off the line ~45 min before puck drop)", ""]
+    if not path.exists():
+        return head + ["- none logged yet"]
+    q = pd.read_csv(path)
+    q = q[(q.date < today) & (q.blend_pick == True)].copy()
+    g = load_games().assign(date=lambda d: d.gameDate.dt.strftime("%Y-%m-%d"))
+    q = q.merge(g[["playerId", "date", "I_F_shotsOnGoal"]], on=["playerId", "date"], how="left")
+    over = q.blend_side == "over"
+    price = np.where(over, q.over, q.under)
+    won = np.where(over, q.I_F_shotsOnGoal > q.line, q.I_F_shotsOnGoal <= q.line)
+    q["profit"] = np.where(q.I_F_shotsOnGoal.notna(), np.where(won, payout(price), -1.0), np.nan)
+    d = q.dropna(subset=["profit"])
+    if d.empty:
+        return head + ["- no graded pregame picks yet"]
+    w, l = int((d.profit > 0).sum()), int((d.profit < 0).sum())
+    return head + [f"- {len(d)} bets, {w}-{l}, {d.profit.sum():+.2f} units, ROI {d.profit.mean():+.1%} "
+                   "(this is the closing price, so CLV is zero by design: ROI is the whole test)"]
+
+
 if __name__ == "__main__":
     log_path = ROOT / "results/props_log.csv"
     if not log_path.exists():
@@ -77,16 +127,42 @@ if __name__ == "__main__":
     p["moved_my_way"] = np.where(p.pick_close.notna(), implied(p.pick_close) > implied(p.pick_price), np.nan)
     won = np.where(side_over, p.over_hit == 1, p.over_hit == 0)
     p["profit"] = np.where(p.status == "graded", np.where(won, payout(p.pick_price), -1.0), np.nan)
+
+    # Blend rule, recomputed for every row so the history before the switch is graded the same way
+    have_fair = p.novig_over.notna()
+    p["blend_over"] = np.where(have_fair, BLEND_W * p.model_over + (1 - BLEND_W) * p.novig_over, p.model_over)
+    bo = p.blend_over
+    evo = np.where(p.over.notna(), bo * payout(p.over.fillna(100)) - (1 - bo), np.nan)
+    evu = np.where(p.under.notna(), (1 - bo) * payout(p.under.fillna(100)) - bo, np.nan)
+    b_over = np.nan_to_num(evo, nan=-9) >= np.nan_to_num(evu, nan=-9)
+    p["blend_side"] = np.where(b_over, "over", "under")
+    p["blend_ev"] = np.fmax(evo, evu)
+    p["blend_pick"] = p.blend_ev >= BLEND_EV
+    p["check_news"] = p.best_ev > STALE_EV
+    b_price = np.where(b_over, p.over, p.under)
+    b_close = np.where(b_over, p.close_over, p.close_under)
+    p["blend_clv"] = np.where(b_over, p.novig_close_over, 1 - p.novig_close_over) - implied(b_price)
+    p["blend_moved"] = np.where(pd.notna(b_close), implied(b_close) > implied(b_price), np.nan)
+    b_won = np.where(b_over, p.over_hit == 1, p.over_hit == 0)
+    p["blend_profit"] = np.where(p.status == "graded", np.where(b_won, payout(b_price), -1.0), np.nan)
     cols = ["date", "game", "playerId", "name", "line", "over", "under", "proj_sog", "model_over", "novig_over",
             "close_over", "close_under", "novig_close_over", "best_side", "best_ev", "paper_pick", "pick_price",
-            "pick_close", "clv", "moved_my_way", "sog", "over_hit", "status", "profit"]
+            "pick_close", "clv", "moved_my_way", "sog", "over_hit", "status", "profit", "blend_over", "blend_side",
+            "blend_ev", "blend_pick", "check_news", "blend_clv", "blend_moved", "blend_profit"]
     p[cols].round(4).to_csv(ROOT / "results/props_graded.csv", index=False)
 
     gr = p[p.status == "graded"]
     paper = p[p.paper_pick == True]
-    lines = [f"# Model scorecard", "", f"_Updated {datetime.now(TZ):%Y-%m-%d %H:%M} ET by the nightly job._", "",
-             "## Paper picks (every FanDuel prop at 5%+ EV at the morning pull)", "",
-             f"- All time: {record(paper)}"]
+    blend = p[p.blend_pick == True]
+    bk = dict(profit="blend_profit", clv="blend_clv", moved="blend_moved")
+    lines = [f"# Model scorecard", "", f"_Updated {datetime.now(TZ):%Y-%m-%d %H:%M} ET by the nightly job._", ""]
+    lines += keep_or_kill(p[p.date >= SWITCH_DATE], blend[blend.date >= SWITCH_DATE], bk)
+    lines += ["", f"## Blend picks (50/50 model + FanDuel no-vig, {BLEND_EV:.0%}+ EV at the morning pull) — current rule", "",
+              f"- Since the switch ({SWITCH_DATE}): {record(blend[blend.date >= SWITCH_DATE], **bk)}",
+              f"- Before the switch (recomputed, in-sample): {record(blend[blend.date < SWITCH_DATE], **bk)}"]
+    lines += pregame_section(today)
+    lines += ["", "## Old rule: raw model at 5%+ EV at the morning pull (kept for comparison)", "",
+              f"- All time: {record(paper)}"]
     for days in (7, 30):
         since = (pd.Timestamp(today) - pd.Timedelta(days=days)).strftime("%Y-%m-%d")
         lines.append(f"- Last {days} days: {record(paper[paper.date >= since])}")
