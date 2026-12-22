@@ -1,0 +1,17 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Tomas Hertl,over,1.5,-165,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Tomas Hertl,under,1.5,126,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Jack Eichel,over,2.5,-122,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Jack Eichel,under,2.5,-106,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Mark Stone,over,1.5,-118,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Mark Stone,under,1.5,-110,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Jackson Blake,over,2.5,150,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Jackson Blake,under,2.5,-198,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Sebastian Aho,over,2.5,142,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Sebastian Aho,under,2.5,-188,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Andrei Svechnikov,over,2.5,125,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Andrei Svechnikov,under,2.5,-164,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Mitch Marner,over,2.5,142,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Mitch Marner,under,2.5,-188,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Logan Stankoven,over,2.5,146,2026-12-22T02:53:53Z,2026-12-21T2155
+a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Carolina Hurricanes @ Vegas Golden Knights,fanduel,player_shots_on_goal,Logan Stankoven,under,2.5,-192,2026-12-22T02:53:53Z,2026-12-21T2155
