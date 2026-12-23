@@ -1,0 +1,29 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,over,2.5,104,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Quinn Hughes,under,2.5,-135,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Alex Laferriere,over,2.5,-128,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Alex Laferriere,under,2.5,-102,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Adrian Kempe,over,2.5,-102,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Adrian Kempe,under,2.5,-128,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Quinton Byfield,over,2.5,136,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Quinton Byfield,under,2.5,-178,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Brandt Clarke,over,1.5,-138,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Brandt Clarke,under,1.5,104,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Artemi Panarin,over,2.5,-102,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Artemi Panarin,under,2.5,-128,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Blake Coleman,over,2.5,146,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Blake Coleman,under,2.5,-192,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,over,2.5,-148,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Kirill Kaprizov,under,2.5,114,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,over,2.5,-135,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Joel Eriksson Ek,under,2.5,104,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,over,3.5,-104,2026-12-23T00:23:31Z,2026-12-22T1924
+9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Los Angeles Kings @ Minnesota Wild,fanduel,player_shots_on_goal,Matt Boldy,under,3.5,-125,2026-12-23T00:23:31Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Filip Forsberg,over,2.5,-170,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Filip Forsberg,under,2.5,130,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Roman Josi,over,2.5,-125,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Roman Josi,under,2.5,-104,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Steven Stamkos,over,2.5,112,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Steven Stamkos,under,2.5,-146,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Jonathan Marchessault,over,1.5,-192,2026-12-23T00:24:11Z,2026-12-22T1924
+9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Winnipeg Jets @ Nashville Predators,fanduel,player_shots_on_goal,Jonathan Marchessault,under,1.5,146,2026-12-23T00:24:11Z,2026-12-22T1924
