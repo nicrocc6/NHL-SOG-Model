@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 2026-12-24 22:28 ET by the nightly job._
+_Updated 2026-12-25 14:17 ET by the nightly job._
 
 ## Keep-or-kill check
 
@@ -23,7 +23,7 @@ Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its lo
 ## Old rule: raw model at 5%+ EV at the morning pull (kept for comparison)
 
 - All time: 175 bets, 96-79, +9.11 units, ROI +5.2%, avg CLV -2.9%, line moved your way 33%
-- Last 7 days: 40 bets, 17-23, -4.58 units, ROI -11.4%, avg CLV -3.0%, line moved your way 19%
+- Last 7 days: 35 bets, 16-19, -1.23 units, ROI -3.5%, avg CLV -2.9%, line moved your way 23%
 - Last 30 days: 151 bets, 82-69, +7.52 units, ROI +5.0%, avg CLV -2.8%, line moved your way 30%
 
 ## Your real bets
