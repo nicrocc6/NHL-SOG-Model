@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 2026-12-24 18:45 ET by the nightly job._
+_Updated 2026-12-24 22:28 ET by the nightly job._
 
 ## Keep-or-kill check
 
