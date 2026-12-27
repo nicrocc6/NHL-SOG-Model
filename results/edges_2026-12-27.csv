@@ -1,0 +1,50 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,blend_over,blend_side,blend_ev,blend_pick,check_news,commence_time
+New York Rangers @ St Louis Blues,8482077.0,Dylan Holloway,STL,2.5,142,-188,17.15,2.65,0.482,0.388,0.095,0.066,0.167,-0.207,over,0.167,0.435,over,0.052,True,True,2026-12-27T22:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8477492.0,Nathan MacKinnon,COL,3.5,-102,-128,19.28,3.1,0.373,0.474,-0.101,0.066,-0.262,0.117,under,0.117,0.423,under,0.027,True,False,2026-12-28T01:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8485391.0,Anton Frondell,CHI,1.5,-178,136,17.46,2.54,0.699,0.602,0.097,0.064,0.091,-0.289,over,0.091,0.65,over,0.016,False,False,2026-12-27T20:10:00Z
+Ottawa Senators @ New York Islanders,8481528.0,Dylan Cozens,OTT,2.5,134,-176,16.72,2.57,0.464,0.401,0.062,0.065,0.085,-0.159,over,0.085,0.432,over,0.012,False,False,2026-12-28T00:10:00Z
+New York Rangers @ St Louis Blues,8481604.0,Pavel Dorofeyev,NYR,2.5,120,-156,15.49,2.68,0.489,0.427,0.062,0.064,0.076,-0.161,over,0.076,0.458,over,0.008,False,False,2026-12-27T22:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8481533.0,Trevor Zegras,PHI,1.5,-156,120,16.17,1.78,0.519,0.573,-0.053,0.064,-0.148,0.057,under,0.057,0.546,under,-0.001,False,False,2026-12-27T20:10:00Z
+Dallas Stars @ Montréal Canadiens,8482740.0,Wyatt Johnston,DAL,2.5,-168,128,19.73,2.9,0.537,0.588,-0.051,0.065,-0.143,0.055,under,0.055,0.563,under,-0.003,False,False,2026-12-28T00:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8484153.0,Leo Carlsson,ANA,2.5,142,-188,20.6,2.44,0.433,0.388,0.045,0.066,0.047,-0.131,over,0.047,0.41,over,-0.007,False,False,2026-12-28T01:10:00Z
+Edmonton Oilers @ Columbus Blue Jackets,8481617.0,Vasily Podkolzin,EDM,1.5,-148,114,18.23,2.18,0.623,0.561,0.062,0.064,0.043,-0.192,over,0.043,0.592,over,-0.008,False,False,2026-12-27T23:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8478038.0,Devon Toews,COL,1.5,-120,-108,25.16,1.96,0.568,0.512,0.056,0.065,0.042,-0.169,over,0.042,0.54,over,-0.009,False,False,2026-12-28T01:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8483445.0,Cutter Gauthier,ANA,4.5,125,-164,20.6,3.91,0.355,0.417,-0.062,0.066,-0.202,0.039,under,0.039,0.386,under,-0.011,False,False,2026-12-28T01:10:00Z
+Edmonton Oilers @ Columbus Blue Jackets,8476454.0,Ryan Nugent-Hopkins,EDM,1.5,-146,112,17.83,1.75,0.511,0.557,-0.046,0.065,-0.139,0.037,under,0.037,0.534,under,-0.012,False,False,2026-12-27T23:10:00Z
+New York Rangers @ St Louis Blues,8484210.0,Gabe Perreault,NYR,1.5,-164,125,16.84,1.85,0.539,0.583,-0.044,0.066,-0.133,0.038,under,0.038,0.561,under,-0.012,False,False,2026-12-27T22:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8486171.0,T.J. Hughes,COL,1.5,-148,114,17.36,2.15,0.616,0.561,0.055,0.064,0.032,-0.177,over,0.032,0.588,over,-0.014,False,False,2026-12-28T01:10:00Z
+New York Rangers @ St Louis Blues,8482745.0,Mason McTavish,STL,1.5,-188,142,13.48,1.98,0.574,0.612,-0.039,0.066,-0.121,0.032,under,0.032,0.593,under,-0.015,False,False,2026-12-27T22:10:00Z
+New York Rangers @ St Louis Blues,8476459.0,Mika Zibanejad,NYR,2.5,132,-174,21.02,2.48,0.442,0.404,0.038,0.066,0.026,-0.122,over,0.026,0.423,over,-0.018,False,False,2026-12-27T22:10:00Z
+Ottawa Senators @ New York Islanders,8480208.0,Drake Batherson,OTT,2.5,148,-196,17.03,2.36,0.413,0.378,0.035,0.065,0.025,-0.114,over,0.025,0.396,over,-0.018,False,False,2026-12-28T00:10:00Z
+Boston Bruins @ New Jersey Devils,8479987.0,Morgan Geekie,BOS,2.5,144,-190,16.74,2.03,0.331,0.385,-0.054,0.065,-0.193,0.022,under,0.022,0.358,under,-0.02,False,False,2026-12-28T00:10:00Z
+Boston Bruins @ New Jersey Devils,8481559.0,Jack Hughes,NJD,3.5,-128,-102,20.87,3.66,0.484,0.526,-0.043,0.066,-0.138,0.023,under,0.023,0.505,under,-0.02,False,False,2026-12-28T00:10:00Z
+Ottawa Senators @ New York Islanders,8485366.0,Matthew Schaefer,NYI,3.5,114,-148,27.72,3.19,0.391,0.439,-0.048,0.064,-0.163,0.02,under,0.02,0.415,under,-0.02,False,False,2026-12-28T00:10:00Z
+Edmonton Oilers @ Columbus Blue Jackets,8480803.0,Evan Bouchard,EDM,2.5,-104,-125,25.06,2.82,0.52,0.479,0.042,0.065,0.02,-0.136,over,0.02,0.499,over,-0.021,False,False,2026-12-27T23:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8483506.0,Sam Rinzel,CHI,1.5,-135,104,21.69,2.02,0.584,0.54,0.044,0.065,0.016,-0.151,over,0.016,0.562,over,-0.022,False,False,2026-12-27T20:10:00Z
+Ottawa Senators @ New York Islanders,8478445.0,Mathew Barzal,NYI,2.5,128,-168,19.42,2.16,0.364,0.412,-0.048,0.065,-0.171,0.015,under,0.015,0.388,under,-0.023,False,False,2026-12-28T00:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8480069.0,Cale Makar,COL,2.5,-120,-106,26.17,2.65,0.482,0.515,-0.032,0.06,-0.116,0.006,under,0.006,0.498,under,-0.025,False,False,2026-12-28T01:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8475172.0,Nazem Kadri,COL,2.5,110,-144,17.07,2.32,0.404,0.447,-0.043,0.066,-0.152,0.011,under,0.011,0.425,under,-0.026,False,False,2026-12-28T01:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8478439.0,Travis Konecny,PHI,2.5,148,-196,17.37,2.05,0.336,0.378,-0.043,0.065,-0.167,0.003,under,0.003,0.357,under,-0.029,False,False,2026-12-27T20:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8484762.0,Beckett Sennecke,ANA,2.5,-132,102,20.76,3.04,0.567,0.535,0.032,0.064,-0.004,-0.124,over,-0.004,0.551,over,-0.032,False,False,2026-12-28T01:10:00Z
+Ottawa Senators @ New York Islanders,8481601.0,Simon Holmstrom,NYI,1.5,-146,112,18.85,1.82,0.531,0.557,-0.027,0.065,-0.106,-0.005,under,-0.005,0.544,under,-0.033,False,False,2026-12-28T00:10:00Z
+Dallas Stars @ Montréal Canadiens,8478449.0,Roope Hintz,DAL,1.5,-190,144,17.14,2.06,0.594,0.615,-0.021,0.065,-0.094,-0.009,under,-0.009,0.604,under,-0.035,False,False,2026-12-28T00:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8483493.0,Frank Nazar,CHI,1.5,-188,142,19.68,2.29,0.648,0.612,0.035,0.066,-0.008,-0.147,over,-0.008,0.63,over,-0.035,False,False,2026-12-27T20:10:00Z
+Edmonton Oilers @ Columbus Blue Jackets,8478402.0,Connor McDavid,EDM,3.5,136,-178,24.24,3.07,0.367,0.398,-0.032,0.064,-0.135,-0.011,under,-0.011,0.382,under,-0.036,False,False,2026-12-27T23:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8477479.0,Tyler Bertuzzi,CHI,1.5,-138,106,17.18,1.78,0.519,0.544,-0.025,0.065,-0.104,-0.01,under,-0.01,0.532,under,-0.036,False,False,2026-12-27T20:10:00Z
+Edmonton Oilers @ Columbus Blue Jackets,8477934.0,Leon Draisaitl,EDM,3.5,122,-160,22.93,3.46,0.445,0.423,0.022,0.066,-0.012,-0.098,over,-0.012,0.434,over,-0.037,False,False,2026-12-27T23:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8480039.0,Martin Necas,COL,2.5,122,-160,20.21,2.49,0.445,0.423,0.022,0.066,-0.013,-0.098,over,-0.013,0.434,over,-0.037,False,False,2026-12-28T01:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8475754.0,Brock Nelson,COL,1.5,-190,144,21.17,2.27,0.643,0.615,0.028,0.065,-0.018,-0.129,over,-0.018,0.629,over,-0.04,False,False,2026-12-28T01:10:00Z
+Boston Bruins @ New Jersey Devils,8480002.0,Nico Hischier,NJD,2.5,122,-160,18.96,2.48,0.442,0.423,0.02,0.066,-0.018,-0.094,over,-0.018,0.433,over,-0.04,False,False,2026-12-28T00:10:00Z
+Boston Bruins @ New Jersey Devils,8478414.0,Timo Meier,NJD,3.5,126,-165,17.69,3.19,0.391,0.415,-0.024,0.065,-0.116,-0.022,under,-0.022,0.403,under,-0.042,False,False,2026-12-28T00:10:00Z
+Boston Bruins @ New Jersey Devils,8477956.0,David Pastrnak,BOS,3.5,136,-178,19.7,3.14,0.381,0.398,-0.017,0.064,-0.101,-0.033,under,-0.033,0.39,under,-0.047,False,False,2026-12-28T00:10:00Z
+Ottawa Senators @ New York Islanders,8482105.0,Jake Sanderson,OTT,1.5,-190,144,23.91,2.22,0.632,0.615,0.017,0.065,-0.036,-0.102,over,-0.036,0.624,over,-0.048,False,False,2026-12-28T00:10:00Z
+New York Rangers @ St Louis Blues,8483516.0,Jimmy Snuggerud,STL,2.5,100,-130,17.85,2.64,0.48,0.469,0.01,0.065,-0.04,-0.08,over,-0.04,0.475,over,-0.051,False,False,2026-12-27T22:10:00Z
+Boston Bruins @ New Jersey Devils,8482175.0,JJ Peterka,BOS,2.5,142,-188,17.42,2.22,0.379,0.388,-0.009,0.066,-0.083,-0.048,under,-0.048,0.383,under,-0.055,False,False,2026-12-28T00:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8484390.0,Roman Kantserov,CHI,1.5,-130,100,17.86,1.8,0.525,0.531,-0.006,0.065,-0.071,-0.05,under,-0.05,0.528,under,-0.056,False,False,2026-12-27T20:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8484859.0,Stian Solberg,ANA,1.5,-125,-104,18.46,1.81,0.528,0.521,0.006,0.065,-0.05,-0.074,over,-0.05,0.525,over,-0.056,False,False,2026-12-28T01:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8475798.0,Mikael Granlund,ANA,1.5,-140,108,20.35,1.87,0.544,0.548,-0.004,0.064,-0.067,-0.052,under,-0.052,0.546,under,-0.056,False,False,2026-12-28T01:10:00Z
+New York Rangers @ St Louis Blues,8482109.0,Alexis Lafrenière,NYR,2.5,128,-168,18.85,2.37,0.416,0.412,0.004,0.065,-0.052,-0.068,over,-0.052,0.414,over,-0.057,False,False,2026-12-27T22:10:00Z
+Ottawa Senators @ New York Islanders,8482116.0,Tim Stützle,OTT,2.5,116,-152,20.08,2.42,0.428,0.434,-0.006,0.066,-0.076,-0.052,under,-0.052,0.431,under,-0.057,False,False,2026-12-28T00:10:00Z
+Dallas Stars @ Montréal Canadiens,8480036.0,Miro Heiskanen,DAL,1.5,-165,126,25.5,2.04,0.589,0.585,0.004,0.065,-0.054,-0.071,over,-0.054,0.587,over,-0.058,False,False,2026-12-28T00:10:00Z
+Philadelphia Flyers @ Chicago Blackhawks,8482159.0,Tyson Foerster,PHI,1.5,-160,122,16.92,2.01,0.581,0.577,0.004,0.066,-0.056,-0.07,over,-0.056,0.579,over,-0.059,False,False,2026-12-27T20:10:00Z
+Colorado Avalanche @ Anaheim Ducks,8477476.0,Artturi Lehkonen,COL,1.5,-205,154,20.11,2.23,0.634,0.631,0.004,0.066,-0.057,-0.071,over,-0.057,0.632,over,-0.059,False,False,2026-12-28T01:10:00Z

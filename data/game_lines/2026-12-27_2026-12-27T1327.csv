@@ -1,0 +1,29 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+1e8d56ec5f70293f01479836b0851ced,2026-12-27T20:10:00Z,Chicago Blackhawks,Philadelphia Flyers,fanduel,h2h,Chicago Blackhawks,,126,2026-12-27T18:26:36Z,2026-12-27T1327
+1e8d56ec5f70293f01479836b0851ced,2026-12-27T20:10:00Z,Chicago Blackhawks,Philadelphia Flyers,fanduel,h2h,Philadelphia Flyers,,-152,2026-12-27T18:26:36Z,2026-12-27T1327
+1e8d56ec5f70293f01479836b0851ced,2026-12-27T20:10:00Z,Chicago Blackhawks,Philadelphia Flyers,fanduel,totals,Over,5.5,-128,2026-12-27T18:26:36Z,2026-12-27T1327
+1e8d56ec5f70293f01479836b0851ced,2026-12-27T20:10:00Z,Chicago Blackhawks,Philadelphia Flyers,fanduel,totals,Under,5.5,104,2026-12-27T18:26:36Z,2026-12-27T1327
+355849e1e3a022cc75735a884a18499e,2026-12-27T22:10:00Z,St Louis Blues,New York Rangers,fanduel,h2h,New York Rangers,,112,2026-12-27T18:26:36Z,2026-12-27T1327
+355849e1e3a022cc75735a884a18499e,2026-12-27T22:10:00Z,St Louis Blues,New York Rangers,fanduel,h2h,St Louis Blues,,-134,2026-12-27T18:26:36Z,2026-12-27T1327
+355849e1e3a022cc75735a884a18499e,2026-12-27T22:10:00Z,St Louis Blues,New York Rangers,fanduel,totals,Over,6.5,100,2026-12-27T18:26:36Z,2026-12-27T1327
+355849e1e3a022cc75735a884a18499e,2026-12-27T22:10:00Z,St Louis Blues,New York Rangers,fanduel,totals,Under,6.5,-122,2026-12-27T18:26:36Z,2026-12-27T1327
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,fanduel,h2h,Columbus Blue Jackets,,146,2026-12-27T18:26:36Z,2026-12-27T1327
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,fanduel,h2h,Edmonton Oilers,,-176,2026-12-27T18:26:36Z,2026-12-27T1327
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,fanduel,totals,Over,5.5,-138,2026-12-27T18:26:36Z,2026-12-27T1327
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,fanduel,totals,Under,5.5,112,2026-12-27T18:26:36Z,2026-12-27T1327
+183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,h2h,Boston Bruins,,164,2026-12-27T18:26:36Z,2026-12-27T1327
+183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,h2h,New Jersey Devils,,-200,2026-12-27T18:26:36Z,2026-12-27T1327
+183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,totals,Over,6.5,-130,2026-12-27T18:26:36Z,2026-12-27T1327
+183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,totals,Under,6.5,106,2026-12-27T18:26:36Z,2026-12-27T1327
+bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,h2h,Dallas Stars,,-118,2026-12-27T18:26:36Z,2026-12-27T1327
+bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,h2h,Montréal Canadiens,,-102,2026-12-27T18:26:36Z,2026-12-27T1327
+bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,totals,Over,5.5,104,2026-12-27T18:26:36Z,2026-12-27T1327
+bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,totals,Under,5.5,-128,2026-12-27T18:26:36Z,2026-12-27T1327
+fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,h2h,New York Islanders,,158,2026-12-27T18:26:36Z,2026-12-27T1327
+fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,h2h,Ottawa Senators,,-192,2026-12-27T18:26:36Z,2026-12-27T1327
+fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,totals,Over,5.5,-120,2026-12-27T18:26:36Z,2026-12-27T1327
+fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,totals,Under,5.5,-102,2026-12-27T18:26:36Z,2026-12-27T1327
+903eac20c92f817eacf35a864df3740e,2026-12-28T01:10:00Z,Anaheim Ducks,Colorado Avalanche,fanduel,h2h,Anaheim Ducks,,146,2026-12-27T18:26:36Z,2026-12-27T1327
+903eac20c92f817eacf35a864df3740e,2026-12-28T01:10:00Z,Anaheim Ducks,Colorado Avalanche,fanduel,h2h,Colorado Avalanche,,-178,2026-12-27T18:26:36Z,2026-12-27T1327
+903eac20c92f817eacf35a864df3740e,2026-12-28T01:10:00Z,Anaheim Ducks,Colorado Avalanche,fanduel,totals,Over,6.5,-138,2026-12-27T18:26:36Z,2026-12-27T1327
+903eac20c92f817eacf35a864df3740e,2026-12-28T01:10:00Z,Anaheim Ducks,Colorado Avalanche,fanduel,totals,Under,6.5,112,2026-12-27T18:26:36Z,2026-12-27T1327
