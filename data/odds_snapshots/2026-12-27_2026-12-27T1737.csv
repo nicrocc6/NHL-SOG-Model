@@ -1,0 +1,11 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Connor McDavid,over,2.5,-168,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Connor McDavid,under,2.5,128,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Evan Bouchard,over,2.5,100,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Evan Bouchard,under,2.5,-130,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,over,1.5,-144,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Ryan Nugent-Hopkins,under,1.5,110,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Leon Draisaitl,over,3.5,126,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Leon Draisaitl,under,3.5,-165,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Vasily Podkolzin,over,1.5,-148,2026-12-27T22:37:35Z,2026-12-27T1737
+33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Edmonton Oilers @ Columbus Blue Jackets,fanduel,player_shots_on_goal,Vasily Podkolzin,under,1.5,114,2026-12-27T22:37:35Z,2026-12-27T1737
