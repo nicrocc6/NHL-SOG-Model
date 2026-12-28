@@ -1,0 +1,51 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,blend_over,blend_side,blend_ev,blend_pick,check_news,commence_time
+Los Angeles Kings @ Vancouver Canucks,8479425,Filip Hronek,VAN,1.5,-110,-118,27.84,1.98,0.574,0.492,0.082,0.065,0.095,-0.212,over,0.095,0.533,over,0.017,False,False,2026-12-29T02:40:00Z
+Detroit Red Wings @ Buffalo Sabres,8482659,Josh Doan,BUF,2.5,102,-132,17.72,2.22,0.379,0.465,-0.087,0.064,-0.235,0.092,under,0.092,0.422,under,0.016,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8481617,Vasily Podkolzin,EDM,1.5,-125,-102,18.75,2.05,0.591,0.524,0.067,0.061,0.064,-0.191,over,0.064,0.558,over,0.004,False,False,2026-12-29T00:10:00Z
+Detroit Red Wings @ Buffalo Sabres,8479420,Tage Thompson,BUF,3.5,100,-130,19.9,3.23,0.399,0.469,-0.07,0.065,-0.201,0.063,under,0.063,0.434,under,0.001,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8474564,Steven Stamkos,NSH,2.5,142,-188,19.05,2.45,0.435,0.388,0.048,0.066,0.053,-0.135,over,0.053,0.411,over,-0.004,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8484801,Macklin Celebrini,SJS,3.5,114,-148,22.17,3.7,0.491,0.439,0.052,0.064,0.051,-0.147,over,0.051,0.465,over,-0.005,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8482730,Brandt Clarke,LAK,1.5,-170,130,20.69,1.87,0.544,0.592,-0.047,0.064,-0.135,0.048,under,0.048,0.568,under,-0.006,False,False,2026-12-29T02:40:00Z
+Nashville Predators @ Florida Panthers,8480801,Brady Tkachuk,FLA,3.5,112,-146,17.18,3.14,0.381,0.443,-0.062,0.065,-0.192,0.043,under,0.043,0.412,under,-0.009,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8482809,Jackson Blake,CAR,2.5,126,-165,18.2,2.54,0.457,0.415,0.041,0.065,0.032,-0.127,over,0.032,0.436,over,-0.015,False,False,2026-12-29T00:10:00Z
+Detroit Red Wings @ Buffalo Sabres,8480839,Rasmus Dahlin,BUF,2.5,108,-140,24.03,2.3,0.399,0.452,-0.053,0.064,-0.171,0.031,under,0.031,0.425,under,-0.015,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8477940,Nikolaj Ehlers,CAR,2.5,128,-168,15.78,2.52,0.452,0.412,0.04,0.065,0.03,-0.126,over,0.03,0.432,over,-0.016,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8486103,Ivar Stenberg,SJS,1.5,-148,114,19.15,2.13,0.611,0.561,0.05,0.064,0.023,-0.167,over,0.023,0.586,over,-0.018,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8484227,Will Smith,SJS,2.5,122,-160,18.99,2.56,0.461,0.423,0.039,0.066,0.024,-0.125,over,0.024,0.442,over,-0.019,False,False,2026-12-29T00:10:00Z
+Detroit Red Wings @ Buffalo Sabres,8484145,Zach Benson,BUF,2.5,130,-170,21.27,2.13,0.356,0.408,-0.052,0.064,-0.181,0.023,under,0.023,0.382,under,-0.019,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8477409,Carter Verhaeghe,FLA,2.5,120,-156,17.28,2.57,0.464,0.427,0.036,0.064,0.02,-0.12,over,0.02,0.445,over,-0.02,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8478427,Sebastian Aho,CAR,2.5,104,-135,19.55,2.73,0.5,0.46,0.04,0.065,0.02,-0.13,over,0.02,0.48,over,-0.02,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8482149,Cole Perfetti,WPG,2.5,122,-160,16.1,2.2,0.374,0.423,-0.049,0.066,-0.17,0.018,under,0.018,0.398,under,-0.022,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8475726,Tyler Toffoli,SJS,1.5,-140,108,14.12,2.05,0.591,0.548,0.043,0.064,0.014,-0.15,over,0.014,0.57,over,-0.023,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8477495,Seth Jones,FLA,1.5,-176,134,24.88,2.28,0.645,0.599,0.047,0.065,0.012,-0.17,over,0.012,0.622,over,-0.025,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8482079,Marco Rossi,VAN,1.5,-135,104,19.42,1.73,0.505,0.54,-0.035,0.065,-0.121,0.01,under,0.01,0.522,under,-0.025,False,False,2026-12-29T02:40:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8480830,Andrei Svechnikov,CAR,2.5,100,-130,16.84,2.75,0.505,0.469,0.035,0.065,0.009,-0.124,over,0.009,0.487,over,-0.026,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8478402,Connor McDavid,EDM,2.5,-160,122,24.59,2.95,0.548,0.577,-0.029,0.066,-0.11,0.004,under,0.004,0.563,under,-0.029,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8482093,Seth Jarvis,CAR,2.5,126,-165,16.39,2.48,0.442,0.415,0.027,0.065,-0.0,-0.104,over,-0.0,0.429,over,-0.031,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8484186,Ryan Leonard,WSH,2.5,-114,-114,15.48,2.59,0.468,0.5,-0.032,0.065,-0.121,-0.002,under,-0.002,0.484,under,-0.032,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8476460,Mark Scheifele,WPG,2.5,138,-182,21.73,2.13,0.356,0.394,-0.038,0.066,-0.152,-0.002,under,-0.002,0.375,under,-0.032,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8476880,Tom Wilson,WSH,1.5,-122,-106,18.11,1.88,0.547,0.516,0.031,0.064,-0.005,-0.12,over,-0.005,0.532,over,-0.032,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8478444,Brock Boeser,VAN,1.5,-178,136,19.5,2.23,0.634,0.602,0.032,0.064,-0.01,-0.136,over,-0.01,0.618,over,-0.035,False,False,2026-12-29T02:40:00Z
+Nashville Predators @ Florida Panthers,8476887,Filip Forsberg,NSH,3.5,130,-170,20.64,3.12,0.377,0.408,-0.032,0.064,-0.133,-0.01,under,-0.01,0.393,under,-0.035,False,False,2026-12-29T00:10:00Z
+Detroit Red Wings @ Buffalo Sabres,8482097,Jack Quinn,BUF,2.5,-118,-110,18.91,2.88,0.533,0.508,0.025,0.065,-0.015,-0.109,over,-0.015,0.521,over,-0.038,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8476906,Shayne Gostisbehere,CAR,1.5,-130,100,17.73,1.91,0.555,0.531,0.025,0.065,-0.018,-0.11,over,-0.018,0.543,over,-0.04,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8477949,Alex Tuch,WSH,2.5,102,-132,19.83,2.66,0.484,0.465,0.019,0.064,-0.021,-0.094,over,-0.021,0.475,over,-0.041,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8482155,Alex Laferriere,LAK,2.5,-130,100,18.85,2.97,0.552,0.531,0.022,0.065,-0.023,-0.104,over,-0.023,0.541,over,-0.042,False,False,2026-12-29T02:40:00Z
+Nashville Predators @ Florida Panthers,8477935,Sam Bennett,FLA,2.5,134,-176,16.95,2.37,0.416,0.401,0.015,0.065,-0.027,-0.084,over,-0.027,0.409,over,-0.044,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8480803,Evan Bouchard,EDM,2.5,112,-146,25.46,2.55,0.459,0.443,0.016,0.065,-0.027,-0.088,over,-0.027,0.451,over,-0.044,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8474600,Roman Josi,NSH,2.5,-130,100,25.43,2.79,0.514,0.531,-0.017,0.065,-0.091,-0.027,under,-0.027,0.522,under,-0.044,False,False,2026-12-29T00:10:00Z
+Tampa Bay Lightning @ Carolina Hurricanes,8482702,Logan Stankoven,CAR,2.5,112,-146,16.31,2.4,0.423,0.443,-0.02,0.065,-0.103,-0.028,under,-0.028,0.433,under,-0.045,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8475158,Ryan O'Reilly,NSH,1.5,-118,-110,20.67,1.78,0.519,0.508,0.011,0.065,-0.041,-0.082,over,-0.041,0.514,over,-0.051,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8483499,Liam Ohgren,VAN,1.5,-190,144,18.64,2.12,0.608,0.615,-0.007,0.065,-0.071,-0.044,under,-0.044,0.612,under,-0.053,False,False,2026-12-29T02:40:00Z
+Nashville Predators @ Florida Panthers,8473419,Brad Marchand,FLA,1.5,-146,112,13.54,1.89,0.55,0.557,-0.007,0.065,-0.074,-0.045,under,-0.045,0.553,under,-0.053,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8477493,Aleksander Barkov,FLA,1.5,-210,158,20.52,2.28,0.645,0.636,0.009,0.065,-0.047,-0.085,over,-0.047,0.641,over,-0.054,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8479314,Matthew Tkachuk,FLA,2.5,-114,-114,18.36,2.76,0.507,0.5,0.007,0.065,-0.048,-0.074,over,-0.048,0.503,over,-0.055,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8476454,Ryan Nugent-Hopkins,EDM,1.5,-114,-114,17.54,1.69,0.493,0.5,-0.007,0.065,-0.074,-0.049,under,-0.049,0.497,under,-0.055,False,False,2026-12-29T00:10:00Z
+Los Angeles Kings @ Vancouver Canucks,8478550,Artemi Panarin,LAK,2.5,-122,-106,19.0,2.79,0.514,0.516,-0.003,0.064,-0.065,-0.055,under,-0.055,0.515,under,-0.057,False,False,2026-12-29T02:40:00Z
+Los Angeles Kings @ Vancouver Canucks,8477960,Adrian Kempe,LAK,2.5,-140,108,18.52,2.96,0.55,0.548,0.002,0.064,-0.057,-0.064,over,-0.057,0.549,over,-0.059,False,False,2026-12-29T02:40:00Z
+Los Angeles Kings @ Vancouver Canucks,8477942,Kevin Fiala,LAK,2.5,112,-146,17.13,2.49,0.445,0.443,0.002,0.065,-0.057,-0.064,over,-0.057,0.444,over,-0.059,False,False,2026-12-29T02:40:00Z
+Edmonton Oilers @ Washington Capitals,8478440,Dylan Strome,WSH,1.5,-114,-114,14.68,1.72,0.502,0.5,0.002,0.065,-0.058,-0.065,over,-0.058,0.501,over,-0.059,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8477933,Sam Reinhart,FLA,2.5,-118,-110,21.56,2.76,0.507,0.508,-0.001,0.065,-0.063,-0.059,under,-0.059,0.508,under,-0.06,False,False,2026-12-29T00:10:00Z
+Edmonton Oilers @ Washington Capitals,8477934,Leon Draisaitl,EDM,2.5,-178,136,23.18,3.22,0.602,0.602,0.0,0.064,-0.06,-0.061,over,-0.06,0.602,over,-0.06,False,False,2026-12-29T00:10:00Z
+San Jose Sharks @ Winnipeg Jets,8478398,Kyle Connor,WPG,3.5,-113,-115,22.13,3.73,0.497,0.498,-0.001,0.065,-0.064,-0.059,under,-0.059,0.497,under,-0.06,False,False,2026-12-29T00:10:00Z
+Nashville Predators @ Florida Panthers,8476539,Jonathan Marchessault,NSH,1.5,-205,154,15.92,2.22,0.632,0.631,0.001,0.066,-0.06,-0.065,over,-0.06,0.631,over,-0.061,False,False,2026-12-29T00:10:00Z
