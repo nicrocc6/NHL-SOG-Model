@@ -1,13 +1,13 @@
 # Model scorecard
 
-_Updated 2026-12-28 18:19 ET by the nightly job._
+_Updated 2026-12-29 15:44 ET by the nightly job._
 
 ## Keep-or-kill check
 
 Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its log loss beats FanDuel's closing line and (2) blend picks average positive CLV.
 
-- Progress: 197 of 400 graded props
-- (1) Model 0.6953 vs closing line 0.6933: failing
+- Progress: 247 of 400 graded props
+- (1) Model 0.6907 vs closing line 0.6871: failing
 - (2) Blend-pick avg CLV -2.8%: failing
 - Verdict: too early, keep collecting
 
@@ -22,9 +22,9 @@ Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its lo
 
 ## Old rule: raw model at 5%+ EV at the morning pull (kept for comparison)
 
-- All time: 191 bets, 104-87, +10.68 units, ROI +5.6%, avg CLV -2.9%, line moved your way 30%
-- Last 7 days: 30 bets, 14-16, +0.49 units, ROI +1.6%, avg CLV -2.9%, line moved your way 3%
-- Last 30 days: 167 bets, 90-77, +9.09 units, ROI +5.4%, avg CLV -2.8%, line moved your way 27%
+- All time: 197 bets, 107-90, +10.37 units, ROI +5.3%, avg CLV -2.9%, line moved your way 29%
+- Last 7 days: 33 bets, 15-18, -1.51 units, ROI -4.6%, avg CLV -3.0%, line moved your way 0%
+- Last 30 days: 173 bets, 93-80, +8.78 units, ROI +5.1%, avg CLV -2.9%, line moved your way 26%
 
 ## Your real bets
 
@@ -32,13 +32,13 @@ Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its lo
 
 ## Model vs FanDuel on every graded prop
 
-Props graded: 1284 (lower log loss = better probabilities)
+Props graded: 1334 (lower log loss = better probabilities)
 
 | Forecast | Log loss |
 |---|---|
-| Model | 0.6832 |
-| FanDuel no-vig, morning | 0.6832 |
-| FanDuel no-vig, closing | 0.6840 |
-| 50/50 blend of model + morning line | 0.6823 |
+| Model | 0.6828 |
+| FanDuel no-vig, morning | 0.6824 |
+| FanDuel no-vig, closing | 0.6832 |
+| 50/50 blend of model + morning line | 0.6818 |
 
 If the model's number drops below FanDuel's closing line over a few hundred props, it is beating the market.
