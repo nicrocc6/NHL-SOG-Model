@@ -1,0 +1,21 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+82accebb69088402498766087ab25628,2026-12-30T21:10:00Z,New York Islanders,Washington Capitals,fanduel,h2h,New York Islanders,,125,2026-12-30T20:11:53Z,2026-12-30T1512
+82accebb69088402498766087ab25628,2026-12-30T21:10:00Z,New York Islanders,Washington Capitals,fanduel,h2h,Washington Capitals,,-150,2026-12-30T20:11:53Z,2026-12-30T1512
+82accebb69088402498766087ab25628,2026-12-30T21:10:00Z,New York Islanders,Washington Capitals,fanduel,totals,Over,5.5,-128,2026-12-30T20:11:53Z,2026-12-30T1512
+82accebb69088402498766087ab25628,2026-12-30T21:10:00Z,New York Islanders,Washington Capitals,fanduel,totals,Under,5.5,104,2026-12-30T20:11:53Z,2026-12-30T1512
+07ccd6d514e65a8a31a3dd41323b6560,2026-12-31T00:10:00Z,Florida Panthers,Buffalo Sabres,fanduel,h2h,Buffalo Sabres,,158,2026-12-30T20:11:53Z,2026-12-30T1512
+07ccd6d514e65a8a31a3dd41323b6560,2026-12-31T00:10:00Z,Florida Panthers,Buffalo Sabres,fanduel,h2h,Florida Panthers,,-192,2026-12-30T20:11:53Z,2026-12-30T1512
+07ccd6d514e65a8a31a3dd41323b6560,2026-12-31T00:10:00Z,Florida Panthers,Buffalo Sabres,fanduel,totals,Over,6.5,-105,2026-12-30T20:11:53Z,2026-12-30T1512
+07ccd6d514e65a8a31a3dd41323b6560,2026-12-31T00:10:00Z,Florida Panthers,Buffalo Sabres,fanduel,totals,Under,6.5,-115,2026-12-30T20:11:53Z,2026-12-30T1512
+52c5f49ae1d74d56519ccc29c09e94ce,2026-12-31T00:40:00Z,Boston Bruins,Edmonton Oilers,fanduel,h2h,Boston Bruins,,114,2026-12-30T20:11:53Z,2026-12-30T1512
+52c5f49ae1d74d56519ccc29c09e94ce,2026-12-31T00:40:00Z,Boston Bruins,Edmonton Oilers,fanduel,h2h,Edmonton Oilers,,-137,2026-12-30T20:11:53Z,2026-12-30T1512
+52c5f49ae1d74d56519ccc29c09e94ce,2026-12-31T00:40:00Z,Boston Bruins,Edmonton Oilers,fanduel,totals,Over,6.5,102,2026-12-30T20:11:53Z,2026-12-30T1512
+52c5f49ae1d74d56519ccc29c09e94ce,2026-12-31T00:40:00Z,Boston Bruins,Edmonton Oilers,fanduel,totals,Under,6.5,-124,2026-12-30T20:11:53Z,2026-12-30T1512
+0b27e75fa01799a7ccb12fc471360ca3,2026-12-31T02:40:00Z,Vancouver Canucks,Seattle Kraken,fanduel,h2h,Seattle Kraken,,-114,2026-12-30T20:11:53Z,2026-12-30T1512
+0b27e75fa01799a7ccb12fc471360ca3,2026-12-31T02:40:00Z,Vancouver Canucks,Seattle Kraken,fanduel,h2h,Vancouver Canucks,,-105,2026-12-30T20:11:53Z,2026-12-30T1512
+0b27e75fa01799a7ccb12fc471360ca3,2026-12-31T02:40:00Z,Vancouver Canucks,Seattle Kraken,fanduel,totals,Over,6.5,-115,2026-12-30T20:11:53Z,2026-12-30T1512
+0b27e75fa01799a7ccb12fc471360ca3,2026-12-31T02:40:00Z,Vancouver Canucks,Seattle Kraken,fanduel,totals,Under,6.5,-105,2026-12-30T20:11:53Z,2026-12-30T1512
+a0fd3f9821500a51ecf57afc386f6547,2026-12-31T03:10:00Z,Los Angeles Kings,Toronto Maple Leafs,fanduel,h2h,Los Angeles Kings,,-164,2026-12-30T20:11:53Z,2026-12-30T1512
+a0fd3f9821500a51ecf57afc386f6547,2026-12-31T03:10:00Z,Los Angeles Kings,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,136,2026-12-30T20:11:53Z,2026-12-30T1512
+a0fd3f9821500a51ecf57afc386f6547,2026-12-31T03:10:00Z,Los Angeles Kings,Toronto Maple Leafs,fanduel,totals,Over,6.5,104,2026-12-30T20:11:53Z,2026-12-30T1512
+a0fd3f9821500a51ecf57afc386f6547,2026-12-31T03:10:00Z,Los Angeles Kings,Toronto Maple Leafs,fanduel,totals,Under,6.5,-128,2026-12-30T20:11:53Z,2026-12-30T1512
