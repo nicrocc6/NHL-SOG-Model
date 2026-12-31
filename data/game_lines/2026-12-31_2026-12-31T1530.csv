@@ -1,0 +1,31 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:08:22Z,Ottawa Senators,Pittsburgh Penguins,fanduel,totals,Over,7.5,112,2026-12-31T20:30:18Z,2026-12-31T1530
+66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:08:22Z,Ottawa Senators,Pittsburgh Penguins,fanduel,totals,Under,7.5,-146,2026-12-31T20:30:18Z,2026-12-31T1530
+9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:08:32Z,Detroit Red Wings,Carolina Hurricanes,fanduel,h2h,Carolina Hurricanes,,-650,2026-12-31T20:30:18Z,2026-12-31T1530
+9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:08:32Z,Detroit Red Wings,Carolina Hurricanes,fanduel,h2h,Detroit Red Wings,,420,2026-12-31T20:30:18Z,2026-12-31T1530
+9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:08:32Z,Detroit Red Wings,Carolina Hurricanes,fanduel,totals,Over,8.5,102,2026-12-31T20:30:18Z,2026-12-31T1530
+9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:08:32Z,Detroit Red Wings,Carolina Hurricanes,fanduel,totals,Under,8.5,-132,2026-12-31T20:30:18Z,2026-12-31T1530
+b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:08:52Z,Columbus Blue Jackets,Washington Capitals,fanduel,h2h,Columbus Blue Jackets,,1300,2026-12-31T20:30:18Z,2026-12-31T1530
+b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:08:52Z,Columbus Blue Jackets,Washington Capitals,fanduel,h2h,Washington Capitals,,-5000,2026-12-31T20:30:18Z,2026-12-31T1530
+b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:08:52Z,Columbus Blue Jackets,Washington Capitals,fanduel,totals,Over,10.5,120,2026-12-31T20:30:18Z,2026-12-31T1530
+b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:08:52Z,Columbus Blue Jackets,Washington Capitals,fanduel,totals,Under,10.5,-156,2026-12-31T20:30:18Z,2026-12-31T1530
+302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:09:36Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,h2h,Montréal Canadiens,,-260,2026-12-31T20:30:18Z,2026-12-31T1530
+302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:09:36Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,h2h,Tampa Bay Lightning,,196,2026-12-31T20:30:18Z,2026-12-31T1530
+302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:09:36Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,totals,Over,6.5,100,2026-12-31T20:30:18Z,2026-12-31T1530
+302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:09:36Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,totals,Under,6.5,-130,2026-12-31T20:30:18Z,2026-12-31T1530
+7f574a0b266a333e413928b1db45dea6,2026-12-31T20:08:56Z,Vegas Golden Knights,St Louis Blues,fanduel,h2h,St Louis Blues,,240,2026-12-31T20:30:18Z,2026-12-31T1530
+7f574a0b266a333e413928b1db45dea6,2026-12-31T20:08:56Z,Vegas Golden Knights,St Louis Blues,fanduel,h2h,Vegas Golden Knights,,-330,2026-12-31T20:30:18Z,2026-12-31T1530
+7f574a0b266a333e413928b1db45dea6,2026-12-31T20:08:56Z,Vegas Golden Knights,St Louis Blues,fanduel,totals,Over,6.5,-115,2026-12-31T20:30:18Z,2026-12-31T1530
+7f574a0b266a333e413928b1db45dea6,2026-12-31T20:08:56Z,Vegas Golden Knights,St Louis Blues,fanduel,totals,Under,6.5,-113,2026-12-31T20:30:18Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Utah Mammoth,Colorado Avalanche,fanduel,h2h,Colorado Avalanche,,-132,2026-12-31T20:30:18Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Utah Mammoth,Colorado Avalanche,fanduel,h2h,Utah Mammoth,,110,2026-12-31T20:30:18Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Utah Mammoth,Colorado Avalanche,fanduel,totals,Over,6.5,-115,2026-12-31T20:30:18Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Utah Mammoth,Colorado Avalanche,fanduel,totals,Under,6.5,-105,2026-12-31T20:30:18Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Calgary Flames,Winnipeg Jets,fanduel,h2h,Calgary Flames,,114,2026-12-31T20:30:18Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Calgary Flames,Winnipeg Jets,fanduel,h2h,Winnipeg Jets,,-137,2026-12-31T20:30:18Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Calgary Flames,Winnipeg Jets,fanduel,totals,Over,6.5,104,2026-12-31T20:30:18Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Calgary Flames,Winnipeg Jets,fanduel,totals,Under,6.5,-128,2026-12-31T20:30:18Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,fanduel,h2h,Dallas Stars,,-137,2026-12-31T20:30:18Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,fanduel,h2h,New York Rangers,,114,2026-12-31T20:30:18Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,fanduel,totals,Over,5.5,-140,2026-12-31T20:30:18Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,fanduel,totals,Under,5.5,114,2026-12-31T20:30:18Z,2026-12-31T1530

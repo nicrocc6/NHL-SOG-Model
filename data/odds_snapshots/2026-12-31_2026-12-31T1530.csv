@@ -1,0 +1,57 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Dylan Guenther,over,2.5,-118,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Dylan Guenther,under,2.5,-110,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nazem Kadri,over,1.5,-182,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nazem Kadri,under,1.5,136,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Anders Lee,over,1.5,-128,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Anders Lee,under,1.5,-102,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Logan Cooley,over,1.5,-168,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Logan Cooley,under,1.5,128,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Cale Makar,over,2.5,-113,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Cale Makar,under,2.5,-115,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Martin Necas,over,2.5,126,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Martin Necas,under,2.5,-165,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Brock Nelson,over,1.5,-152,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Brock Nelson,under,1.5,116,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Mikhail Sergachev,over,1.5,-144,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Mikhail Sergachev,under,1.5,110,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Gabriel Landeskog,over,1.5,-132,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Gabriel Landeskog,under,1.5,102,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nick Schmaltz,over,1.5,-190,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nick Schmaltz,under,1.5,144,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Vincent Trocheck,over,1.5,-106,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Vincent Trocheck,under,1.5,-122,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Artturi Lehkonen,over,1.5,-168,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Artturi Lehkonen,under,1.5,128,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Clayton Keller,over,2.5,122,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Clayton Keller,under,2.5,-160,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nathan MacKinnon,over,3.5,122,2026-12-31T20:29:37Z,2026-12-31T1530
+91d9b5450820012394d4b3a0bd87590e,2026-12-31T23:10:00Z,Colorado Avalanche @ Utah Mammoth,fanduel,player_shots_on_goal,Nathan MacKinnon,under,3.5,-160,2026-12-31T20:29:37Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Matvei Gridin,over,2.5,120,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Matvei Gridin,under,2.5,-156,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Josh Morrissey,over,1.5,-160,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Josh Morrissey,under,1.5,122,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Joel Farabee,over,2.5,136,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Joel Farabee,under,2.5,-178,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Cole Perfetti,over,2.5,136,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Cole Perfetti,under,2.5,-178,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Simon Nemec,over,1.5,-146,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Simon Nemec,under,1.5,112,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Dawson Mercer,over,1.5,-130,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Dawson Mercer,under,1.5,100,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Mark Scheifele,over,2.5,144,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Mark Scheifele,under,2.5,-190,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Kyle Connor,over,3.5,-118,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Kyle Connor,under,3.5,-110,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Matt Coronato,over,2.5,108,2026-12-31T20:30:14Z,2026-12-31T1530
+beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,Winnipeg Jets @ Calgary Flames,fanduel,player_shots_on_goal,Matt Coronato,under,2.5,-140,2026-12-31T20:30:14Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,J.T. Miller,over,1.5,-144,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,J.T. Miller,under,1.5,110,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Mika Zibanejad,over,1.5,-174,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Mika Zibanejad,under,1.5,132,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Pavel Dorofeyev,over,2.5,140,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Pavel Dorofeyev,under,2.5,-184,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Alexis Lafrenière,over,1.5,-148,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Alexis Lafrenière,under,1.5,114,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Adam Fox,over,1.5,110,2026-12-31T20:30:28Z,2026-12-31T1530
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Adam Fox,under,1.5,-144,2026-12-31T20:30:28Z,2026-12-31T1530
