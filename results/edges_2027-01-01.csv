@@ -1,0 +1,13 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,blend_over,blend_side,blend_ev,blend_pick,check_news,commence_time
+New Jersey Devils @ Anaheim Ducks,8481559,Jack Hughes,NJD,3.5,125,-164,20.54,3.14,0.381,0.417,-0.036,0.066,-0.143,-0.004,under,-0.004,0.399,under,-0.033,False,False,2027-01-01T21:10:00Z
+Philadelphia Flyers @ San Jose Sharks,8484227,Will Smith,SJS,2.5,120,-156,17.45,2.32,0.404,0.427,-0.024,0.064,-0.112,-0.021,under,-0.021,0.415,under,-0.041,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8481721,Arseny Gritsyuk,NJD,2.5,142,-188,16.98,2.15,0.361,0.388,-0.026,0.066,-0.126,-0.021,under,-0.021,0.374,under,-0.042,False,False,2027-01-01T21:10:00Z
+Philadelphia Flyers @ San Jose Sharks,8482159,Tyson Foerster,PHI,1.5,-146,112,16.63,1.99,0.576,0.557,0.019,0.065,-0.029,-0.101,over,-0.029,0.567,over,-0.045,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8480002,Nico Hischier,NJD,1.5,-176,132,18.7,2.17,0.62,0.597,0.024,0.069,-0.027,-0.119,over,-0.027,0.608,over,-0.046,False,False,2027-01-01T21:10:00Z
+Philadelphia Flyers @ San Jose Sharks,8478439,Travis Konecny,PHI,1.5,-178,136,17.33,2.05,0.591,0.602,-0.011,0.064,-0.077,-0.035,under,-0.035,0.597,under,-0.048,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8484153,Leo Carlsson,ANA,1.5,-190,144,19.69,2.22,0.632,0.615,0.017,0.065,-0.036,-0.102,over,-0.036,0.623,over,-0.048,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8478414,Timo Meier,NJD,2.5,-115,-113,17.49,2.68,0.489,0.502,-0.013,0.065,-0.086,-0.037,under,-0.037,0.496,under,-0.049,False,False,2027-01-01T21:10:00Z
+Philadelphia Flyers @ San Jose Sharks,8481533,Trevor Zegras,PHI,1.5,-132,102,16.54,1.8,0.525,0.535,-0.01,0.064,-0.077,-0.04,under,-0.04,0.53,under,-0.05,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8483445,Cutter Gauthier,ANA,3.5,-130,100,20.03,3.96,0.539,0.531,0.008,0.065,-0.047,-0.077,over,-0.047,0.535,over,-0.054,False,False,2027-01-01T21:10:00Z
+New Jersey Devils @ Anaheim Ducks,8484762,Beckett Sennecke,ANA,2.5,-114,-114,19.92,2.71,0.496,0.5,-0.004,0.065,-0.069,-0.053,under,-0.053,0.498,under,-0.057,False,False,2027-01-01T21:10:00Z
+Philadelphia Flyers @ San Jose Sharks,8477989,Christian Dvorak,PHI,1.5,-128,-102,17.13,1.79,0.522,0.526,-0.004,0.066,-0.07,-0.054,under,-0.054,0.524,under,-0.058,False,False,2027-01-01T21:10:00Z

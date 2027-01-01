@@ -1,0 +1,25 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Cutter Gauthier,over,3.5,-130,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Cutter Gauthier,under,3.5,100,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Beckett Sennecke,over,2.5,-114,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Beckett Sennecke,under,2.5,-114,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Leo Carlsson,over,1.5,-190,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Leo Carlsson,under,1.5,144,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Jack Hughes,over,3.5,125,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Jack Hughes,under,3.5,-164,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Nico Hischier,over,1.5,-176,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Nico Hischier,under,1.5,132,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Timo Meier,over,2.5,-115,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Timo Meier,under,2.5,-113,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Arseny Gritsyuk,over,2.5,142,2027-01-01T20:49:08Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,New Jersey Devils @ Anaheim Ducks,fanduel,player_shots_on_goal,Arseny Gritsyuk,under,2.5,-188,2027-01-01T20:49:08Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Tyson Foerster,over,1.5,-146,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Tyson Foerster,under,1.5,112,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Will Smith,over,2.5,120,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Will Smith,under,2.5,-156,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Travis Konecny,over,1.5,-178,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Travis Konecny,under,1.5,136,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Christian Dvorak,over,1.5,-128,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Christian Dvorak,under,1.5,-102,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Trevor Zegras,over,1.5,-132,2027-01-01T20:48:46Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,Philadelphia Flyers @ San Jose Sharks,fanduel,player_shots_on_goal,Trevor Zegras,under,1.5,102,2027-01-01T20:48:46Z,2027-01-01T1549

@@ -1,0 +1,21 @@
+event_id,commence_time,home,away,book,market,name,point,price,book_update,pulled_at
+f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:09:07Z,Nashville Predators,Florida Panthers,fanduel,h2h,Florida Panthers,,230,2027-01-01T20:49:09Z,2027-01-01T1549
+f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:09:07Z,Nashville Predators,Florida Panthers,fanduel,h2h,Nashville Predators,,-310,2027-01-01T20:49:09Z,2027-01-01T1549
+f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:09:07Z,Nashville Predators,Florida Panthers,fanduel,totals,Over,7.5,-102,2027-01-01T20:49:09Z,2027-01-01T1549
+f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:09:07Z,Nashville Predators,Florida Panthers,fanduel,totals,Under,7.5,-128,2027-01-01T20:49:09Z,2027-01-01T1549
+b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:08:47Z,Chicago Blackhawks,Boston Bruins,fanduel,h2h,Boston Bruins,,-132,2027-01-01T20:49:09Z,2027-01-01T1549
+b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:08:47Z,Chicago Blackhawks,Boston Bruins,fanduel,h2h,Chicago Blackhawks,,104,2027-01-01T20:49:09Z,2027-01-01T1549
+b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:08:47Z,Chicago Blackhawks,Boston Bruins,fanduel,totals,Over,4.5,-135,2027-01-01T20:49:09Z,2027-01-01T1549
+b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:08:47Z,Chicago Blackhawks,Boston Bruins,fanduel,totals,Under,4.5,104,2027-01-01T20:49:09Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,h2h,Anaheim Ducks,,125,2027-01-01T20:49:09Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,h2h,New Jersey Devils,,-150,2027-01-01T20:49:09Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,totals,Over,6.5,-132,2027-01-01T20:49:09Z,2027-01-01T1549
+5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,totals,Under,6.5,108,2027-01-01T20:49:09Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,h2h,Philadelphia Flyers,,100,2027-01-01T20:49:09Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,h2h,San Jose Sharks,,-120,2027-01-01T20:49:09Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,totals,Over,6.5,104,2027-01-01T20:49:09Z,2027-01-01T1549
+641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,totals,Under,6.5,-128,2027-01-01T20:49:09Z,2027-01-01T1549
+ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,h2h,Minnesota Wild,,-245,2027-01-01T20:49:09Z,2027-01-01T1549
+ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,h2h,Pittsburgh Penguins,,198,2027-01-01T20:49:09Z,2027-01-01T1549
+ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,totals,Over,6.5,-104,2027-01-01T20:49:09Z,2027-01-01T1549
+ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,totals,Under,6.5,-118,2027-01-01T20:49:09Z,2027-01-01T1549

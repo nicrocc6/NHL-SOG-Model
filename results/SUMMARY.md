@@ -1,13 +1,13 @@
 # Model scorecard
 
-_Updated 2026-12-31 15:30 ET by the nightly job._
+_Updated 2027-01-01 15:49 ET by the nightly job._
 
 ## Keep-or-kill check
 
 Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its log loss beats FanDuel's closing line and (2) blend picks average positive CLV.
 
-- Progress: 364 of 400 graded props
-- (1) Model 0.6950 vs closing line 0.6905: failing
+- Progress: 392 of 400 graded props
+- (1) Model 0.6935 vs closing line 0.6901: failing
 - (2) Blend-pick avg CLV -2.9%: failing
 - Verdict: too early, keep collecting
 
@@ -22,9 +22,9 @@ Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its lo
 
 ## Old rule: raw model at 5%+ EV at the morning pull (kept for comparison)
 
-- All time: 213 bets, 114-99, +8.48 units, ROI +4.0%, avg CLV -2.9%, line moved your way 26%
-- Last 7 days: 38 bets, 18-20, -0.63 units, ROI -1.7%, avg CLV -3.1%, line moved your way 0%
-- Last 30 days: 186 bets, 99-87, +7.56 units, ROI +4.1%, avg CLV -2.9%, line moved your way 24%
+- All time: 217 bets, 118-99, +11.88 units, ROI +5.5%, avg CLV -2.9%, line moved your way 26%
+- Last 7 days: 42 bets, 22-20, +2.77 units, ROI +6.6%, avg CLV -3.1%, line moved your way 0%
+- Last 30 days: 184 bets, 99-85, +7.92 units, ROI +4.3%, avg CLV -2.9%, line moved your way 23%
 
 ## Your real bets
 
@@ -32,13 +32,13 @@ Rule: after 400 graded props since 2026-12-22, keep the model only if (1) its lo
 
 ## Model vs FanDuel on every graded prop
 
-Props graded: 1451 (lower log loss = better probabilities)
+Props graded: 1479 (lower log loss = better probabilities)
 
 | Forecast | Log loss |
 |---|---|
-| Model | 0.6846 |
+| Model | 0.6844 |
 | FanDuel no-vig, morning | 0.6837 |
 | FanDuel no-vig, closing | 0.6844 |
-| 50/50 blend of model + morning line | 0.6832 |
+| 50/50 blend of model + morning line | 0.6831 |
 
 If the model's number drops below FanDuel's closing line over a few hundred props, it is beating the market.
