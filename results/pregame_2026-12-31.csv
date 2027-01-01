@@ -1,0 +1,6 @@
+game,playerId,name,team,line,over,under,proj_toi,proj_sog,model_over,novig_over,edge_over,book_hold,ev_over,ev_under,best_side,best_ev,blend_over,blend_side,blend_ev,blend_pick,check_news,commence_time,date,pulled_at
+New York Rangers @ Dallas Stars,8482109,Alexis Lafrenière,NYR,1.5,-148,114,19.28,2.27,0.643,0.561,0.082,0.064,0.078,-0.236,over,0.078,0.602,over,0.009,False,False,2027-01-01T02:10:00Z,2026-12-31,2026-12-31T2037
+New York Rangers @ Dallas Stars,8476468,J.T. Miller,NYR,1.5,-144,110,20.58,2.16,0.618,0.553,0.064,0.066,0.047,-0.198,over,0.047,0.586,over,-0.008,False,False,2027-01-01T02:10:00Z,2026-12-31,2026-12-31T2037
+New York Rangers @ Dallas Stars,8476459,Mika Zibanejad,NYR,1.5,-174,132,21.92,2.3,0.65,0.596,0.054,0.066,0.023,-0.187,over,0.023,0.623,over,-0.019,False,False,2027-01-01T02:10:00Z,2026-12-31,2026-12-31T2037
+New York Rangers @ Dallas Stars,8479323,Adam Fox,NYR,1.5,110,-144,23.63,1.41,0.406,0.447,-0.041,0.066,-0.148,0.007,under,0.007,0.426,under,-0.028,False,False,2027-01-01T02:10:00Z,2026-12-31,2026-12-31T2037
+New York Rangers @ Dallas Stars,8481604,Pavel Dorofeyev,NYR,2.5,140,-184,15.21,2.31,0.401,0.391,0.01,0.065,-0.037,-0.076,over,-0.037,0.396,over,-0.049,False,False,2027-01-01T02:10:00Z,2026-12-31,2026-12-31T2037

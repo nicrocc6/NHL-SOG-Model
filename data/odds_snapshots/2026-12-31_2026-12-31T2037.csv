@@ -1,0 +1,11 @@
+event_id,commence_time,game,book,market,player,side,line,price,book_update,pulled_at
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,J.T. Miller,over,1.5,-144,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,J.T. Miller,under,1.5,110,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Mika Zibanejad,over,1.5,-174,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Mika Zibanejad,under,1.5,132,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Pavel Dorofeyev,over,2.5,140,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Pavel Dorofeyev,under,2.5,-184,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Alexis Lafrenière,over,1.5,-148,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Alexis Lafrenière,under,1.5,114,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Adam Fox,over,1.5,110,2027-01-01T01:37:00Z,2026-12-31T2037
+a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,New York Rangers @ Dallas Stars,fanduel,player_shots_on_goal,Adam Fox,under,1.5,-144,2027-01-01T01:37:00Z,2026-12-31T2037
